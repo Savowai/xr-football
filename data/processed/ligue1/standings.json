@@ -11,9 +11,9 @@
   "points": 29,
   "xg_for": 28.85,
   "xg_against": 13.5,
-  "xpts": 25.05,
+  "xpts": 25.04,
   "xg_diff": 15.35,
-  "luck": 3.95,
+  "luck": 3.96,
   "position": 1,
   "xposition": 1
  },
@@ -36,6 +36,24 @@
   "xposition": 2
  },
  {
+  "team": "Marseille",
+  "played": 12,
+  "won": 7,
+  "drawn": 0,
+  "lost": 5,
+  "gf": 26,
+  "ga": 17,
+  "gd": 9,
+  "points": 21,
+  "xg_for": 19.6,
+  "xg_against": 25.93,
+  "xpts": 14.33,
+  "xg_diff": -6.33,
+  "luck": 6.67,
+  "position": 3,
+  "xposition": 14
+ },
+ {
   "team": "Brest",
   "played": 12,
   "won": 6,
@@ -50,7 +68,7 @@
   "xpts": 20.36,
   "xg_diff": 7.61,
   "luck": 0.64,
-  "position": 3,
+  "position": 4,
   "xposition": 3
  },
  {
@@ -68,7 +86,7 @@
   "xpts": 16.11,
   "xg_diff": -1.7,
   "luck": 4.89,
-  "position": 4,
+  "position": 5,
   "xposition": 8
  },
  {
@@ -86,7 +104,7 @@
   "xpts": 16.4,
   "xg_diff": 2.59,
   "luck": 3.6,
-  "position": 5,
+  "position": 6,
   "xposition": 7
  },
  {
@@ -104,26 +122,8 @@
   "xpts": 15.44,
   "xg_diff": -1.94,
   "luck": 4.56,
-  "position": 6,
-  "xposition": 10
- },
- {
-  "team": "Marseille",
-  "played": 11,
-  "won": 6,
-  "drawn": 0,
-  "lost": 5,
-  "gf": 24,
-  "ga": 17,
-  "gd": 7,
-  "points": 18,
-  "xg_for": 17.67,
-  "xg_against": 25.01,
-  "xpts": 12.28,
-  "xg_diff": -7.34,
-  "luck": 5.72,
   "position": 7,
-  "xposition": 16
+  "xposition": 10
  },
  {
   "team": "Lens",
@@ -252,24 +252,6 @@
   "xposition": 13
  },
  {
-  "team": "Auxerre",
-  "played": 11,
-  "won": 3,
-  "drawn": 2,
-  "lost": 6,
-  "gf": 14,
-  "ga": 25,
-  "gd": -11,
-  "points": 11,
-  "xg_for": 13.02,
-  "xg_against": 21.12,
-  "xpts": 11.4,
-  "xg_diff": -8.1,
-  "luck": -0.4,
-  "position": 15,
-  "xposition": 18
- },
- {
   "team": "Troyes",
   "played": 12,
   "won": 3,
@@ -284,8 +266,26 @@
   "xpts": 14.1,
   "xg_diff": -3.52,
   "luck": -3.1,
+  "position": 15,
+  "xposition": 15
+ },
+ {
+  "team": "Auxerre",
+  "played": 12,
+  "won": 3,
+  "drawn": 2,
+  "lost": 7,
+  "gf": 14,
+  "ga": 27,
+  "gd": -13,
+  "points": 11,
+  "xg_for": 13.94,
+  "xg_against": 23.05,
+  "xpts": 12.14,
+  "xg_diff": -9.11,
+  "luck": -1.14,
   "position": 16,
-  "xposition": 14
+  "xposition": 17
  },
  {
   "team": "Angers",
@@ -303,7 +303,7 @@
   "xg_diff": -9.14,
   "luck": -3.78,
   "position": 17,
-  "xposition": 17
+  "xposition": 18
  },
  {
   "team": "Le Havre",
@@ -321,6 +321,6 @@
   "xg_diff": -7.74,
   "luck": -10.62,
   "position": 18,
-  "xposition": 15
+  "xposition": 16
  }
 ]
