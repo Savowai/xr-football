@@ -141,7 +141,7 @@
   "xg_diff": -3.93,
   "luck": 1.75,
   "position": 8,
-  "xposition": 13
+  "xposition": 14
  },
  {
   "team": "Everton",
@@ -159,7 +159,7 @@
   "xg_diff": -1.94,
   "luck": 1.8,
   "position": 9,
-  "xposition": 14
+  "xposition": 15
  },
  {
   "team": "Tottenham Hotspur",
@@ -180,6 +180,24 @@
   "xposition": 9
  },
  {
+  "team": "Aston Villa",
+  "played": 12,
+  "won": 3,
+  "drawn": 6,
+  "lost": 3,
+  "gf": 16,
+  "ga": 19,
+  "gd": -3,
+  "points": 15,
+  "xg_for": 16.18,
+  "xg_against": 19.47,
+  "xpts": 15.5,
+  "xg_diff": -3.29,
+  "luck": -0.5,
+  "position": 11,
+  "xposition": 10
+ },
+ {
   "team": "Hull City",
   "played": 11,
   "won": 3,
@@ -194,26 +212,8 @@
   "xpts": 11.15,
   "xg_diff": -5.44,
   "luck": 2.85,
-  "position": 11,
-  "xposition": 19
- },
- {
-  "team": "Aston Villa",
-  "played": 11,
-  "won": 3,
-  "drawn": 5,
-  "lost": 3,
-  "gf": 14,
-  "ga": 17,
-  "gd": -3,
-  "points": 14,
-  "xg_for": 13.97,
-  "xg_against": 18.64,
-  "xpts": 13.25,
-  "xg_diff": -4.67,
-  "luck": 0.75,
   "position": 12,
-  "xposition": 15
+  "xposition": 19
  },
  {
   "team": "Newcastle United",
@@ -252,6 +252,24 @@
   "xposition": 5
  },
  {
+  "team": "Ipswich Town",
+  "played": 12,
+  "won": 3,
+  "drawn": 3,
+  "lost": 6,
+  "gf": 17,
+  "ga": 24,
+  "gd": -7,
+  "points": 12,
+  "xg_for": 14.32,
+  "xg_against": 24.4,
+  "xpts": 11.98,
+  "xg_diff": -10.08,
+  "luck": 0.02,
+  "position": 15,
+  "xposition": 17
+ },
+ {
   "team": "Coventry City",
   "played": 12,
   "won": 4,
@@ -263,11 +281,11 @@
   "points": 12,
   "xg_for": 12.3,
   "xg_against": 20.56,
-  "xpts": 11.63,
+  "xpts": 11.61,
   "xg_diff": -8.26,
-  "luck": 0.37,
-  "position": 15,
-  "xposition": 17
+  "luck": 0.39,
+  "position": 16,
+  "xposition": 18
  },
  {
   "team": "Fulham",
@@ -284,26 +302,8 @@
   "xpts": 14.78,
   "xg_diff": -0.33,
   "luck": -3.78,
-  "position": 16,
-  "xposition": 11
- },
- {
-  "team": "Ipswich Town",
-  "played": 11,
-  "won": 3,
-  "drawn": 2,
-  "lost": 6,
-  "gf": 15,
-  "ga": 22,
-  "gd": -7,
-  "points": 11,
-  "xg_for": 13.49,
-  "xg_against": 22.19,
-  "xpts": 11.41,
-  "xg_diff": -8.7,
-  "luck": -0.41,
   "position": 17,
-  "xposition": 18
+  "xposition": 12
  },
  {
   "team": "Sunderland",
@@ -321,7 +321,7 @@
   "xg_diff": -0.83,
   "luck": -6.4,
   "position": 18,
-  "xposition": 10
+  "xposition": 11
  },
  {
   "team": "Manchester United",
@@ -339,7 +339,7 @@
   "xg_diff": -3.57,
   "luck": -6.68,
   "position": 19,
-  "xposition": 12
+  "xposition": 13
  },
  {
   "team": "Crystal Palace",
