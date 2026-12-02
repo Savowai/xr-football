@@ -159,7 +159,7 @@
   "xg_diff": -5.05,
   "luck": 4.18,
   "position": 9,
-  "xposition": 17
+  "xposition": 18
  },
  {
   "team": "Everton",
@@ -213,7 +213,7 @@
   "xg_diff": -5.18,
   "luck": 2.65,
   "position": 12,
-  "xposition": 16
+  "xposition": 17
  },
  {
   "team": "Aston Villa",
@@ -234,6 +234,24 @@
   "xposition": 12
  },
  {
+  "team": "Coventry City",
+  "played": 13,
+  "won": 5,
+  "drawn": 0,
+  "lost": 8,
+  "gf": 15,
+  "ga": 24,
+  "gd": -9,
+  "points": 15,
+  "xg_for": 14.42,
+  "xg_against": 21.65,
+  "xpts": 13.68,
+  "xg_diff": -7.23,
+  "luck": 1.32,
+  "position": 14,
+  "xposition": 16
+ },
+ {
   "team": "Nottingham Forest",
   "played": 12,
   "won": 3,
@@ -248,44 +266,26 @@
   "xpts": 18.94,
   "xg_diff": 3.87,
   "luck": -6.94,
-  "position": 14,
+  "position": 15,
   "xposition": 7
  },
  {
   "team": "Ipswich Town",
-  "played": 12,
+  "played": 13,
   "won": 3,
   "drawn": 3,
-  "lost": 6,
+  "lost": 7,
   "gf": 17,
-  "ga": 24,
-  "gd": -7,
+  "ga": 26,
+  "gd": -9,
   "points": 12,
-  "xg_for": 14.32,
-  "xg_against": 24.4,
-  "xpts": 12.0,
-  "xg_diff": -10.08,
-  "luck": 0.0,
-  "position": 15,
-  "xposition": 19
- },
- {
-  "team": "Coventry City",
-  "played": 12,
-  "won": 4,
-  "drawn": 0,
-  "lost": 8,
-  "gf": 13,
-  "ga": 24,
-  "gd": -11,
-  "points": 12,
-  "xg_for": 12.3,
-  "xg_against": 20.56,
-  "xpts": 11.64,
-  "xg_diff": -8.26,
-  "luck": 0.36,
+  "xg_for": 15.41,
+  "xg_against": 26.52,
+  "xpts": 12.77,
+  "xg_diff": -11.11,
+  "luck": -0.77,
   "position": 16,
-  "xposition": 20
+  "xposition": 19
  },
  {
   "team": "Fulham",
@@ -357,6 +357,6 @@
   "xg_diff": -8.83,
   "luck": -5.0,
   "position": 20,
-  "xposition": 18
+  "xposition": 20
  }
 ]
