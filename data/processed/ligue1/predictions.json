@@ -145,7 +145,7 @@
    [
     1,
     0,
-    24.14
+    24.15
    ],
    [
     2,
@@ -5116,7 +5116,7 @@
    [
     1,
     1,
-    13.21
+    13.2
    ],
    [
     2,
@@ -5278,12 +5278,12 @@
    [
     1,
     0,
-    13.58
+    13.59
    ],
    [
     1,
     1,
-    12.31
+    12.3
    ],
    [
     2,
@@ -11655,7 +11655,7 @@
    [
     1,
     0,
-    12.2
+    12.21
    ],
    [
     3,
@@ -12014,7 +12014,7 @@
    [
     0,
     0,
-    10.35
+    10.34
    ],
    [
     0,
@@ -12540,7 +12540,7 @@
    [
     1,
     0,
-    23.59
+    23.6
    ],
    [
     0,
@@ -15544,7 +15544,7 @@
    [
     0,
     1,
-    12.02
+    12.03
    ],
    [
     1,
@@ -15721,7 +15721,7 @@
    [
     1,
     0,
-    15.69
+    15.7
    ],
    [
     1,
@@ -19155,7 +19155,7 @@
   "pred_xg_away": 1.993,
   "win_home_pct": 23.9,
   "draw_pct": 21.8,
-  "win_away_pct": 54.3,
+  "win_away_pct": 54.2,
   "xpts_home": 0.94,
   "xpts_away": 1.85,
   "most_likely_scoreline": [
@@ -19189,7 +19189,7 @@
     6.42
    ]
   ],
-  "over_2_5_pct": 63.2,
+  "over_2_5_pct": 63.1,
   "btts_pct": 62.0,
   "reasoning": {
    "thesis": "Paris Saint-Germain are clear favourites, projected 0.73 goals better than Toulouse on the day, which prices the win at 54%. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Toulouse are without Restes, which the model treats as a marginal cost given the cover behind them. Projected 1.26-1.99 on expected goals, with 1-1 the single most likely scoreline at 9.8%.",
@@ -19299,7 +19299,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.667,
+  "pred_xg_home": 1.668,
   "pred_xg_away": 0.781,
   "win_home_pct": 58.4,
   "draw_pct": 24.3,
@@ -19314,12 +19314,12 @@
    [
     1,
     0,
-    14.31
+    14.3
    ],
    [
     2,
     0,
-    12.02
+    12.01
    ],
    [
     1,
@@ -19334,7 +19334,7 @@
    [
     0,
     0,
-    8.75
+    8.74
    ]
   ],
   "over_2_5_pct": 44.3,
@@ -19351,8 +19351,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -19440,7 +19440,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.65,
+  "pred_xg_home": 2.649,
   "pred_xg_away": 1.166,
   "win_home_pct": 68.9,
   "draw_pct": 16.6,
@@ -19455,7 +19455,7 @@
    [
     2,
     1,
-    9.01
+    9.02
    ],
    [
     3,
@@ -19478,7 +19478,7 @@
     6.83
    ]
   ],
-  "over_2_5_pct": 73.4,
+  "over_2_5_pct": 73.3,
   "btts_pct": 64.0,
   "reasoning": {
    "thesis": "Lens should win comfortably. The model has them 1.48 goals clear of Le Havre, a 69% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Lens are missing Todibo, Kadile, Nawrocki and 3 others; weighting the absentees by value against the depth behind them, the model marks their attack down 5% for this fixture. Le Havre are without Zagadou, which the model treats as a marginal cost given the cover behind them. Projected 2.65-1.17 on expected goals, with 2-1 the single most likely scoreline at 9.0%.",
@@ -19493,7 +19493,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -19505,7 +19505,7 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.531
+     "delta_goals": 0.53
     },
     {
      "side": "home",
@@ -19517,7 +19517,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.519
+     "delta_goals": 0.518
     },
     {
      "side": "away",
@@ -19607,8 +19607,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.117,
-  "pred_xg_away": 0.832,
+  "pred_xg_home": 2.116,
+  "pred_xg_away": 0.833,
   "win_home_pct": 66.9,
   "draw_pct": 19.6,
   "win_away_pct": 13.5,
@@ -19622,7 +19622,7 @@
    [
     2,
     0,
-    11.74
+    11.73
    ],
    [
     1,
@@ -19648,7 +19648,7 @@
   "over_2_5_pct": 56.5,
   "btts_pct": 49.8,
   "reasoning": {
-   "thesis": "Monaco should win comfortably. The model has them 1.29 goals clear of Angers, a 67% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Monaco are missing Balogun; weighting the absentees by value against the depth behind them, the model marks their attack down 5% for this fixture. Angers are without Mouton, which the model treats as a marginal cost given the cover behind them. Projected 2.12-0.83 on expected goals, with 2-0 the single most likely scoreline at 11.7%.",
+   "thesis": "Monaco should win comfortably. The model has them 1.28 goals clear of Angers, a 67% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Monaco are missing Balogun; weighting the absentees by value against the depth behind them, the model marks their attack down 5% for this fixture. Angers are without Mouton, which the model treats as a marginal cost given the cover behind them. Projected 2.12-0.83 on expected goals, with 2-0 the single most likely scoreline at 11.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -19690,7 +19690,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -19771,9 +19771,9 @@
   "season": "2026-27",
   "pred_xg_home": 2.031,
   "pred_xg_away": 1.05,
-  "win_home_pct": 60.0,
+  "win_home_pct": 59.9,
   "draw_pct": 21.2,
-  "win_away_pct": 18.8,
+  "win_away_pct": 18.9,
   "xpts_home": 2.01,
   "xpts_away": 0.78,
   "most_likely_scoreline": [
@@ -19840,7 +19840,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.398
+     "delta_goals": 0.397
     },
     {
      "side": "away",
@@ -19852,7 +19852,7 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.308
+     "delta_goals": -0.307
     },
     {
      "side": "away",
@@ -19863,7 +19863,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 0.976,
     "away_defence": 1.114,
     "league_base": 1.355,
@@ -19920,7 +19920,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.309,
   "pred_xg_away": 1.126,
-  "win_home_pct": 40.6,
+  "win_home_pct": 40.7,
   "draw_pct": 27.5,
   "win_away_pct": 31.8,
   "xpts_home": 1.49,
@@ -19938,17 +19938,17 @@
    [
     1,
     0,
-    11.35
+    11.34
    ],
    [
     0,
     1,
-    9.75
+    9.74
    ],
    [
     0,
     0,
-    8.89
+    8.87
    ],
    [
     2,
@@ -19956,7 +19956,7 @@
     8.45
    ]
   ],
-  "over_2_5_pct": 43.9,
+  "over_2_5_pct": 44.0,
   "btts_pct": 49.4,
   "reasoning": {
    "thesis": "Strasbourg are marginal favourites, worth about 0.18 goals of edge and a 41% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Strasbourg are missing Doukour\u00e9, Panichelli, Godo and 1 others; weighting the absentees by value against the depth behind them, the model marks their attack down 7% for this fixture. Lorient are without Bamba, which the model treats as a marginal cost given the cover behind them. Projected 1.31-1.13 on expected goals, with 1-1 the single most likely scoreline at 13.0%.",
@@ -20001,7 +20001,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -20013,7 +20013,7 @@
      "side": "away",
      "label": "Strasbourg defence",
      "detail": "solid (1.02x league average conceded)",
-     "delta_goals": 0.016
+     "delta_goals": 0.017
     },
     {
      "side": "away",
@@ -20108,7 +20108,7 @@
    [
     1,
     0,
-    9.04
+    9.03
    ],
    [
     1,
@@ -20118,11 +20118,11 @@
    [
     0,
     0,
-    8.67
+    8.66
    ]
   ],
   "over_2_5_pct": 44.6,
-  "btts_pct": 49.4,
+  "btts_pct": 49.5,
   "reasoning": {
    "thesis": "Lyon are marginal favourites, worth about 0.32 goals of edge and a 44% win probability -- a lean, not a call. Troyes are without Boura, Gozzi, which the model treats as a marginal cost given the cover behind them. Projected 1.07-1.39 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
    "confidence": {
@@ -20148,7 +20148,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.188
+     "delta_goals": -0.187
     },
     {
      "side": "home",
@@ -20176,9 +20176,9 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -20235,7 +20235,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.858,
-  "pred_xg_away": 2.087,
+  "pred_xg_away": 2.086,
   "win_home_pct": 35.1,
   "draw_pct": 20.9,
   "win_away_pct": 44.0,
@@ -20254,7 +20254,7 @@
    [
     1,
     1,
-    7.57
+    7.58
    ],
    [
     2,
@@ -20299,7 +20299,7 @@
      "side": "home",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.195
+     "delta_goals": -0.194
     },
     {
      "side": "home",
@@ -20329,7 +20329,7 @@
      "side": "away",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.386
+     "delta_goals": 0.385
     },
     {
      "side": "away",
@@ -20339,7 +20339,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.11,
     "away_defence": 0.884,
@@ -20402,7 +20402,7 @@
   "draw_pct": 22.9,
   "win_away_pct": 35.5,
   "xpts_home": 1.48,
-  "xpts_away": 1.3,
+  "xpts_away": 1.29,
   "most_likely_scoreline": [
    1,
    1
@@ -20426,12 +20426,12 @@
    [
     2,
     2,
-    6.9
+    6.89
    ],
    [
     1,
     0,
-    5.98
+    5.99
    ]
   ],
   "over_2_5_pct": 65.3,
@@ -20549,8 +20549,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.163,
-  "pred_xg_away": 1.58,
-  "win_home_pct": 27.9,
+  "pred_xg_away": 1.579,
+  "win_home_pct": 28.0,
   "draw_pct": 25.2,
   "win_away_pct": 46.9,
   "xpts_home": 1.09,
@@ -20578,7 +20578,7 @@
    [
     0,
     2,
-    8.04
+    8.03
    ],
    [
     1,
@@ -20722,7 +20722,7 @@
    [
     3,
     1,
-    6.43
+    6.44
    ]
   ],
   "over_2_5_pct": 58.6,
@@ -20746,7 +20746,7 @@
      "side": "home",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.46
+     "delta_goals": -0.459
     },
     {
      "side": "home",
@@ -20776,14 +20776,14 @@
      "side": "away",
      "label": "Paris Saint-Germain defence",
      "detail": "excellent (0.74x league average conceded)",
-     "delta_goals": -0.375
+     "delta_goals": -0.374
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.457,
     "home_defence": 0.745,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -20866,7 +20866,7 @@
    [
     0,
     2,
-    7.95
+    7.94
    ],
    [
     2,
@@ -20889,7 +20889,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -20989,7 +20989,7 @@
   "win_home_pct": 62.9,
   "draw_pct": 20.8,
   "win_away_pct": 16.3,
-  "xpts_home": 2.1,
+  "xpts_home": 2.09,
   "xpts_away": 0.7,
   "most_likely_scoreline": [
    2,
@@ -20999,12 +20999,12 @@
    [
     2,
     0,
-    10.63
+    10.62
    ],
    [
     1,
     0,
-    10.32
+    10.31
    ],
    [
     2,
@@ -21091,7 +21091,7 @@
    "rating_snapshot": {
     "home_attack": 1.11,
     "home_defence": 0.884,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -21148,7 +21148,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.561,
-  "pred_xg_away": 1.794,
+  "pred_xg_away": 1.793,
   "win_home_pct": 33.7,
   "draw_pct": 22.8,
   "win_away_pct": 43.4,
@@ -21172,7 +21172,7 @@
    [
     2,
     1,
-    7.63
+    7.64
    ],
    [
     2,
@@ -21185,7 +21185,7 @@
     6.17
    ]
   ],
-  "over_2_5_pct": 65.2,
+  "over_2_5_pct": 65.1,
   "btts_pct": 66.0,
   "reasoning": {
    "thesis": "Le Mans are marginal favourites, worth about 0.23 goals of edge and a 43% win probability -- a lean, not a call. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Le Havre are without Zagadou, which the model treats as a marginal cost given the cover behind them. Projected 1.56-1.79 on expected goals, with 1-1 the single most likely scoreline at 9.9%.",
@@ -21230,7 +21230,7 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.447
+     "delta_goals": 0.446
     },
     {
      "side": "away",
@@ -21330,7 +21330,7 @@
    [
     0,
     1,
-    5.95
+    5.96
    ]
   ],
   "over_2_5_pct": 64.8,
@@ -21372,7 +21372,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -21447,13 +21447,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.017,
-  "pred_xg_away": 0.913,
-  "win_home_pct": 36.9,
-  "draw_pct": 31.7,
-  "win_away_pct": 31.4,
-  "xpts_home": 1.42,
-  "xpts_away": 1.26,
+  "pred_xg_home": 1.007,
+  "pred_xg_away": 0.915,
+  "win_home_pct": 36.5,
+  "draw_pct": 31.8,
+  "win_away_pct": 31.7,
+  "xpts_home": 1.41,
+  "xpts_away": 1.27,
   "most_likely_scoreline": [
    0,
    0
@@ -21462,33 +21462,33 @@
    [
     0,
     0,
-    14.64
+    14.76
    ],
    [
     1,
     0,
-    14.63
+    14.61
    ],
    [
     1,
     1,
-    13.6
+    13.61
    ],
    [
     0,
     1,
-    13.13
+    13.27
    ],
    [
     2,
     0,
-    7.5
+    7.42
    ]
   ],
-  "over_2_5_pct": 30.4,
-  "btts_pct": 38.3,
+  "over_2_5_pct": 30.2,
+  "btts_pct": 38.2,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 32%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.02-0.91 on expected goals, with 0-0 the single most likely scoreline at 14.6%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 32%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Lorient are without Bamba, which the model treats as a marginal cost given the cover behind them. Projected 1.01-0.92 on expected goals, with 0-0 the single most likely scoreline at 14.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -21500,31 +21500,43 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
+    },
+    {
+     "side": "home",
+     "label": "Lorient unavailable",
+     "detail": "Bamba out (0.99x attack)",
+     "delta_goals": -0.011
     },
     {
      "side": "home",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.256
+     "delta_goals": -0.253
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.199
+     "delta_goals": 0.197
     },
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
      "delta_goals": -0.244
+    },
+    {
+     "side": "away",
+     "label": "Lorient defence weakened",
+     "detail": "Bamba out (1.00x conceded)",
+     "delta_goals": 0.001
     }
    ],
    "rating_snapshot": {
@@ -21536,12 +21548,16 @@
     "home_advantage": 1.243
    },
    "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
+    "home_attack_mult": 0.989,
+    "home_defence_mult": 1.001,
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
+    "home_missing": [
+     "Mohamed Bamba"
+    ],
+    "away_missing": [
+     "Tanguy Nianzou"
+    ]
    }
   }
  },
@@ -21582,12 +21598,12 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.783,
-  "pred_xg_away": 1.713,
-  "win_home_pct": 40.2,
-  "draw_pct": 22.5,
-  "win_away_pct": 37.3,
-  "xpts_home": 1.43,
-  "xpts_away": 1.34,
+  "pred_xg_away": 1.895,
+  "win_home_pct": 36.9,
+  "draw_pct": 21.8,
+  "win_away_pct": 41.3,
+  "xpts_home": 1.32,
+  "xpts_away": 1.46,
   "most_likely_scoreline": [
    1,
    1
@@ -21596,33 +21612,33 @@
    [
     1,
     1,
-    9.35
-   ],
-   [
-    2,
-    1,
-    8.26
+    8.62
    ],
    [
     1,
     2,
-    7.93
+    8.09
+   ],
+   [
+    2,
+    1,
+    7.61
    ],
    [
     2,
     2,
-    7.07
+    7.21
    ],
    [
     1,
-    0,
-    5.32
+    3,
+    5.11
    ]
   ],
-  "over_2_5_pct": 67.8,
-  "btts_pct": 68.3,
+  "over_2_5_pct": 71.1,
+  "btts_pct": 70.8,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.07 goals, and the most likely single outcome is a draw at 22%. Projected 1.78-1.71 on expected goals, with 1-1 the single most likely scoreline at 9.3%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.11 goals, and the most likely single outcome is a draw at 22%. Rennes are without Samba, which the model treats as a marginal cost given the cover behind them. Projected 1.78-1.90 on expected goals, with 1-1 the single most likely scoreline at 8.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -21635,6 +21651,12 @@
      "label": "Rennes attack",
      "detail": "strong (1.24x league average)",
      "delta_goals": 0.322
+    },
+    {
+     "side": "home",
+     "label": "Rennes unavailable",
+     "detail": "Samba out (1.00x attack)",
+     "delta_goals": 0.0
     },
     {
      "side": "home",
@@ -21659,10 +21681,16 @@
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
      "delta_goals": 0.35
+    },
+    {
+     "side": "away",
+     "label": "Rennes defence weakened",
+     "detail": "Samba out (1.11x conceded)",
+     "delta_goals": 0.183
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.006,
     "away_defence": 0.856,
@@ -21671,10 +21699,12 @@
    },
    "availability": {
     "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
+    "home_defence_mult": 1.107,
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
-    "home_missing": [],
+    "home_missing": [
+     "Brice Samba"
+    ],
     "away_missing": []
    }
   }
@@ -21716,7 +21746,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.823,
-  "pred_xg_away": 1.265,
+  "pred_xg_away": 1.266,
   "win_home_pct": 50.4,
   "draw_pct": 23.1,
   "win_away_pct": 26.5,
@@ -21745,7 +21775,7 @@
    [
     2,
     0,
-    7.58
+    7.57
    ],
    [
     1,
@@ -21756,7 +21786,7 @@
   "over_2_5_pct": 59.6,
   "btts_pct": 60.3,
   "reasoning": {
-   "thesis": "Lyon are clear favourites, projected 0.56 goals better than Marseille on the day, which prices the win at 50%. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.82-1.26 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
+   "thesis": "Lyon are clear favourites, projected 0.56 goals better than Marseille on the day, which prices the win at 50%. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.82-1.27 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -21792,11 +21822,11 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.276
+     "delta_goals": -0.275
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.137,
     "away_defence": 1.156,
@@ -21808,8 +21838,12 @@
     "home_defence_mult": 1.0,
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
+    "home_missing": [
+     "Julien Duranville"
+    ],
+    "away_missing": [
+     "Geoffrey Kondogbia"
+    ]
    }
   }
  },
@@ -21849,7 +21883,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.161,
+  "pred_xg_home": 2.16,
   "pred_xg_away": 1.362,
   "win_home_pct": 55.6,
   "draw_pct": 20.7,
@@ -21908,7 +21942,7 @@
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.235
+     "delta_goals": 0.234
     },
     {
      "side": "home",
@@ -21984,7 +22018,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.547,
-  "pred_xg_away": 0.809,
+  "pred_xg_away": 0.81,
   "win_home_pct": 54.7,
   "draw_pct": 25.8,
   "win_away_pct": 19.5,
@@ -21998,7 +22032,7 @@
    [
     1,
     0,
-    14.56
+    14.55
    ],
    [
     1,
@@ -22036,7 +22070,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -22121,7 +22155,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.763,
-  "pred_xg_away": 1.161,
+  "pred_xg_away": 1.162,
   "win_home_pct": 51.4,
   "draw_pct": 23.7,
   "win_away_pct": 25.0,
@@ -22256,7 +22290,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.221,
+  "pred_xg_home": 2.22,
   "pred_xg_away": 0.893,
   "win_home_pct": 67.4,
   "draw_pct": 18.9,
@@ -22274,19 +22308,19 @@
     10.96
    ],
    [
-    2,
-    1,
-    9.78
-   ],
-   [
     1,
     0,
-    9.78
+    9.79
+   ],
+   [
+    2,
+    1,
+    9.79
    ],
    [
     1,
     1,
-    8.89
+    8.9
    ],
    [
     3,
@@ -22315,19 +22349,19 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.423
+     "delta_goals": 0.422
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.435
+     "delta_goals": 0.434
     },
     {
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -22395,7 +22429,7 @@
   "win_home_pct": 35.6,
   "draw_pct": 22.6,
   "win_away_pct": 41.8,
-  "xpts_home": 1.3,
+  "xpts_home": 1.29,
   "xpts_away": 1.48,
   "most_likely_scoreline": [
    1,
@@ -22471,9 +22505,9 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -22524,8 +22558,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.35,
-  "pred_xg_away": 1.413,
+  "pred_xg_home": 1.351,
+  "pred_xg_away": 1.414,
   "win_home_pct": 35.7,
   "draw_pct": 25.7,
   "win_away_pct": 38.6,
@@ -22539,7 +22573,7 @@
    [
     1,
     1,
-    12.15
+    12.14
    ],
    [
     0,
@@ -22549,7 +22583,7 @@
    [
     1,
     2,
-    8.5
+    8.51
    ],
    [
     1,
@@ -22565,7 +22599,7 @@
   "over_2_5_pct": 52.2,
   "btts_pct": 56.2,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.06 goals, and the most likely single outcome is a draw at 26%. Projected 1.35-1.41 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.06 goals, and the most likely single outcome is a draw at 26%. Projected 1.35-1.41 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -22583,7 +22617,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.237
+     "delta_goals": -0.236
     },
     {
      "side": "home",
@@ -22607,7 +22641,7 @@
    "rating_snapshot": {
     "home_attack": 0.976,
     "home_defence": 1.114,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -22661,7 +22695,7 @@
   "pred_xg_home": 1.462,
   "pred_xg_away": 1.092,
   "win_home_pct": 45.5,
-  "draw_pct": 26.4,
+  "draw_pct": 26.3,
   "win_away_pct": 28.1,
   "xpts_home": 1.63,
   "xpts_away": 1.11,
@@ -22678,7 +22712,7 @@
    [
     1,
     0,
-    11.26
+    11.25
    ],
    [
     2,
@@ -22688,7 +22722,7 @@
    [
     0,
     1,
-    8.38
+    8.37
    ],
    [
     2,
@@ -22697,7 +22731,7 @@
    ]
   ],
   "over_2_5_pct": 47.0,
-  "btts_pct": 51.1,
+  "btts_pct": 51.2,
   "reasoning": {
    "thesis": "Lille are marginal favourites, worth about 0.37 goals of edge and a 46% win probability -- a lean, not a call. Projected 1.46-1.09 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
    "confidence": {
@@ -22710,8 +22744,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -22792,9 +22826,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.495,
+  "pred_xg_home": 2.493,
   "pred_xg_away": 0.865,
-  "win_home_pct": 72.9,
+  "win_home_pct": 72.8,
   "draw_pct": 16.3,
   "win_away_pct": 10.9,
   "xpts_home": 2.35,
@@ -22807,12 +22841,12 @@
    [
     2,
     0,
-    10.82
+    10.81
    ],
    [
     2,
     1,
-    9.35
+    9.36
    ],
    [
     3,
@@ -22822,7 +22856,7 @@
    [
     1,
     0,
-    8.6
+    8.61
    ],
    [
     3,
@@ -22833,7 +22867,7 @@
   "over_2_5_pct": 65.2,
   "btts_pct": 53.2,
   "reasoning": {
-   "thesis": "Paris FC should win comfortably. The model has them 1.63 goals clear of Le Havre, a 73% win probability. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Le Havre are without Zagadou, which the model treats as a marginal cost given the cover behind them. Projected 2.50-0.86 on expected goals, with 2-0 the single most likely scoreline at 10.8%.",
+   "thesis": "Paris FC should win comfortably. The model has them 1.63 goals clear of Le Havre, a 73% win probability. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Le Havre are without Zagadou, which the model treats as a marginal cost given the cover behind them. Projected 2.49-0.86 on expected goals, with 2-0 the single most likely scoreline at 10.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -22851,7 +22885,7 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.5
+     "delta_goals": 0.499
     },
     {
      "side": "home",
@@ -22886,7 +22920,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 0.835,
     "away_defence": 1.338,
     "league_base": 1.355,
@@ -22941,10 +22975,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.524,
-  "pred_xg_away": 1.913,
+  "pred_xg_away": 1.912,
   "win_home_pct": 30.9,
   "draw_pct": 22.3,
-  "win_away_pct": 46.9,
+  "win_away_pct": 46.8,
   "xpts_home": 1.15,
   "xpts_away": 1.63,
   "most_likely_scoreline": [
@@ -22955,7 +22989,7 @@
    [
     1,
     1,
-    9.46
+    9.47
    ],
    [
     1,
@@ -22979,7 +23013,7 @@
    ]
   ],
   "over_2_5_pct": 66.7,
-  "btts_pct": 66.8,
+  "btts_pct": 66.7,
   "reasoning": {
    "thesis": "Paris Saint-Germain are marginal favourites, worth about 0.39 goals of edge and a 47% win probability -- a lean, not a call. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.52-1.91 on expected goals, with 1-1 the single most likely scoreline at 9.5%.",
    "confidence": {
@@ -22993,7 +23027,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -23077,7 +23111,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.459,
-  "pred_xg_away": 1.338,
+  "pred_xg_away": 1.339,
   "win_home_pct": 40.0,
   "draw_pct": 25.5,
   "win_away_pct": 34.5,
@@ -23091,7 +23125,7 @@
    [
     1,
     1,
-    12.02
+    12.01
    ],
    [
     1,
@@ -23141,19 +23175,19 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.285
+     "delta_goals": 0.286
     },
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.181
+     "delta_goals": 0.18
     }
    ],
    "rating_snapshot": {
@@ -23210,9 +23244,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.906,
-  "pred_xg_away": 2.586,
-  "win_home_pct": 10.8,
+  "pred_xg_home": 0.907,
+  "pred_xg_away": 2.584,
+  "win_home_pct": 10.9,
   "draw_pct": 15.8,
   "win_away_pct": 73.4,
   "xpts_home": 0.48,
@@ -23230,7 +23264,7 @@
    [
     1,
     2,
-    9.22
+    9.23
    ],
    [
     0,
@@ -23245,13 +23279,13 @@
    [
     0,
     1,
-    7.8
+    7.81
    ]
   ],
-  "over_2_5_pct": 67.8,
+  "over_2_5_pct": 67.7,
   "btts_pct": 55.2,
   "reasoning": {
-   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.68 goals clear of Angers, a 73% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.91-2.59 on expected goals, with 0-2 the single most likely scoreline at 10.2%.",
+   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.68 goals clear of Angers, a 73% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.91-2.58 on expected goals, with 0-2 the single most likely scoreline at 10.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -23263,7 +23297,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -23287,7 +23321,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.612
+     "delta_goals": 0.611
     }
    ],
    "rating_snapshot": {
@@ -23344,7 +23378,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.366,
+  "pred_xg_home": 1.367,
   "pred_xg_away": 1.221,
   "win_home_pct": 40.1,
   "draw_pct": 26.6,
@@ -23359,7 +23393,7 @@
    [
     1,
     1,
-    12.67
+    12.66
    ],
    [
     1,
@@ -23382,8 +23416,8 @@
     7.66
    ]
   ],
-  "over_2_5_pct": 47.8,
-  "btts_pct": 52.6,
+  "over_2_5_pct": 47.9,
+  "btts_pct": 52.7,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.15 goals, and the most likely single outcome is a draw at 27%. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.37-1.22 on expected goals, with 1-1 the single most likely scoreline at 12.7%.",
    "confidence": {
@@ -23427,7 +23461,7 @@
    "rating_snapshot": {
     "home_attack": 0.757,
     "home_defence": 1.158,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -23481,9 +23515,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.259,
+  "pred_xg_home": 2.257,
   "pred_xg_away": 1.177,
-  "win_home_pct": 61.7,
+  "win_home_pct": 61.6,
   "draw_pct": 19.6,
   "win_away_pct": 18.7,
   "xpts_home": 2.05,
@@ -23501,7 +23535,7 @@
    [
     1,
     1,
-    8.64
+    8.65
    ],
    [
     2,
@@ -23540,7 +23574,7 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.459
+     "delta_goals": 0.458
     },
     {
      "side": "home",
@@ -23617,7 +23651,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.02,
+  "pred_xg_home": 2.019,
   "pred_xg_away": 2.069,
   "win_home_pct": 38.8,
   "draw_pct": 20.6,
@@ -23637,7 +23671,7 @@
    [
     1,
     2,
-    7.24
+    7.25
    ],
    [
     2,
@@ -23688,7 +23722,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -23698,7 +23732,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.215,
     "away_defence": 0.969,
@@ -23753,7 +23787,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.985,
+  "pred_xg_home": 1.986,
   "pred_xg_away": 1.343,
   "win_home_pct": 52.3,
   "draw_pct": 21.9,
@@ -23778,7 +23812,7 @@
    [
     2,
     0,
-    7.06
+    7.07
    ],
    [
     1,
@@ -23888,7 +23922,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.678,
-  "pred_xg_away": 1.046,
+  "pred_xg_away": 1.047,
   "win_home_pct": 52.0,
   "draw_pct": 24.4,
   "win_away_pct": 23.5,
@@ -23917,7 +23951,7 @@
    [
     2,
     0,
-    9.24
+    9.23
    ],
    [
     0,
@@ -23964,12 +23998,12 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.318
+     "delta_goals": -0.317
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 1.007,
     "away_defence": 0.912,
     "league_base": 1.355,
@@ -24021,7 +24055,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.497,
+  "pred_xg_home": 1.498,
   "pred_xg_away": 1.286,
   "win_home_pct": 42.1,
   "draw_pct": 25.4,
@@ -24036,7 +24070,7 @@
    [
     1,
     1,
-    12.02
+    12.01
    ],
    [
     1,
@@ -24046,12 +24080,12 @@
    [
     2,
     1,
-    8.91
+    8.92
    ],
    [
     0,
     1,
-    7.84
+    7.83
    ],
    [
     1,
@@ -24155,7 +24189,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.244,
+  "pred_xg_home": 1.245,
   "pred_xg_away": 0.882,
   "win_home_pct": 44.5,
   "draw_pct": 29.3,
@@ -24170,7 +24204,7 @@
    [
     1,
     0,
-    14.72
+    14.71
    ],
    [
     1,
@@ -24180,23 +24214,23 @@
    [
     0,
     0,
-    12.05
+    12.03
    ],
    [
     0,
     1,
-    10.4
+    10.39
    ],
    [
     2,
     0,
-    9.24
+    9.23
    ]
   ],
-  "over_2_5_pct": 35.7,
-  "btts_pct": 41.8,
+  "over_2_5_pct": 35.8,
+  "btts_pct": 41.9,
   "reasoning": {
-   "thesis": "Lyon are marginal favourites, worth about 0.36 goals of edge and a 44% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.24-0.88 on expected goals, with 1-0 the single most likely scoreline at 14.7%.",
+   "thesis": "Lyon are marginal favourites, worth about 0.36 goals of edge and a 44% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.25-0.88 on expected goals, with 1-0 the single most likely scoreline at 14.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -24214,7 +24248,7 @@
      "side": "home",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.268
+     "delta_goals": -0.267
     },
     {
      "side": "home",
@@ -24226,7 +24260,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -24236,7 +24270,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 0.793,
     "away_defence": 0.789,
@@ -24289,8 +24323,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.121,
-  "pred_xg_away": 1.46,
+  "pred_xg_home": 1.122,
+  "pred_xg_away": 1.461,
   "win_home_pct": 28.9,
   "draw_pct": 26.3,
   "win_away_pct": 44.8,
@@ -24309,7 +24343,7 @@
    [
     0,
     1,
-    10.93
+    10.92
    ],
    [
     1,
@@ -24354,7 +24388,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.219
+     "delta_goals": 0.22
     },
     {
      "side": "away",
@@ -24366,11 +24400,11 @@
      "side": "away",
      "label": "Troyes defence",
      "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.097
+     "delta_goals": 0.098
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 1.006,
     "away_defence": 0.856,
@@ -24423,7 +24457,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.104,
+  "pred_xg_home": 1.105,
   "pred_xg_away": 1.127,
   "win_home_pct": 34.9,
   "draw_pct": 29.1,
@@ -24443,7 +24477,7 @@
    [
     0,
     1,
-    11.98
+    11.97
    ],
    [
     1,
@@ -24453,7 +24487,7 @@
    [
     0,
     0,
-    10.87
+    10.86
    ],
    [
     1,
@@ -24475,14 +24509,14 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.27
+     "delta_goals": -0.269
     },
     {
      "side": "home",
@@ -24500,14 +24534,14 @@
      "side": "away",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.353
+     "delta_goals": -0.352
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.855,
     "home_defence": 0.762,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -24557,7 +24591,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.154,
+  "pred_xg_home": 2.153,
   "pred_xg_away": 1.091,
   "win_home_pct": 61.5,
   "draw_pct": 20.2,
@@ -24577,7 +24611,7 @@
    [
     1,
     1,
-    9.24
+    9.25
    ],
    [
     2,
@@ -24616,19 +24650,19 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.41
+     "delta_goals": 0.409
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.422
+     "delta_goals": 0.421
     },
     {
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -24716,7 +24750,7 @@
    [
     1,
     2,
-    7.33
+    7.32
    ],
    [
     1,
@@ -24744,7 +24778,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -24768,7 +24802,7 @@
      "side": "away",
      "label": "Lens defence",
      "detail": "solid (0.97x league average conceded)",
-     "delta_goals": -0.046
+     "delta_goals": -0.047
     }
    ],
    "rating_snapshot": {
@@ -24827,7 +24861,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.842,
+  "pred_xg_home": 2.841,
   "pred_xg_away": 0.764,
   "win_home_pct": 80.0,
   "draw_pct": 12.8,
@@ -24842,12 +24876,12 @@
    [
     2,
     0,
-    10.97
+    10.98
    ],
    [
     3,
     0,
-    10.4
+    10.39
    ],
    [
     2,
@@ -24866,7 +24900,7 @@
    ]
   ],
   "over_2_5_pct": 69.8,
-  "btts_pct": 50.3,
+  "btts_pct": 50.4,
   "reasoning": {
    "thesis": "Paris Saint-Germain should win comfortably. The model has them 2.08 goals clear of Auxerre, a 80% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.84-0.76 on expected goals, with 2-0 the single most likely scoreline at 11.0%.",
    "confidence": {
@@ -24969,7 +25003,7 @@
   "win_home_pct": 49.6,
   "draw_pct": 23.6,
   "win_away_pct": 26.8,
-  "xpts_home": 1.72,
+  "xpts_home": 1.73,
   "xpts_away": 1.04,
   "most_likely_scoreline": [
    1,
@@ -25100,9 +25134,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.768,
-  "pred_xg_away": 2.243,
-  "win_home_pct": 30.7,
+  "pred_xg_home": 1.767,
+  "pred_xg_away": 2.242,
+  "win_home_pct": 30.8,
   "draw_pct": 20.3,
   "win_away_pct": 48.9,
   "xpts_home": 1.13,
@@ -25120,7 +25154,7 @@
    [
     1,
     1,
-    7.25
+    7.26
    ],
    [
     2,
@@ -25135,13 +25169,13 @@
    [
     1,
     3,
-    6.03
+    6.02
    ]
   ],
   "over_2_5_pct": 76.3,
   "btts_pct": 74.2,
   "reasoning": {
-   "thesis": "Rennes are clear favourites, projected 0.47 goals better than Le Havre on the day, which prices the win at 49%. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.77-2.24 on expected goals, with 1-2 the single most likely scoreline at 8.1%.",
+   "thesis": "Rennes are clear favourites, projected 0.48 goals better than Le Havre on the day, which prices the win at 49%. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.77-2.24 on expected goals, with 1-2 the single most likely scoreline at 8.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -25159,7 +25193,7 @@
      "side": "home",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.291
+     "delta_goals": 0.29
     },
     {
      "side": "home",
@@ -25177,13 +25211,13 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.567
+     "delta_goals": 0.566
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.835,
     "home_defence": 1.338,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -25235,7 +25269,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.544,
-  "pred_xg_away": 1.215,
+  "pred_xg_away": 1.216,
   "win_home_pct": 44.8,
   "draw_pct": 25.3,
   "win_away_pct": 29.9,
@@ -25249,12 +25283,12 @@
    [
     1,
     1,
-    12.0
+    11.99
    ],
    [
     1,
     0,
-    9.67
+    9.66
    ],
    [
     2,
@@ -25269,7 +25303,7 @@
    [
     2,
     0,
-    7.55
+    7.54
    ]
   ],
   "over_2_5_pct": 52.1,
@@ -25287,13 +25321,13 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.168
+     "delta_goals": 0.167
     },
     {
      "side": "home",
@@ -25368,8 +25402,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.463,
-  "pred_xg_away": 1.288,
+  "pred_xg_home": 1.464,
+  "pred_xg_away": 1.289,
   "win_home_pct": 41.2,
   "draw_pct": 25.6,
   "win_away_pct": 33.2,
@@ -25388,7 +25422,7 @@
    [
     1,
     0,
-    9.23
+    9.22
    ],
    [
     2,
@@ -25451,7 +25485,7 @@
    "rating_snapshot": {
     "home_attack": 1.058,
     "home_defence": 1.016,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -25517,7 +25551,7 @@
    [
     1,
     1,
-    10.24
+    10.25
    ],
    [
     2,
@@ -25532,7 +25566,7 @@
    [
     2,
     0,
-    7.61
+    7.6
    ],
    [
     1,
@@ -25567,7 +25601,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.372
+     "delta_goals": 0.371
     },
     {
      "side": "away",
@@ -25770,11 +25804,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.629,
-  "pred_xg_away": 1.482,
+  "pred_xg_home": 1.628,
+  "pred_xg_away": 1.481,
   "win_home_pct": 41.2,
   "draw_pct": 23.9,
-  "win_away_pct": 34.9,
+  "win_away_pct": 34.8,
   "xpts_home": 1.48,
   "xpts_away": 1.28,
   "most_likely_scoreline": [
@@ -25800,7 +25834,7 @@
    [
     1,
     0,
-    7.16
+    7.17
    ],
    [
     0,
@@ -25823,13 +25857,13 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.331
+     "delta_goals": 0.33
     },
     {
      "side": "home",
@@ -25847,7 +25881,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.351
+     "delta_goals": 0.35
     }
    ],
    "rating_snapshot": {
@@ -25905,7 +25939,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.711,
-  "pred_xg_away": 1.513,
+  "pred_xg_away": 1.512,
   "win_home_pct": 42.5,
   "draw_pct": 23.4,
   "win_away_pct": 34.1,
@@ -26042,7 +26076,7 @@
   "season": "2026-27",
   "pred_xg_home": 2.13,
   "pred_xg_away": 0.787,
-  "win_home_pct": 68.3,
+  "win_home_pct": 68.2,
   "draw_pct": 19.2,
   "win_away_pct": 12.5,
   "xpts_home": 2.24,
@@ -26055,7 +26089,7 @@
    [
     2,
     0,
-    12.28
+    12.27
    ],
    [
     1,
@@ -26075,7 +26109,7 @@
    [
     3,
     0,
-    8.72
+    8.71
    ]
   ],
   "over_2_5_pct": 55.8,
@@ -26117,12 +26151,12 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.239
+     "delta_goals": -0.238
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 0.757,
     "away_defence": 1.158,
     "league_base": 1.355,
@@ -26177,8 +26211,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.643,
-  "pred_xg_away": 1.501,
-  "win_home_pct": 41.2,
+  "pred_xg_away": 1.502,
+  "win_home_pct": 41.1,
   "draw_pct": 23.8,
   "win_away_pct": 35.1,
   "xpts_home": 1.47,
@@ -26241,13 +26275,13 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.322
+     "delta_goals": 0.321
     },
     {
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -26312,7 +26346,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.644,
+  "pred_xg_home": 1.645,
   "pred_xg_away": 1.35,
   "win_home_pct": 44.3,
   "draw_pct": 24.2,
@@ -26353,7 +26387,7 @@
   "over_2_5_pct": 57.6,
   "btts_pct": 59.9,
   "reasoning": {
-   "thesis": "Rennes are marginal favourites, worth about 0.29 goals of edge and a 44% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.64-1.35 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Rennes are marginal favourites, worth about 0.29 goals of edge and a 44% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.65-1.35 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -26371,7 +26405,7 @@
      "side": "home",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.354
+     "delta_goals": -0.353
     },
     {
      "side": "home",
@@ -26383,7 +26417,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -26393,7 +26427,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 0.793,
     "away_defence": 0.789,
@@ -26446,7 +26480,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.052,
+  "pred_xg_home": 2.053,
   "pred_xg_away": 1.219,
   "win_home_pct": 56.5,
   "draw_pct": 21.3,
@@ -26471,7 +26505,7 @@
    [
     2,
     0,
-    8.0
+    7.99
    ],
    [
     1,
@@ -26529,7 +26563,7 @@
    "rating_snapshot": {
     "home_attack": 1.137,
     "home_defence": 1.156,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -26580,10 +26614,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.201,
+  "pred_xg_home": 1.202,
   "pred_xg_away": 0.951,
   "win_home_pct": 41.6,
-  "draw_pct": 29.5,
+  "draw_pct": 29.4,
   "win_away_pct": 28.9,
   "xpts_home": 1.54,
   "xpts_away": 1.16,
@@ -26595,7 +26629,7 @@
    [
     1,
     0,
-    13.84
+    13.83
    ],
    [
     1,
@@ -26605,20 +26639,20 @@
    [
     0,
     0,
-    11.75
+    11.74
    ],
    [
     0,
     1,
-    10.93
+    10.92
    ],
    [
     2,
     0,
-    8.39
+    8.38
    ]
   ],
-  "over_2_5_pct": 36.4,
+  "over_2_5_pct": 36.5,
   "btts_pct": 43.0,
   "reasoning": {
    "thesis": "Lyon are marginal favourites, worth about 0.25 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.20-0.95 on expected goals, with 1-0 the single most likely scoreline at 13.8%.",
@@ -26650,8 +26684,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -26661,7 +26695,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 0.855,
     "away_defence": 0.762,
@@ -26734,7 +26768,7 @@
    [
     0,
     1,
-    10.83
+    10.82
    ],
    [
     1,
@@ -26779,7 +26813,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.213
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -26791,7 +26825,7 @@
      "side": "away",
      "label": "Auxerre defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.216
+     "delta_goals": 0.215
     }
    ],
    "rating_snapshot": {
@@ -26851,10 +26885,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.283,
-  "pred_xg_away": 1.825,
-  "win_home_pct": 26.8,
+  "pred_xg_away": 1.824,
+  "win_home_pct": 26.9,
   "draw_pct": 23.1,
-  "win_away_pct": 50.1,
+  "win_away_pct": 50.0,
   "xpts_home": 1.04,
   "xpts_away": 1.73,
   "most_likely_scoreline": [
@@ -26865,7 +26899,7 @@
    [
     1,
     1,
-    10.56
+    10.57
    ],
    [
     1,
@@ -26880,12 +26914,12 @@
    [
     0,
     2,
-    7.45
+    7.44
    ],
    [
     2,
     1,
-    6.71
+    6.72
    ]
   ],
   "over_2_5_pct": 60.0,
@@ -26927,7 +26961,7 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.461
+     "delta_goals": 0.46
     }
    ],
    "rating_snapshot": {
@@ -26984,7 +27018,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.681,
+  "pred_xg_home": 2.68,
   "pred_xg_away": 0.949,
   "win_home_pct": 74.0,
   "draw_pct": 15.2,
@@ -27004,7 +27038,7 @@
    [
     2,
     1,
-    9.04
+    9.05
    ],
    [
     3,
@@ -27037,7 +27071,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -27049,13 +27083,13 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.525
+     "delta_goals": 0.524
     },
     {
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -27135,7 +27169,7 @@
    [
     1,
     1,
-    12.47
+    12.46
    ],
    [
     1,
@@ -27155,7 +27189,7 @@
    [
     0,
     1,
-    8.19
+    8.18
    ]
   ],
   "over_2_5_pct": 46.4,
@@ -27173,7 +27207,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -27258,7 +27292,7 @@
   "pred_xg_away": 1.564,
   "win_home_pct": 36.3,
   "draw_pct": 24.2,
-  "win_away_pct": 39.5,
+  "win_away_pct": 39.4,
   "xpts_home": 1.33,
   "xpts_away": 1.43,
   "most_likely_scoreline": [
@@ -27279,7 +27313,7 @@
    [
     2,
     1,
-    8.19
+    8.2
    ],
    [
     0,
@@ -27313,7 +27347,7 @@
      "side": "home",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.158
+     "delta_goals": -0.157
     },
     {
      "side": "home",
@@ -27449,7 +27483,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.3
+     "delta_goals": -0.299
     },
     {
      "side": "home",
@@ -27471,9 +27505,9 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -27524,7 +27558,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.367,
+  "pred_xg_home": 1.368,
   "pred_xg_away": 1.502,
   "win_home_pct": 34.4,
   "draw_pct": 25.1,
@@ -27549,12 +27583,12 @@
    [
     0,
     1,
-    8.42
+    8.41
    ],
    [
     2,
     1,
-    7.96
+    7.97
    ],
    [
     1,
@@ -27565,7 +27599,7 @@
   "over_2_5_pct": 54.7,
   "btts_pct": 58.0,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.14 goals, and the most likely single outcome is a draw at 25%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.37-1.50 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.13 goals, and the most likely single outcome is a draw at 25%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.37-1.50 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -27583,7 +27617,7 @@
      "side": "home",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.334
+     "delta_goals": -0.333
     },
     {
      "side": "home",
@@ -27608,7 +27642,7 @@
     "home_attack": 1.058,
     "home_defence": 1.016,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -27658,7 +27692,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.998,
+  "pred_xg_home": 0.999,
   "pred_xg_away": 1.241,
   "win_home_pct": 29.6,
   "draw_pct": 28.8,
@@ -27678,17 +27712,17 @@
    [
     0,
     1,
-    13.1
+    13.09
    ],
    [
     0,
     0,
-    10.78
+    10.77
    ],
    [
     1,
     0,
-    10.52
+    10.51
    ],
    [
     0,
@@ -27728,8 +27762,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -27739,7 +27773,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 0.855,
     "away_defence": 0.762,
@@ -27792,9 +27826,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.837,
+  "pred_xg_home": 2.836,
   "pred_xg_away": 1.147,
-  "win_home_pct": 72.3,
+  "win_home_pct": 72.2,
   "draw_pct": 15.2,
   "win_away_pct": 12.6,
   "xpts_home": 2.32,
@@ -27807,12 +27841,12 @@
    [
     2,
     1,
-    8.59
+    8.6
    ],
    [
     3,
     1,
-    8.13
+    8.12
    ],
    [
     2,
@@ -27827,7 +27861,7 @@
    [
     1,
     1,
-    6.11
+    6.12
    ]
   ],
   "over_2_5_pct": 75.9,
@@ -27851,7 +27885,7 @@
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.308
+     "delta_goals": 0.307
     },
     {
      "side": "home",
@@ -27961,7 +27995,7 @@
    [
     0,
     2,
-    7.18
+    7.17
    ]
   ],
   "over_2_5_pct": 56.7,
@@ -28062,11 +28096,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.35,
+  "pred_xg_home": 2.348,
   "pred_xg_away": 1.482,
-  "win_home_pct": 56.9,
+  "win_home_pct": 56.8,
   "draw_pct": 19.6,
-  "win_away_pct": 23.5,
+  "win_away_pct": 23.6,
   "xpts_home": 1.9,
   "xpts_away": 0.9,
   "most_likely_scoreline": [
@@ -28087,7 +28121,7 @@
    [
     3,
     1,
-    6.95
+    6.94
    ],
    [
     2,
@@ -28139,13 +28173,13 @@
      "side": "away",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.195
+     "delta_goals": -0.194
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.11,
     "home_defence": 0.884,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -28196,8 +28230,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.225,
-  "pred_xg_away": 2.199,
+  "pred_xg_home": 1.224,
+  "pred_xg_away": 2.198,
   "win_home_pct": 20.4,
   "draw_pct": 20.2,
   "win_away_pct": 59.4,
@@ -28237,7 +28271,7 @@
   "over_2_5_pct": 66.5,
   "btts_pct": 62.9,
   "reasoning": {
-   "thesis": "Paris Saint-Germain should win comfortably. The model has them 0.97 goals clear of Le Mans, a 59% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.23-2.20 on expected goals, with 1-2 the single most likely scoreline at 9.7%.",
+   "thesis": "Paris Saint-Germain should win comfortably. The model has them 0.97 goals clear of Le Mans, a 59% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.22-2.20 on expected goals, with 1-2 the single most likely scoreline at 9.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -28350,7 +28384,7 @@
    [
     1,
     0,
-    11.8
+    11.79
    ],
    [
     2,
@@ -28365,11 +28399,11 @@
    [
     0,
     1,
-    8.11
+    8.1
    ]
   ],
   "over_2_5_pct": 46.4,
-  "btts_pct": 50.1,
+  "btts_pct": 50.2,
   "reasoning": {
    "thesis": "Lille are clear favourites, projected 0.46 goals better than Nice on the day, which prices the win at 48%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.50-1.03 on expected goals, with 1-1 the single most likely scoreline at 12.4%.",
    "confidence": {
@@ -28382,8 +28416,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -28407,7 +28441,7 @@
      "side": "away",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.324
+     "delta_goals": -0.323
     }
    ],
    "rating_snapshot": {
@@ -28467,7 +28501,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.787,
-  "pred_xg_away": 0.892,
+  "pred_xg_away": 0.893,
   "win_home_pct": 58.4,
   "draw_pct": 23.2,
   "win_away_pct": 18.4,
@@ -28491,21 +28525,21 @@
    [
     2,
     0,
-    10.96
+    10.95
    ],
    [
     2,
     1,
-    9.77
+    9.78
    ],
    [
     0,
     0,
-    6.97
+    6.96
    ]
   ],
   "over_2_5_pct": 50.1,
-  "btts_pct": 49.2,
+  "btts_pct": 49.3,
   "reasoning": {
    "thesis": "Lorient are clear favourites, projected 0.89 goals better than Le Havre on the day, which prices the win at 58%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.79-0.89 on expected goals, with 1-0 the single most likely scoreline at 12.2%.",
    "confidence": {
@@ -28519,7 +28553,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -28543,7 +28577,7 @@
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.239
+     "delta_goals": -0.238
     }
    ],
    "rating_snapshot": {
@@ -28638,7 +28672,7 @@
     7.48
    ]
   ],
-  "over_2_5_pct": 54.9,
+  "over_2_5_pct": 55.0,
   "btts_pct": 58.2,
   "reasoning": {
    "thesis": "Lyon are marginal favourites, worth about 0.18 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.53-1.35 on expected goals, with 1-1 the single most likely scoreline at 11.7%.",
@@ -28671,7 +28705,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -28681,7 +28715,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.215,
     "away_defence": 0.969,
@@ -28751,7 +28785,7 @@
    [
     2,
     1,
-    9.34
+    9.35
    ],
    [
     2,
@@ -28795,7 +28829,7 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.478
+     "delta_goals": 0.477
     },
     {
      "side": "home",
@@ -28807,7 +28841,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -28885,7 +28919,7 @@
    [
     1,
     0,
-    12.14
+    12.13
    ],
    [
     2,
@@ -28895,7 +28929,7 @@
    [
     1,
     1,
-    9.98
+    9.99
    ],
    [
     2,
@@ -28905,7 +28939,7 @@
    [
     3,
     0,
-    7.92
+    7.91
    ]
   ],
   "over_2_5_pct": 52.6,
@@ -28947,13 +28981,13 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.246
+     "delta_goals": -0.245
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
-    "away_attack": 0.778,
+    "home_defence": 0.768,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -29024,7 +29058,7 @@
    [
     1,
     0,
-    9.7
+    9.69
    ],
    [
     2,
@@ -29139,7 +29173,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 0.934,
-  "pred_xg_away": 1.938,
+  "pred_xg_away": 1.937,
   "win_home_pct": 17.5,
   "draw_pct": 21.8,
   "win_away_pct": 60.7,
@@ -29158,7 +29192,7 @@
    [
     0,
     2,
-    10.63
+    10.62
    ],
    [
     1,
@@ -29168,16 +29202,16 @@
    [
     1,
     2,
-    9.92
+    9.93
    ],
    [
     0,
     3,
-    6.87
+    6.86
    ]
   ],
   "over_2_5_pct": 54.7,
-  "btts_pct": 52.0,
+  "btts_pct": 52.1,
   "reasoning": {
    "thesis": "Paris FC should win comfortably. The model has them 1.00 goals clear of Angers, a 61% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.93-1.94 on expected goals, with 0-1 the single most likely scoreline at 10.9%.",
    "confidence": {
@@ -29191,7 +29225,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -29215,14 +29249,14 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.459
+     "delta_goals": 0.458
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.723,
     "home_defence": 1.31,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -29276,7 +29310,7 @@
   "pred_xg_away": 1.697,
   "win_home_pct": 25.8,
   "draw_pct": 24.2,
-  "win_away_pct": 50.0,
+  "win_away_pct": 49.9,
   "xpts_home": 1.02,
   "xpts_away": 1.74,
   "most_likely_scoreline": [
@@ -29302,7 +29336,7 @@
    [
     0,
     2,
-    8.32
+    8.31
    ],
    [
     1,
@@ -29311,7 +29345,7 @@
    ]
   ],
   "over_2_5_pct": 54.3,
-  "btts_pct": 56.0,
+  "btts_pct": 56.1,
   "reasoning": {
    "thesis": "Lyon are clear favourites, projected 0.54 goals better than Le Havre on the day, which prices the win at 50%. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.16-1.70 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
    "confidence": {
@@ -29349,13 +29383,13 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.429
+     "delta_goals": 0.428
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.835,
     "home_defence": 1.338,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -29445,7 +29479,7 @@
    ]
   ],
   "over_2_5_pct": 62.3,
-  "btts_pct": 56.9,
+  "btts_pct": 57.0,
   "reasoning": {
    "thesis": "Lens should win comfortably. The model has them 1.17 goals clear of Troyes, a 64% win probability. Projected 2.19-1.02 on expected goals, with 2-1 the single most likely scoreline at 9.9%.",
    "confidence": {
@@ -29459,7 +29493,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -29489,7 +29523,7 @@
    "rating_snapshot": {
     "home_attack": 1.215,
     "home_defence": 0.969,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -29542,7 +29576,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.136,
+  "pred_xg_home": 1.137,
   "pred_xg_away": 0.818,
   "win_home_pct": 42.9,
   "draw_pct": 31.0,
@@ -29557,12 +29591,12 @@
    [
     1,
     0,
-    15.98
+    15.97
    ],
    [
     0,
     0,
-    14.3
+    14.28
    ],
    [
     1,
@@ -29572,7 +29606,7 @@
    [
     0,
     1,
-    11.47
+    11.46
    ],
    [
     2,
@@ -29581,7 +29615,7 @@
    ]
   ],
   "over_2_5_pct": 31.1,
-  "btts_pct": 38.0,
+  "btts_pct": 38.1,
   "reasoning": {
    "thesis": "Lille are marginal favourites, worth about 0.32 goals of edge and a 43% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.14-0.82 on expected goals, with 1-0 the single most likely scoreline at 16.0%.",
    "confidence": {
@@ -29594,8 +29628,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -29613,7 +29647,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -29810,7 +29844,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.955,
+  "pred_xg_home": 1.954,
   "pred_xg_away": 1.067,
   "win_home_pct": 57.9,
   "draw_pct": 21.9,
@@ -29825,7 +29859,7 @@
    [
     1,
     1,
-    10.25
+    10.26
    ],
    [
     2,
@@ -29851,7 +29885,7 @@
   "over_2_5_pct": 58.2,
   "btts_pct": 56.4,
   "reasoning": {
-   "thesis": "Nice are clear favourites, projected 0.89 goals better than Auxerre on the day, which prices the win at 58%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.96-1.07 on expected goals, with 1-1 the single most likely scoreline at 10.2%.",
+   "thesis": "Nice are clear favourites, projected 0.89 goals better than Auxerre on the day, which prices the win at 58%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.95-1.07 on expected goals, with 1-1 the single most likely scoreline at 10.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -29875,7 +29909,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.383
+     "delta_goals": 0.382
     },
     {
      "side": "away",
@@ -30159,11 +30193,11 @@
      "side": "away",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.351
+     "delta_goals": 0.35
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.007,
     "away_defence": 0.912,
@@ -30217,7 +30251,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.06,
-  "pred_xg_away": 1.564,
+  "pred_xg_away": 1.565,
   "win_home_pct": 49.2,
   "draw_pct": 21.4,
   "win_away_pct": 29.4,
@@ -30275,7 +30309,7 @@
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.224
+     "delta_goals": 0.223
     },
     {
      "side": "home",
@@ -30375,7 +30409,7 @@
    [
     0,
     0,
-    10.03
+    10.02
    ],
    [
     1,
@@ -30385,7 +30419,7 @@
    [
     0,
     2,
-    8.91
+    8.9
    ]
   ],
   "over_2_5_pct": 40.7,
@@ -30420,8 +30454,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -30487,10 +30521,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.599,
-  "pred_xg_away": 1.204,
+  "pred_xg_away": 1.205,
   "win_home_pct": 46.4,
   "draw_pct": 24.9,
-  "win_away_pct": 28.6,
+  "win_away_pct": 28.7,
   "xpts_home": 1.64,
   "xpts_away": 1.11,
   "most_likely_scoreline": [
@@ -30516,7 +30550,7 @@
    [
     2,
     0,
-    7.75
+    7.74
    ],
    [
     0,
@@ -30524,10 +30558,10 @@
     7.19
    ]
   ],
-  "over_2_5_pct": 53.1,
+  "over_2_5_pct": 53.2,
   "btts_pct": 56.0,
   "reasoning": {
-   "thesis": "Brest are marginal favourites, worth about 0.40 goals of edge and a 46% win probability -- a lean, not a call. Projected 1.60-1.20 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
+   "thesis": "Brest are marginal favourites, worth about 0.39 goals of edge and a 46% win probability -- a lean, not a call. Projected 1.60-1.21 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -30624,7 +30658,7 @@
   "pred_xg_away": 1.648,
   "win_home_pct": 29.2,
   "draw_pct": 24.4,
-  "win_away_pct": 46.4,
+  "win_away_pct": 46.3,
   "xpts_home": 1.12,
   "xpts_away": 1.63,
   "most_likely_scoreline": [
@@ -30635,7 +30669,7 @@
    [
     1,
     1,
-    11.44
+    11.43
    ],
    [
     1,
@@ -30645,7 +30679,7 @@
    [
     0,
     1,
-    8.88
+    8.87
    ],
    [
     0,
@@ -30679,7 +30713,7 @@
      "side": "home",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.308
+     "delta_goals": -0.307
     },
     {
      "side": "home",
@@ -30704,7 +30738,7 @@
     "home_attack": 0.976,
     "home_defence": 1.114,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -30755,7 +30789,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.749,
-  "pred_xg_away": 0.772,
+  "pred_xg_away": 0.773,
   "win_home_pct": 60.6,
   "draw_pct": 23.4,
   "win_away_pct": 16.1,
@@ -30769,17 +30803,17 @@
    [
     1,
     0,
-    13.95
+    13.94
    ],
    [
     2,
     0,
-    12.29
+    12.28
    ],
    [
     1,
     1,
-    10.95
+    10.96
    ],
    [
     2,
@@ -30807,7 +30841,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -30825,13 +30859,13 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.207
+     "delta_goals": -0.206
     }
    ],
    "rating_snapshot": {
@@ -30969,7 +31003,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.007,
     "away_defence": 0.912,
@@ -31022,8 +31056,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.408,
-  "pred_xg_away": 1.938,
+  "pred_xg_home": 2.407,
+  "pred_xg_away": 1.937,
   "win_home_pct": 48.9,
   "draw_pct": 19.5,
   "win_away_pct": 31.6,
@@ -31047,7 +31081,7 @@
    [
     1,
     1,
-    6.1
+    6.11
    ],
    [
     1,
@@ -31057,11 +31091,11 @@
    [
     3,
     1,
-    5.84
+    5.85
    ]
   ],
   "over_2_5_pct": 80.8,
-  "btts_pct": 78.0,
+  "btts_pct": 77.9,
   "reasoning": {
    "thesis": "Marseille are clear favourites, projected 0.47 goals better than Rennes on the day, which prices the win at 49%. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.41-1.94 on expected goals, with 2-1 the single most likely scoreline at 7.3%.",
    "confidence": {
@@ -31081,7 +31115,7 @@
      "side": "home",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.396
+     "delta_goals": 0.395
     },
     {
      "side": "home",
@@ -31099,13 +31133,13 @@
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.262
+     "delta_goals": 0.261
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.137,
     "home_defence": 1.156,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -31156,7 +31190,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.385,
+  "pred_xg_home": 2.384,
   "pred_xg_away": 1.149,
   "win_home_pct": 64.7,
   "draw_pct": 18.5,
@@ -31191,13 +31225,13 @@
    [
     1,
     0,
-    6.89
+    6.9
    ]
   ],
   "over_2_5_pct": 68.5,
   "btts_pct": 62.1,
   "reasoning": {
-   "thesis": "Strasbourg should win comfortably. The model has them 1.24 goals clear of Le Havre, a 65% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.38-1.15 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
+   "thesis": "Strasbourg should win comfortably. The model has them 1.23 goals clear of Le Havre, a 65% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.38-1.15 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -31215,13 +31249,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.485
+     "delta_goals": 0.484
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.467
+     "delta_goals": 0.466
     },
     {
      "side": "away",
@@ -31371,7 +31405,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 1.002,
     "away_defence": 1.04,
@@ -31426,9 +31460,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.378,
+  "pred_xg_home": 2.377,
   "pred_xg_away": 1.226,
-  "win_home_pct": 62.9,
+  "win_home_pct": 62.8,
   "draw_pct": 18.8,
   "win_away_pct": 18.3,
   "xpts_home": 2.07,
@@ -31441,7 +31475,7 @@
    [
     2,
     1,
-    9.43
+    9.44
    ],
    [
     1,
@@ -31497,7 +31531,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -31615,7 +31649,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -31699,10 +31733,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.463,
-  "pred_xg_away": 1.817,
+  "pred_xg_away": 1.816,
   "win_home_pct": 31.1,
   "draw_pct": 22.9,
-  "win_away_pct": 46.0,
+  "win_away_pct": 45.9,
   "xpts_home": 1.16,
   "xpts_away": 1.61,
   "most_likely_scoreline": [
@@ -31775,7 +31809,7 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.459
+     "delta_goals": 0.458
     }
    ],
    "rating_snapshot": {
@@ -31887,7 +31921,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -31971,7 +32005,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.664,
-  "pred_xg_away": 1.173,
+  "pred_xg_away": 1.174,
   "win_home_pct": 48.7,
   "draw_pct": 24.5,
   "win_away_pct": 26.8,
@@ -32005,10 +32039,10 @@
    [
     0,
     1,
-    6.77
+    6.76
    ]
   ],
-  "over_2_5_pct": 53.9,
+  "over_2_5_pct": 54.0,
   "btts_pct": 56.1,
   "reasoning": {
    "thesis": "Lille are clear favourites, projected 0.49 goals better than Marseille on the day, which prices the win at 49%. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.66-1.17 on expected goals, with 1-1 the single most likely scoreline at 11.5%.",
@@ -32022,14 +32056,14 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.181
+     "delta_goals": 0.18
     },
     {
      "side": "home",
@@ -32104,8 +32138,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.391,
-  "pred_xg_away": 1.085,
+  "pred_xg_home": 1.392,
+  "pred_xg_away": 1.086,
   "win_home_pct": 43.8,
   "draw_pct": 27.0,
   "win_away_pct": 29.2,
@@ -32119,12 +32153,12 @@
    [
     1,
     1,
-    12.81
+    12.8
    ],
    [
     1,
     0,
-    11.57
+    11.56
    ],
    [
     0,
@@ -32139,13 +32173,13 @@
    [
     0,
     0,
-    8.52
+    8.51
    ]
   ],
   "over_2_5_pct": 45.0,
   "btts_pct": 49.9,
   "reasoning": {
-   "thesis": "Monaco are marginal favourites, worth about 0.31 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.39-1.08 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
+   "thesis": "Monaco are marginal favourites, worth about 0.31 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.39-1.09 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -32163,7 +32197,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.244
+     "delta_goals": -0.243
     },
     {
      "side": "home",
@@ -32187,7 +32221,7 @@
    "rating_snapshot": {
     "home_attack": 1.006,
     "home_defence": 0.856,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -32239,10 +32273,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.626,
-  "pred_xg_away": 1.153,
+  "pred_xg_away": 1.154,
   "win_home_pct": 48.2,
   "draw_pct": 24.8,
-  "win_away_pct": 26.9,
+  "win_away_pct": 27.0,
   "xpts_home": 1.7,
   "xpts_away": 1.06,
   "most_likely_scoreline": [
@@ -32258,7 +32292,7 @@
    [
     1,
     0,
-    9.99
+    9.98
    ],
    [
     2,
@@ -32268,7 +32302,7 @@
    [
     2,
     0,
-    8.21
+    8.2
    ],
    [
     0,
@@ -32297,7 +32331,7 @@
      "side": "home",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.172
+     "delta_goals": -0.171
     },
     {
      "side": "home",
@@ -32315,12 +32349,12 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.35
+     "delta_goals": -0.349
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 1.11,
     "away_defence": 0.884,
     "league_base": 1.355,
@@ -32372,7 +32406,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.085,
+  "pred_xg_home": 3.083,
   "pred_xg_away": 1.248,
   "win_home_pct": 73.9,
   "draw_pct": 14.0,
@@ -32410,7 +32444,7 @@
     6.18
    ]
   ],
-  "over_2_5_pct": 80.7,
+  "over_2_5_pct": 80.6,
   "btts_pct": 68.1,
   "reasoning": {
    "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.84 goals clear of Rennes, a 74% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 3.08-1.25 on expected goals, with 3-1 the single most likely scoreline at 8.0%.",
@@ -32437,7 +32471,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.604
+     "delta_goals": 0.603
     },
     {
      "side": "away",
@@ -32455,7 +32489,7 @@
    "rating_snapshot": {
     "home_attack": 1.457,
     "home_defence": 0.745,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -32507,7 +32541,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.889,
-  "pred_xg_away": 1.207,
+  "pred_xg_away": 1.206,
   "win_home_pct": 53.2,
   "draw_pct": 22.6,
   "win_away_pct": 24.1,
@@ -32536,7 +32570,7 @@
    [
     2,
     0,
-    8.07
+    8.08
    ],
    [
     1,
@@ -32640,9 +32674,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.034,
+  "pred_xg_home": 1.035,
   "pred_xg_away": 1.151,
-  "win_home_pct": 32.3,
+  "win_home_pct": 32.4,
   "draw_pct": 29.4,
   "win_away_pct": 38.2,
   "xpts_home": 1.26,
@@ -32660,25 +32694,25 @@
    [
     0,
     1,
-    12.82
+    12.81
    ],
    [
     1,
     0,
-    11.51
+    11.5
    ],
    [
     0,
     0,
-    11.37
+    11.36
    ],
    [
     1,
     2,
-    7.7
+    7.71
    ]
   ],
-  "over_2_5_pct": 37.3,
+  "over_2_5_pct": 37.4,
   "btts_pct": 44.2,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.12 goals, and the most likely single outcome is a draw at 29%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.03-1.15 on expected goals, with 1-1 the single most likely scoreline at 13.5%.",
@@ -32699,7 +32733,7 @@
      "side": "home",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.223
+     "delta_goals": -0.222
     },
     {
      "side": "home",
@@ -32711,7 +32745,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -32721,7 +32755,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 0.793,
     "away_defence": 0.789,
@@ -32774,13 +32808,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.949,
-  "pred_xg_away": 2.286,
+  "pred_xg_home": 0.95,
+  "pred_xg_away": 2.285,
   "win_home_pct": 14.1,
-  "draw_pct": 18.5,
+  "draw_pct": 18.6,
   "win_away_pct": 67.3,
   "xpts_home": 0.61,
-  "xpts_away": 2.21,
+  "xpts_away": 2.2,
   "most_likely_scoreline": [
    0,
    2
@@ -32799,7 +32833,7 @@
    [
     0,
     1,
-    8.91
+    8.92
    ],
    [
     1,
@@ -32813,7 +32847,7 @@
    ]
   ],
   "over_2_5_pct": 62.7,
-  "btts_pct": 55.1,
+  "btts_pct": 55.2,
   "reasoning": {
    "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.34 goals clear of Auxerre, a 67% win probability. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.95-2.29 on expected goals, with 0-2 the single most likely scoreline at 10.3%.",
    "confidence": {
@@ -32911,7 +32945,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.424,
-  "pred_xg_away": 1.023,
+  "pred_xg_away": 1.024,
   "win_home_pct": 46.1,
   "draw_pct": 26.9,
   "win_away_pct": 27.0,
@@ -32980,8 +33014,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -33045,10 +33079,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.363,
-  "pred_xg_away": 2.203,
+  "pred_xg_away": 2.202,
   "win_home_pct": 23.1,
   "draw_pct": 20.4,
-  "win_away_pct": 56.5,
+  "win_away_pct": 56.4,
   "xpts_home": 0.9,
   "xpts_away": 1.9,
   "most_likely_scoreline": [
@@ -33069,7 +33103,7 @@
    [
     1,
     3,
-    6.87
+    6.86
    ],
    [
     0,
@@ -33083,7 +33117,7 @@
    ]
   ],
   "over_2_5_pct": 69.1,
-  "btts_pct": 66.3,
+  "btts_pct": 66.2,
   "reasoning": {
    "thesis": "Lens are clear favourites, projected 0.84 goals better than Le Havre on the day, which prices the win at 56%. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.36-2.20 on expected goals, with 1-2 the single most likely scoreline at 9.3%.",
    "confidence": {
@@ -33115,13 +33149,13 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.557
+     "delta_goals": 0.556
     }
    ],
    "rating_snapshot": {
@@ -33180,7 +33214,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.067,
+  "pred_xg_home": 2.066,
   "pred_xg_away": 1.868,
   "win_home_pct": 43.4,
   "draw_pct": 20.9,
@@ -33205,7 +33239,7 @@
    [
     2,
     2,
-    7.28
+    7.29
    ],
    [
     1,
@@ -33215,7 +33249,7 @@
    [
     3,
     1,
-    5.38
+    5.37
    ]
   ],
   "over_2_5_pct": 75.2,
@@ -33239,13 +33273,13 @@
      "side": "home",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.34
+     "delta_goals": 0.339
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.405
+     "delta_goals": 0.404
     },
     {
      "side": "away",
@@ -33263,7 +33297,7 @@
    "rating_snapshot": {
     "home_attack": 0.976,
     "home_defence": 1.114,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -33314,7 +33348,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.69,
+  "pred_xg_home": 1.691,
   "pred_xg_away": 0.866,
   "win_home_pct": 56.8,
   "draw_pct": 24.2,
@@ -33339,7 +33373,7 @@
    [
     2,
     0,
-    11.09
+    11.08
    ],
    [
     2,
@@ -33349,13 +33383,13 @@
    [
     0,
     0,
-    7.87
+    7.86
    ]
   ],
-  "over_2_5_pct": 47.0,
-  "btts_pct": 47.3,
+  "over_2_5_pct": 47.1,
+  "btts_pct": 47.4,
   "reasoning": {
-   "thesis": "Lyon are clear favourites, projected 0.82 goals better than Troyes on the day, which prices the win at 57%. Projected 1.69-0.87 on expected goals, with 1-0 the single most likely scoreline at 13.0%.",
+   "thesis": "Lyon are clear favourites, projected 0.83 goals better than Troyes on the day, which prices the win at 57%. Projected 1.69-0.87 on expected goals, with 1-0 the single most likely scoreline at 13.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -33391,13 +33425,13 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.189
+     "delta_goals": -0.188
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -33451,7 +33485,7 @@
   "pred_xg_home": 1.639,
   "pred_xg_away": 1.575,
   "win_home_pct": 39.6,
-  "draw_pct": 23.6,
+  "draw_pct": 23.5,
   "win_away_pct": 36.9,
   "xpts_home": 1.42,
   "xpts_away": 1.34,
@@ -33507,7 +33541,7 @@
      "side": "home",
      "label": "Monaco defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.223
+     "delta_goals": -0.222
     },
     {
      "side": "home",
@@ -33525,7 +33559,7 @@
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.213
+     "delta_goals": 0.212
     }
    ],
    "rating_snapshot": {
@@ -33582,7 +33616,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.54,
+  "pred_xg_home": 1.539,
   "pred_xg_away": 1.419,
   "win_home_pct": 40.3,
   "draw_pct": 24.7,
@@ -33718,8 +33752,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.451,
-  "pred_xg_away": 0.824,
+  "pred_xg_home": 1.452,
+  "pred_xg_away": 0.825,
   "win_home_pct": 51.8,
   "draw_pct": 27.0,
   "win_away_pct": 21.2,
@@ -33733,7 +33767,7 @@
    [
     1,
     0,
-    14.8
+    14.79
    ],
    [
     1,
@@ -33748,7 +33782,7 @@
    [
     0,
     0,
-    10.4
+    10.38
    ],
    [
     2,
@@ -33756,7 +33790,7 @@
     8.92
    ]
   ],
-  "over_2_5_pct": 39.7,
+  "over_2_5_pct": 39.8,
   "btts_pct": 43.1,
   "reasoning": {
    "thesis": "Paris FC are clear favourites, projected 0.63 goals better than Lorient on the day, which prices the win at 52%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.45-0.82 on expected goals, with 1-0 the single most likely scoreline at 14.8%.",
@@ -33789,7 +33823,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -33800,7 +33834,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 0.793,
     "away_defence": 0.789,
     "league_base": 1.355,
@@ -33852,7 +33886,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.335,
+  "pred_xg_home": 2.334,
   "pred_xg_away": 0.994,
   "win_home_pct": 67.2,
   "draw_pct": 18.3,
@@ -33867,7 +33901,7 @@
    [
     2,
     0,
-    9.77
+    9.76
    ],
    [
     2,
@@ -33923,7 +33957,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -33987,12 +34021,12 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.356,
-  "pred_xg_away": 1.733,
-  "win_home_pct": 30.0,
+  "pred_xg_away": 1.732,
+  "win_home_pct": 30.1,
   "draw_pct": 23.7,
   "win_away_pct": 46.3,
   "xpts_home": 1.14,
-  "xpts_away": 1.63,
+  "xpts_away": 1.62,
   "most_likely_scoreline": [
    1,
    1
@@ -34001,7 +34035,7 @@
    [
     1,
     1,
-    10.8
+    10.81
    ],
    [
     1,
@@ -34039,7 +34073,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -34063,7 +34097,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.41
+     "delta_goals": 0.409
     }
    ],
    "rating_snapshot": {
@@ -34140,7 +34174,7 @@
    [
     1,
     0,
-    10.57
+    10.56
    ],
    [
     2,
@@ -34155,7 +34189,7 @@
    [
     0,
     1,
-    7.58
+    7.57
    ]
   ],
   "over_2_5_pct": 50.2,
@@ -34173,7 +34207,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -34190,8 +34224,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -34256,7 +34290,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.389,
+  "pred_xg_home": 1.39,
   "pred_xg_away": 1.071,
   "win_home_pct": 44.1,
   "draw_pct": 27.1,
@@ -34271,12 +34305,12 @@
    [
     1,
     1,
-    12.83
+    12.82
    ],
    [
     1,
     0,
-    11.75
+    11.74
    ],
    [
     0,
@@ -34291,7 +34325,7 @@
    [
     0,
     0,
-    8.66
+    8.65
    ]
   ],
   "over_2_5_pct": 44.6,
@@ -34309,7 +34343,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -34333,7 +34367,7 @@
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.287
+     "delta_goals": -0.286
     }
    ],
    "rating_snapshot": {
@@ -34392,9 +34426,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.267,
+  "pred_xg_home": 2.266,
   "pred_xg_away": 0.968,
-  "win_home_pct": 66.6,
+  "win_home_pct": 66.5,
   "draw_pct": 18.8,
   "win_away_pct": 14.6,
   "xpts_home": 2.18,
@@ -34427,13 +34461,13 @@
    [
     3,
     0,
-    7.65
+    7.64
    ]
   ],
   "over_2_5_pct": 62.7,
   "btts_pct": 55.7,
   "reasoning": {
-   "thesis": "Monaco should win comfortably. The model has them 1.30 goals clear of Le Havre, a 67% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.27-0.97 on expected goals, with 2-0 the single most likely scoreline at 10.1%.",
+   "thesis": "Monaco should win comfortably. The model has them 1.30 goals clear of Le Havre, a 66% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.27-0.97 on expected goals, with 2-0 the single most likely scoreline at 10.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -34451,13 +34485,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.461
+     "delta_goals": 0.46
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.444
+     "delta_goals": 0.443
     },
     {
      "side": "away",
@@ -34526,7 +34560,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.492,
+  "pred_xg_home": 2.491,
   "pred_xg_away": 1.067,
   "win_home_pct": 68.4,
   "draw_pct": 17.4,
@@ -34565,9 +34599,9 @@
    ]
   ],
   "over_2_5_pct": 69.0,
-  "btts_pct": 60.2,
+  "btts_pct": 60.3,
   "reasoning": {
-   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.43 goals clear of Strasbourg, a 68% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.49-1.07 on expected goals, with 2-1 the single most likely scoreline at 9.4%.",
+   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.42 goals clear of Strasbourg, a 68% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.49-1.07 on expected goals, with 2-1 the single most likely scoreline at 9.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -34660,11 +34694,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.599,
-  "pred_xg_away": 1.86,
-  "win_home_pct": 33.4,
+  "pred_xg_home": 1.6,
+  "pred_xg_away": 1.859,
+  "win_home_pct": 33.5,
   "draw_pct": 22.4,
-  "win_away_pct": 44.2,
+  "win_away_pct": 44.1,
   "xpts_home": 1.23,
   "xpts_away": 1.55,
   "most_likely_scoreline": [
@@ -34685,7 +34719,7 @@
    [
     2,
     1,
-    7.48
+    7.49
    ],
    [
     2,
@@ -34695,7 +34729,7 @@
    [
     0,
     1,
-    5.77
+    5.76
    ]
   ],
   "over_2_5_pct": 67.1,
@@ -34741,10 +34775,10 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -34958,7 +34992,7 @@
    [
     2,
     0,
-    8.42
+    8.41
    ],
    [
     0,
@@ -35009,7 +35043,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 0.757,
     "away_defence": 1.158,
@@ -35065,7 +35099,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.573,
-  "pred_xg_away": 1.466,
+  "pred_xg_away": 1.467,
   "win_home_pct": 40.2,
   "draw_pct": 24.3,
   "win_away_pct": 35.5,
@@ -35089,17 +35123,17 @@
    [
     1,
     2,
-    8.1
+    8.09
    ],
    [
     1,
     0,
-    7.43
+    7.42
    ],
    [
     0,
     1,
-    6.92
+    6.91
    ]
   ],
   "over_2_5_pct": 58.6,
@@ -35123,7 +35157,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.276
+     "delta_goals": -0.275
     },
     {
      "side": "home",
@@ -35147,7 +35181,7 @@
    "rating_snapshot": {
     "home_attack": 1.137,
     "home_defence": 1.156,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -35198,7 +35232,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.041,
+  "pred_xg_home": 1.042,
   "pred_xg_away": 1.785,
   "win_home_pct": 21.9,
   "draw_pct": 23.4,
@@ -35218,7 +35252,7 @@
    [
     0,
     1,
-    10.47
+    10.46
    ],
    [
     1,
@@ -35228,12 +35262,12 @@
    [
     0,
     2,
-    9.44
+    9.43
    ],
    [
     1,
     0,
-    6.06
+    6.07
    ]
   ],
   "over_2_5_pct": 53.7,
@@ -35251,7 +35285,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -35275,7 +35309,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.423
+     "delta_goals": 0.422
     }
    ],
    "rating_snapshot": {
@@ -35333,10 +35367,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.236,
-  "pred_xg_away": 1.907,
-  "win_home_pct": 24.5,
+  "pred_xg_away": 1.906,
+  "win_home_pct": 24.6,
   "draw_pct": 22.5,
-  "win_away_pct": 53.0,
+  "win_away_pct": 52.9,
   "xpts_home": 0.96,
   "xpts_away": 1.81,
   "most_likely_scoreline": [
@@ -35403,13 +35437,13 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
      "label": "Auxerre defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.261
+     "delta_goals": 0.26
     }
    ],
    "rating_snapshot": {
@@ -35471,8 +35505,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.475,
-  "pred_xg_away": 0.949,
-  "win_home_pct": 49.3,
+  "pred_xg_away": 0.95,
+  "win_home_pct": 49.2,
   "draw_pct": 26.6,
   "win_away_pct": 24.2,
   "xpts_home": 1.74,
@@ -35485,7 +35519,7 @@
    [
     1,
     0,
-    12.95
+    12.94
    ],
    [
     1,
@@ -35505,7 +35539,7 @@
    [
     0,
     0,
-    8.97
+    8.96
    ]
   ],
   "over_2_5_pct": 43.7,
@@ -35541,7 +35575,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -35605,7 +35639,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.507,
-  "pred_xg_away": 1.411,
+  "pred_xg_away": 1.41,
   "win_home_pct": 39.7,
   "draw_pct": 24.9,
   "win_away_pct": 35.4,
@@ -35687,7 +35721,7 @@
    "rating_snapshot": {
     "home_attack": 0.835,
     "home_defence": 1.338,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -35738,9 +35772,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.901,
-  "pred_xg_away": 1.716,
-  "win_home_pct": 42.8,
+  "pred_xg_home": 1.9,
+  "pred_xg_away": 1.717,
+  "win_home_pct": 42.7,
   "draw_pct": 22.0,
   "win_away_pct": 35.3,
   "xpts_home": 1.5,
@@ -35753,7 +35787,7 @@
    [
     1,
     1,
-    8.84
+    8.85
    ],
    [
     2,
@@ -35773,13 +35807,13 @@
    [
     3,
     1,
-    5.28
+    5.27
    ]
   ],
   "over_2_5_pct": 70.0,
-  "btts_pct": 69.9,
+  "btts_pct": 69.8,
   "reasoning": {
-   "thesis": "Le Mans are marginal favourites, worth about 0.19 goals of edge and a 43% win probability -- a lean, not a call. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.90-1.72 on expected goals, with 1-1 the single most likely scoreline at 8.8%.",
+   "thesis": "Le Mans are marginal favourites, worth about 0.18 goals of edge and a 43% win probability -- a lean, not a call. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.90-1.72 on expected goals, with 1-1 the single most likely scoreline at 8.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -35924,14 +35958,14 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.298
+     "delta_goals": 0.297
     },
     {
      "side": "home",
@@ -35949,13 +35983,13 @@
      "side": "away",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.4
+     "delta_goals": -0.399
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.855,
     "home_defence": 0.762,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -36021,12 +36055,12 @@
    [
     1,
     1,
-    12.34
+    12.33
    ],
    [
     1,
     0,
-    9.15
+    9.14
    ],
    [
     0,
@@ -36065,7 +36099,7 @@
      "side": "home",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.243
+     "delta_goals": -0.242
     },
     {
      "side": "home",
@@ -36089,7 +36123,7 @@
    "rating_snapshot": {
     "home_attack": 1.002,
     "home_defence": 1.04,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -36157,7 +36191,7 @@
    [
     1,
     1,
-    11.71
+    11.7
    ],
    [
     1,
@@ -36219,12 +36253,12 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.46
+     "delta_goals": -0.459
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 1.457,
     "away_defence": 0.745,
     "league_base": 1.355,
@@ -36276,7 +36310,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.625,
+  "pred_xg_home": 1.626,
   "pred_xg_away": 1.385,
   "win_home_pct": 43.1,
   "draw_pct": 24.3,
@@ -36291,12 +36325,12 @@
    [
     1,
     1,
-    11.2
+    11.19
    ],
    [
     2,
     1,
-    9.01
+    9.02
    ],
    [
     1,
@@ -36317,7 +36351,7 @@
   "over_2_5_pct": 57.9,
   "btts_pct": 60.3,
   "reasoning": {
-   "thesis": "Strasbourg are marginal favourites, worth about 0.24 goals of edge and a 43% win probability -- a lean, not a call. Projected 1.62-1.39 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Strasbourg are marginal favourites, worth about 0.24 goals of edge and a 43% win probability -- a lean, not a call. Projected 1.63-1.39 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -36410,9 +36444,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.905,
-  "pred_xg_away": 1.142,
-  "win_home_pct": 55.1,
+  "pred_xg_home": 1.904,
+  "pred_xg_away": 1.143,
+  "win_home_pct": 55.0,
   "draw_pct": 22.5,
   "win_away_pct": 22.5,
   "xpts_home": 1.88,
@@ -36440,7 +36474,7 @@
    [
     2,
     0,
-    8.62
+    8.61
    ],
    [
     3,
@@ -36451,7 +36485,7 @@
   "over_2_5_pct": 58.7,
   "btts_pct": 58.1,
   "reasoning": {
-   "thesis": "Le Mans are clear favourites, projected 0.76 goals better than Auxerre on the day, which prices the win at 55%. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.91-1.14 on expected goals, with 1-1 the single most likely scoreline at 10.4%.",
+   "thesis": "Le Mans are clear favourites, projected 0.76 goals better than Auxerre on the day, which prices the win at 55%. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.90-1.14 on expected goals, with 1-1 the single most likely scoreline at 10.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -36546,7 +36580,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.313,
+  "pred_xg_home": 1.314,
   "pred_xg_away": 1.039,
   "win_home_pct": 42.7,
   "draw_pct": 27.9,
@@ -36561,7 +36595,7 @@
    [
     1,
     1,
-    13.11
+    13.1
    ],
    [
     1,
@@ -36571,7 +36605,7 @@
    [
     0,
     1,
-    9.77
+    9.76
    ],
    [
     0,
@@ -36581,13 +36615,13 @@
    [
     2,
     1,
-    8.52
+    8.53
    ]
   ],
   "over_2_5_pct": 41.8,
-  "btts_pct": 47.3,
+  "btts_pct": 47.4,
   "reasoning": {
-   "thesis": "Lille are marginal favourites, worth about 0.27 goals of edge and a 43% win probability -- a lean, not a call. Projected 1.31-1.04 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
+   "thesis": "Lille are marginal favourites, worth about 0.28 goals of edge and a 43% win probability -- a lean, not a call. Projected 1.31-1.04 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -36598,8 +36632,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -36710,7 +36744,7 @@
    [
     1,
     2,
-    8.16
+    8.17
    ],
    [
     2,
@@ -36733,7 +36767,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -36751,7 +36785,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -36854,8 +36888,8 @@
     7.2
    ]
   ],
-  "over_2_5_pct": 52.5,
-  "btts_pct": 55.3,
+  "over_2_5_pct": 52.6,
+  "btts_pct": 55.4,
   "reasoning": {
    "thesis": "Lyon are marginal favourites, worth about 0.43 goals of edge and a 47% win probability -- a lean, not a call. Projected 1.60-1.18 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
@@ -36897,7 +36931,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.058,
     "away_defence": 1.016,
@@ -36951,7 +36985,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.693,
-  "pred_xg_away": 1.738,
+  "pred_xg_away": 1.737,
   "win_home_pct": 37.7,
   "draw_pct": 22.7,
   "win_away_pct": 39.6,
@@ -37027,7 +37061,7 @@
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.235
+     "delta_goals": 0.234
     }
    ],
    "rating_snapshot": {
@@ -37084,7 +37118,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.13,
+  "pred_xg_home": 2.129,
   "pred_xg_away": 1.434,
   "win_home_pct": 53.4,
   "draw_pct": 21.0,
@@ -37167,7 +37201,7 @@
    "rating_snapshot": {
     "home_attack": 1.006,
     "home_defence": 0.856,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -37220,7 +37254,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.295,
   "pred_xg_away": 1.539,
-  "win_home_pct": 31.9,
+  "win_home_pct": 32.0,
   "draw_pct": 25.1,
   "win_away_pct": 42.9,
   "xpts_home": 1.21,
@@ -37243,12 +37277,12 @@
    [
     0,
     1,
-    8.94
+    8.93
    ],
    [
     2,
     1,
-    7.58
+    7.59
    ],
    [
     1,
@@ -37302,7 +37336,7 @@
     "home_attack": 1.002,
     "home_defence": 1.04,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -37354,7 +37388,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.284,
+  "pred_xg_home": 3.281,
   "pred_xg_away": 0.842,
   "win_home_pct": 83.6,
   "draw_pct": 10.4,
@@ -37374,7 +37408,7 @@
    [
     2,
     0,
-    8.71
+    8.72
    ],
    [
     3,
@@ -37384,7 +37418,7 @@
    [
     4,
     0,
-    7.83
+    7.82
    ],
    [
     2,
@@ -37392,7 +37426,7 @@
     7.34
    ]
   ],
-  "over_2_5_pct": 78.0,
+  "over_2_5_pct": 77.9,
   "btts_pct": 54.8,
   "reasoning": {
    "thesis": "Paris Saint-Germain should win comfortably. The model has them 2.44 goals clear of Le Havre, a 84% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.28-0.84 on expected goals, with 3-0 the single most likely scoreline at 9.5%.",
@@ -37413,13 +37447,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.667
+     "delta_goals": 0.666
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.643
+     "delta_goals": 0.642
     },
     {
      "side": "away",
@@ -37508,7 +37542,7 @@
    [
     1,
     0,
-    10.7
+    10.69
    ],
    [
     2,
@@ -37526,7 +37560,7 @@
     6.49
    ]
   ],
-  "over_2_5_pct": 52.2,
+  "over_2_5_pct": 52.3,
   "btts_pct": 53.4,
   "reasoning": {
    "thesis": "Troyes are clear favourites, projected 0.67 goals better than Angers on the day, which prices the win at 53%. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.72-1.05 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
@@ -37559,7 +37593,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -37569,7 +37603,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 0.723,
     "away_defence": 1.31,
@@ -37645,12 +37679,12 @@
     11.5
    ],
    [
-    0,
+    1,
     2,
-    9.65
+    9.64
    ],
    [
-    1,
+    0,
     2,
     9.64
    ],
@@ -37675,7 +37709,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -37705,7 +37739,7 @@
    "rating_snapshot": {
     "home_attack": 0.723,
     "home_defence": 1.31,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -37756,11 +37790,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.006,
+  "pred_xg_home": 1.007,
   "pred_xg_away": 1.244,
   "win_home_pct": 29.7,
   "draw_pct": 28.7,
-  "win_away_pct": 41.6,
+  "win_away_pct": 41.5,
   "xpts_home": 1.18,
   "xpts_away": 1.53,
   "most_likely_scoreline": [
@@ -37776,12 +37810,12 @@
    [
     0,
     1,
-    12.99
+    12.98
    ],
    [
     0,
     0,
-    10.67
+    10.66
    ],
    [
     1,
@@ -37791,7 +37825,7 @@
    [
     1,
     2,
-    8.2
+    8.21
    ]
   ],
   "over_2_5_pct": 39.1,
@@ -37827,7 +37861,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -37892,7 +37926,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.083,
+  "pred_xg_home": 2.082,
   "pred_xg_away": 1.169,
   "win_home_pct": 58.3,
   "draw_pct": 21.0,
@@ -37922,7 +37956,7 @@
    [
     1,
     0,
-    7.97
+    7.98
    ],
    [
     3,
@@ -37957,7 +37991,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.408
+     "delta_goals": 0.407
     },
     {
      "side": "away",
@@ -37969,7 +38003,7 @@
      "side": "away",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.154
+     "delta_goals": -0.153
     }
    ],
    "rating_snapshot": {
@@ -38026,7 +38060,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.626,
+  "pred_xg_home": 1.625,
   "pred_xg_away": 2.061,
   "win_home_pct": 30.7,
   "draw_pct": 21.3,
@@ -38046,7 +38080,7 @@
    [
     1,
     1,
-    8.47
+    8.48
    ],
    [
     2,
@@ -38067,7 +38101,7 @@
   "over_2_5_pct": 71.2,
   "btts_pct": 70.2,
   "reasoning": {
-   "thesis": "Marseille are marginal favourites, worth about 0.44 goals of edge and a 48% win probability -- a lean, not a call. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.63-2.06 on expected goals, with 1-2 the single most likely scoreline at 8.7%.",
+   "thesis": "Marseille are marginal favourites, worth about 0.44 goals of edge and a 48% win probability -- a lean, not a call. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.62-2.06 on expected goals, with 1-2 the single most likely scoreline at 8.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -38103,7 +38137,7 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.521
+     "delta_goals": 0.52
     }
    ],
    "rating_snapshot": {
@@ -38161,7 +38195,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.129,
-  "pred_xg_away": 1.316,
+  "pred_xg_away": 1.315,
   "win_home_pct": 56.0,
   "draw_pct": 20.9,
   "win_away_pct": 23.1,
@@ -38199,9 +38233,9 @@
    ]
   ],
   "over_2_5_pct": 66.9,
-  "btts_pct": 64.6,
+  "btts_pct": 64.5,
   "reasoning": {
-   "thesis": "Lens are clear favourites, projected 0.81 goals better than Nice on the day, which prices the win at 56%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.13-1.32 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
+   "thesis": "Lens are clear favourites, projected 0.81 goals better than Nice on the day, which prices the win at 56%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.13-1.31 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -38213,13 +38247,13 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
      "label": "Nice defence",
      "detail": "solid (1.04x league average conceded)",
-     "delta_goals": 0.066
+     "delta_goals": 0.067
     },
     {
      "side": "home",
@@ -38299,7 +38333,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.721,
-  "pred_xg_away": 1.226,
+  "pred_xg_away": 1.227,
   "win_home_pct": 48.9,
   "draw_pct": 23.9,
   "win_away_pct": 27.2,
@@ -38339,7 +38373,7 @@
   "over_2_5_pct": 56.5,
   "btts_pct": 58.1,
   "reasoning": {
-   "thesis": "Monaco are clear favourites, projected 0.50 goals better than Strasbourg on the day, which prices the win at 49%. Projected 1.72-1.23 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Monaco are clear favourites, projected 0.49 goals better than Strasbourg on the day, which prices the win at 49%. Projected 1.72-1.23 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -38433,7 +38467,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.869,
-  "pred_xg_away": 0.862,
+  "pred_xg_away": 0.863,
   "win_home_pct": 61.0,
   "draw_pct": 22.3,
   "win_away_pct": 16.7,
@@ -38447,12 +38481,12 @@
    [
     1,
     0,
-    12.08
+    12.07
    ],
    [
     2,
     0,
-    11.38
+    11.37
    ],
    [
     1,
@@ -38467,7 +38501,7 @@
    [
     3,
     0,
-    7.09
+    7.08
    ]
   ],
   "over_2_5_pct": 51.4,
@@ -38491,7 +38525,7 @@
      "side": "home",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.471
+     "delta_goals": -0.47
     },
     {
      "side": "home",
@@ -38502,8 +38536,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -38569,7 +38603,7 @@
   "pred_xg_home": 2.233,
   "pred_xg_away": 1.325,
   "win_home_pct": 57.9,
-  "draw_pct": 20.1,
+  "draw_pct": 20.2,
   "win_away_pct": 22.0,
   "xpts_home": 1.94,
   "xpts_away": 0.86,
@@ -38647,9 +38681,9 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -38720,7 +38754,7 @@
    [
     0,
     1,
-    9.42
+    9.41
    ],
    [
     1,
@@ -38730,12 +38764,12 @@
    [
     1,
     2,
-    8.37
+    8.36
    ],
    [
     2,
     1,
-    8.06
+    8.07
    ]
   ],
   "over_2_5_pct": 49.4,
@@ -38759,7 +38793,7 @@
      "side": "home",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.318
+     "delta_goals": -0.317
     },
     {
      "side": "home",
@@ -38784,7 +38818,7 @@
     "home_attack": 1.007,
     "home_defence": 0.912,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -38834,13 +38868,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.201,
+  "pred_xg_home": 2.199,
   "pred_xg_away": 1.26,
-  "win_home_pct": 58.7,
+  "win_home_pct": 58.6,
   "draw_pct": 20.3,
   "win_away_pct": 21.1,
   "xpts_home": 1.96,
-  "xpts_away": 0.83,
+  "xpts_away": 0.84,
   "most_likely_scoreline": [
    2,
    1
@@ -38854,7 +38888,7 @@
    [
     1,
     1,
-    8.79
+    8.8
    ],
    [
     2,
@@ -38869,7 +38903,7 @@
    [
     1,
     0,
-    6.83
+    6.84
    ]
   ],
   "over_2_5_pct": 67.2,
@@ -38893,13 +38927,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.447
+     "delta_goals": 0.446
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.431
+     "delta_goals": 0.43
     },
     {
      "side": "away",
@@ -38983,22 +39017,22 @@
    [
     1,
     1,
-    13.34
+    13.33
    ],
    [
     1,
     0,
-    12.61
+    12.6
    ],
    [
     0,
     1,
-    10.61
+    10.6
    ],
    [
     0,
     0,
-    10.46
+    10.45
    ],
    [
     2,
@@ -39020,8 +39054,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -39102,10 +39136,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.994,
+  "pred_xg_home": 0.995,
   "pred_xg_away": 1.557,
   "win_home_pct": 24.1,
-  "draw_pct": 25.7,
+  "draw_pct": 25.6,
   "win_away_pct": 50.3,
   "xpts_home": 0.98,
   "xpts_away": 1.77,
@@ -39122,7 +39156,7 @@
    [
     0,
     1,
-    12.03
+    12.02
    ],
    [
     0,
@@ -39137,11 +39171,11 @@
    [
     0,
     0,
-    7.91
+    7.9
    ]
   ],
   "over_2_5_pct": 46.9,
-  "btts_pct": 49.8,
+  "btts_pct": 49.9,
   "reasoning": {
    "thesis": "Paris Saint-Germain are clear favourites, projected 0.56 goals better than Lorient on the day, which prices the win at 50%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.99-1.56 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
    "confidence": {
@@ -39155,7 +39189,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -39179,7 +39213,7 @@
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.417
+     "delta_goals": -0.416
     }
    ],
    "rating_snapshot": {
@@ -39236,9 +39270,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.394,
+  "pred_xg_home": 1.395,
   "pred_xg_away": 1.235,
-  "win_home_pct": 40.5,
+  "win_home_pct": 40.6,
   "draw_pct": 26.4,
   "win_away_pct": 33.1,
   "xpts_home": 1.48,
@@ -39251,17 +39285,17 @@
    [
     1,
     1,
-    12.54
+    12.53
    ],
    [
     1,
     0,
-    9.95
+    9.94
    ],
    [
     0,
     1,
-    8.8
+    8.79
    ],
    [
     2,
@@ -39277,7 +39311,7 @@
   "over_2_5_pct": 48.9,
   "btts_pct": 53.4,
   "reasoning": {
-   "thesis": "Lyon are marginal favourites, worth about 0.16 goals of edge and a 40% win probability -- a lean, not a call. Projected 1.39-1.24 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
+   "thesis": "Lyon are marginal favourites, worth about 0.16 goals of edge and a 41% win probability -- a lean, not a call. Projected 1.40-1.24 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -39313,11 +39347,11 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.269
+     "delta_goals": -0.268
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.11,
     "away_defence": 0.884,
@@ -39370,8 +39404,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.219,
-  "pred_xg_away": 1.185,
+  "pred_xg_home": 2.218,
+  "pred_xg_away": 1.186,
   "win_home_pct": 60.7,
   "draw_pct": 20.0,
   "win_away_pct": 19.4,
@@ -39390,7 +39424,7 @@
    [
     1,
     1,
-    8.82
+    8.83
    ],
    [
     2,
@@ -39429,7 +39463,7 @@
      "side": "home",
      "label": "Auxerre defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.244
+     "delta_goals": 0.243
     },
     {
      "side": "home",
@@ -39506,8 +39540,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.211,
-  "pred_xg_away": 1.018,
+  "pred_xg_home": 2.21,
+  "pred_xg_away": 1.019,
   "win_home_pct": 64.3,
   "draw_pct": 19.5,
   "win_away_pct": 16.2,
@@ -39531,7 +39565,7 @@
    [
     1,
     1,
-    8.99
+    9.0
    ],
    [
     1,
@@ -39565,19 +39599,19 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.421
+     "delta_goals": 0.42
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.433
+     "delta_goals": 0.432
     },
     {
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -39642,11 +39676,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.783,
+  "pred_xg_home": 1.782,
   "pred_xg_away": 1.263,
   "win_home_pct": 49.5,
   "draw_pct": 23.4,
-  "win_away_pct": 27.0,
+  "win_away_pct": 27.1,
   "xpts_home": 1.72,
   "xpts_away": 1.05,
   "most_likely_scoreline": [
@@ -39662,7 +39696,7 @@
    [
     2,
     1,
-    9.55
+    9.54
    ],
    [
     1,
@@ -39672,16 +39706,16 @@
    [
     2,
     0,
-    7.56
+    7.55
    ],
    [
     1,
     2,
-    6.76
+    6.77
    ]
   ],
   "over_2_5_pct": 58.7,
-  "btts_pct": 59.7,
+  "btts_pct": 59.8,
   "reasoning": {
    "thesis": "Paris FC are clear favourites, projected 0.52 goals better than Lens on the day, which prices the win at 50%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.78-1.26 on expected goals, with 1-1 the single most likely scoreline at 10.8%.",
    "confidence": {
@@ -39713,7 +39747,7 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -39724,7 +39758,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 1.215,
     "away_defence": 0.969,
     "league_base": 1.355,
@@ -39779,7 +39813,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.24,
-  "pred_xg_away": 1.703,
+  "pred_xg_away": 1.702,
   "win_home_pct": 50.2,
   "draw_pct": 20.4,
   "win_away_pct": 29.5,
@@ -39861,7 +39895,7 @@
    "rating_snapshot": {
     "home_attack": 1.058,
     "home_defence": 1.016,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -39914,7 +39948,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.196,
   "pred_xg_away": 1.461,
-  "win_home_pct": 30.8,
+  "win_home_pct": 30.9,
   "draw_pct": 26.0,
   "win_away_pct": 43.1,
   "xpts_home": 1.19,
@@ -39993,7 +40027,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 1.007,
     "away_defence": 0.912,
@@ -40046,11 +40080,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.047,
+  "pred_xg_home": 1.048,
   "pred_xg_away": 1.469,
   "win_home_pct": 26.8,
   "draw_pct": 26.4,
-  "win_away_pct": 46.8,
+  "win_away_pct": 46.7,
   "xpts_home": 1.07,
   "xpts_away": 1.67,
   "most_likely_scoreline": [
@@ -40066,7 +40100,7 @@
    [
     0,
     1,
-    11.75
+    11.74
    ],
    [
     1,
@@ -40076,7 +40110,7 @@
    [
     0,
     2,
-    8.72
+    8.71
    ],
    [
     1,
@@ -40084,7 +40118,7 @@
     8.34
    ]
   ],
-  "over_2_5_pct": 46.0,
+  "over_2_5_pct": 46.1,
   "btts_pct": 50.1,
   "reasoning": {
    "thesis": "Lyon are marginal favourites, worth about 0.42 goals of edge and a 47% win probability -- a lean, not a call. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.05-1.47 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
@@ -40129,7 +40163,7 @@
    "rating_snapshot": {
     "home_attack": 0.757,
     "home_defence": 1.158,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -40183,10 +40217,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.079,
-  "pred_xg_away": 1.98,
+  "pred_xg_away": 1.978,
   "win_home_pct": 20.1,
   "draw_pct": 21.7,
-  "win_away_pct": 58.2,
+  "win_away_pct": 58.1,
   "xpts_home": 0.82,
   "xpts_away": 1.96,
   "most_likely_scoreline": [
@@ -40197,7 +40231,7 @@
    [
     1,
     1,
-    10.12
+    10.13
    ],
    [
     1,
@@ -40223,7 +40257,7 @@
   "over_2_5_pct": 59.0,
   "btts_pct": 57.0,
   "reasoning": {
-   "thesis": "Paris FC should win comfortably. The model has them 0.90 goals clear of Le Havre, a 58% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.08-1.98 on expected goals, with 1-1 the single most likely scoreline at 10.1%.",
+   "thesis": "Paris FC are clear favourites, projected 0.90 goals better than Le Havre on the day, which prices the win at 58%. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.08-1.98 on expected goals, with 1-1 the single most likely scoreline at 10.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -40259,14 +40293,14 @@
      "side": "away",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.5
+     "delta_goals": 0.499
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.835,
     "home_defence": 1.338,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -40317,7 +40351,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.28,
-  "pred_xg_away": 1.282,
+  "pred_xg_away": 1.281,
   "win_home_pct": 59.8,
   "draw_pct": 19.7,
   "win_away_pct": 20.5,
@@ -40351,7 +40385,7 @@
    [
     1,
     0,
-    6.39
+    6.4
    ]
   ],
   "over_2_5_pct": 69.0,
@@ -40369,7 +40403,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -40467,7 +40501,7 @@
    [
     1,
     0,
-    13.89
+    13.88
    ],
    [
     1,
@@ -40477,12 +40511,12 @@
    [
     0,
     0,
-    10.6
+    10.59
    ],
    [
     0,
     1,
-    9.51
+    9.5
    ],
    [
     2,
@@ -40491,7 +40525,7 @@
    ]
   ],
   "over_2_5_pct": 39.2,
-  "btts_pct": 44.4,
+  "btts_pct": 44.5,
   "reasoning": {
    "thesis": "Monaco are marginal favourites, worth about 0.42 goals of edge and a 46% win probability -- a lean, not a call. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.34-0.92 on expected goals, with 1-0 the single most likely scoreline at 13.9%.",
    "confidence": {
@@ -40511,7 +40545,7 @@
      "side": "home",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.288
+     "delta_goals": -0.287
     },
     {
      "side": "home",
@@ -40523,7 +40557,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -40586,12 +40620,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.215,
+  "pred_xg_home": 3.213,
   "pred_xg_away": 0.729,
   "win_home_pct": 84.8,
   "draw_pct": 10.0,
   "win_away_pct": 5.1,
-  "xpts_home": 2.65,
+  "xpts_home": 2.64,
   "xpts_away": 0.25,
   "most_likely_scoreline": [
    3,
@@ -40611,23 +40645,23 @@
    [
     4,
     0,
-    8.63
+    8.62
    ],
    [
     3,
     1,
-    7.82
+    7.83
    ],
    [
     2,
     1,
-    7.3
+    7.31
    ]
   ],
   "over_2_5_pct": 75.3,
   "btts_pct": 49.7,
   "reasoning": {
-   "thesis": "Paris Saint-Germain should win comfortably. The model has them 2.49 goals clear of Angers, a 85% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.21-0.73 on expected goals, with 3-0 the single most likely scoreline at 10.7%.",
+   "thesis": "Paris Saint-Germain should win comfortably. The model has them 2.48 goals clear of Angers, a 85% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.21-0.73 on expected goals, with 3-0 the single most likely scoreline at 10.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -40645,7 +40679,7 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.612
+     "delta_goals": 0.611
     },
     {
      "side": "home",
@@ -40657,7 +40691,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -40720,8 +40754,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.169,
-  "pred_xg_away": 1.707,
+  "pred_xg_home": 2.168,
+  "pred_xg_away": 1.706,
   "win_home_pct": 48.6,
   "draw_pct": 20.7,
   "win_away_pct": 30.7,
@@ -40745,7 +40779,7 @@
    [
     2,
     2,
-    7.11
+    7.1
    ],
    [
     1,
@@ -40759,7 +40793,7 @@
    ]
   ],
   "over_2_5_pct": 74.3,
-  "btts_pct": 72.6,
+  "btts_pct": 72.5,
   "reasoning": {
    "thesis": "Rennes are clear favourites, projected 0.46 goals better than Nice on the day, which prices the win at 49%. Nice are scoring 0.93 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.17-1.71 on expected goals, with 2-1 the single most likely scoreline at 8.3%.",
    "confidence": {
@@ -40797,11 +40831,11 @@
      "side": "away",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.349
+     "delta_goals": 0.348
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 1.002,
     "away_defence": 1.04,
@@ -40889,7 +40923,7 @@
    [
     0,
     0,
-    8.06
+    8.05
    ]
   ],
   "over_2_5_pct": 46.5,
@@ -40924,8 +40958,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -41026,7 +41060,7 @@
     6.64
    ]
   ],
-  "over_2_5_pct": 65.4,
+  "over_2_5_pct": 65.3,
   "btts_pct": 64.9,
   "reasoning": {
    "thesis": "Toulouse are clear favourites, projected 0.55 goals better than Marseille on the day, which prices the win at 50%. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.96-1.41 on expected goals, with 1-1 the single most likely scoreline at 9.6%.",
@@ -41047,13 +41081,13 @@
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.213
+     "delta_goals": 0.212
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.384
+     "delta_goals": 0.383
     },
     {
      "side": "away",
@@ -41126,7 +41160,7 @@
   "pred_xg_away": 1.611,
   "win_home_pct": 27.3,
   "draw_pct": 24.9,
-  "win_away_pct": 47.8,
+  "win_away_pct": 47.7,
   "xpts_home": 1.07,
   "xpts_away": 1.68,
   "most_likely_scoreline": [
@@ -41157,7 +41191,7 @@
    [
     1,
     0,
-    7.15
+    7.16
    ]
   ],
   "over_2_5_pct": 52.3,
@@ -41203,7 +41237,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 1.11,
     "away_defence": 0.884,
@@ -41256,9 +41290,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.11,
-  "pred_xg_away": 1.787,
-  "win_home_pct": 23.4,
+  "pred_xg_home": 1.111,
+  "pred_xg_away": 1.786,
+  "win_home_pct": 23.5,
   "draw_pct": 23.5,
   "win_away_pct": 53.1,
   "xpts_home": 0.94,
@@ -41309,7 +41343,7 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
@@ -41333,7 +41367,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.423
+     "delta_goals": 0.422
     }
    ],
    "rating_snapshot": {
@@ -41390,9 +41424,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.165,
-  "pred_xg_away": 0.906,
-  "win_home_pct": 66.1,
+  "pred_xg_home": 2.164,
+  "pred_xg_away": 0.907,
+  "win_home_pct": 66.0,
   "draw_pct": 19.5,
   "win_away_pct": 14.5,
   "xpts_home": 2.18,
@@ -41420,18 +41454,18 @@
    [
     1,
     1,
-    9.18
+    9.19
    ],
    [
     3,
     0,
-    7.84
+    7.83
    ]
   ],
   "over_2_5_pct": 59.3,
-  "btts_pct": 52.8,
+  "btts_pct": 52.9,
   "reasoning": {
-   "thesis": "Brest should win comfortably. The model has them 1.26 goals clear of Auxerre, a 66% win probability. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.17-0.91 on expected goals, with 2-0 the single most likely scoreline at 10.9%.",
+   "thesis": "Brest should win comfortably. The model has them 1.26 goals clear of Auxerre, a 66% win probability. Auxerre are being outcreated by 0.83 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.16-0.91 on expected goals, with 2-0 the single most likely scoreline at 10.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -41455,7 +41489,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.424
+     "delta_goals": 0.423
     },
     {
      "side": "away",
@@ -41563,7 +41597,7 @@
    ]
   ],
   "over_2_5_pct": 56.3,
-  "btts_pct": 57.3,
+  "btts_pct": 57.4,
   "reasoning": {
    "thesis": "Le Mans are clear favourites, projected 0.59 goals better than Troyes on the day, which prices the win at 51%. Projected 1.76-1.18 on expected goals, with 1-1 the single most likely scoreline at 11.1%.",
    "confidence": {
@@ -41607,7 +41641,7 @@
    "rating_snapshot": {
     "home_attack": 0.976,
     "home_defence": 1.114,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -41673,7 +41707,7 @@
    [
     1,
     1,
-    10.82
+    10.81
    ],
    [
     2,
@@ -41683,7 +41717,7 @@
    [
     1,
     0,
-    8.02
+    8.01
    ],
    [
     2,
@@ -41711,13 +41745,13 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
      "label": "Monaco defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.238
+     "delta_goals": -0.237
     },
     {
      "side": "home",
@@ -41794,7 +41828,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.356,
+  "pred_xg_home": 1.357,
   "pred_xg_away": 1.131,
   "win_home_pct": 41.8,
   "draw_pct": 27.1,
@@ -41814,12 +41848,12 @@
    [
     1,
     0,
-    11.16
+    11.15
    ],
    [
     0,
     1,
-    9.29
+    9.28
    ],
    [
     2,
@@ -41829,7 +41863,7 @@
    [
     0,
     0,
-    8.44
+    8.43
    ]
   ],
   "over_2_5_pct": 45.3,
@@ -41847,7 +41881,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -41871,7 +41905,7 @@
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.303
+     "delta_goals": -0.302
     }
    ],
    "rating_snapshot": {
@@ -42063,7 +42097,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.401,
-  "pred_xg_away": 0.888,
+  "pred_xg_away": 0.889,
   "win_home_pct": 48.8,
   "draw_pct": 27.5,
   "win_away_pct": 23.7,
@@ -42077,7 +42111,7 @@
    [
     1,
     0,
-    14.08
+    14.07
    ],
    [
     1,
@@ -42092,7 +42126,7 @@
    [
     2,
     0,
-    9.95
+    9.94
    ],
    [
     0,
@@ -42121,7 +42155,7 @@
      "side": "home",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.353
+     "delta_goals": -0.352
     },
     {
      "side": "home",
@@ -42132,19 +42166,19 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.27
+     "delta_goals": -0.269
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 0.855,
     "away_defence": 0.762,
     "league_base": 1.355,
@@ -42196,8 +42230,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.789,
-  "pred_xg_away": 1.422,
+  "pred_xg_home": 2.787,
+  "pred_xg_away": 1.421,
   "win_home_pct": 66.0,
   "draw_pct": 16.6,
   "win_away_pct": 17.4,
@@ -42211,7 +42245,7 @@
    [
     2,
     1,
-    8.2
+    8.21
    ],
    [
     3,
@@ -42221,7 +42255,7 @@
    [
     1,
     1,
-    5.94
+    5.95
    ],
    [
     2,
@@ -42231,11 +42265,11 @@
    [
     2,
     0,
-    5.77
+    5.78
    ]
   ],
   "over_2_5_pct": 79.1,
-  "btts_pct": 71.3,
+  "btts_pct": 71.2,
   "reasoning": {
    "thesis": "Rennes should win comfortably. The model has them 1.37 goals clear of Le Havre, a 66% win probability. Le Havre are being outcreated by 1.10 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.79-1.42 on expected goals, with 2-1 the single most likely scoreline at 8.2%.",
    "confidence": {
@@ -42255,13 +42289,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.567
+     "delta_goals": 0.566
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.546
+     "delta_goals": 0.545
     },
     {
      "side": "away",
@@ -42273,11 +42307,11 @@
      "side": "away",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.291
+     "delta_goals": 0.29
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 0.835,
     "away_defence": 1.338,
@@ -42330,9 +42364,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.174,
+  "pred_xg_home": 1.175,
   "pred_xg_away": 1.621,
-  "win_home_pct": 27.5,
+  "win_home_pct": 27.6,
   "draw_pct": 24.8,
   "win_away_pct": 47.6,
   "xpts_home": 1.07,
@@ -42350,7 +42384,7 @@
    [
     0,
     1,
-    9.8
+    9.79
    ],
    [
     1,
@@ -42360,7 +42394,7 @@
    [
     0,
     2,
-    8.03
+    8.02
    ],
    [
     1,
@@ -42368,10 +42402,10 @@
     7.07
    ]
   ],
-  "over_2_5_pct": 52.9,
-  "btts_pct": 55.5,
+  "over_2_5_pct": 53.0,
+  "btts_pct": 55.6,
   "reasoning": {
-   "thesis": "Paris Saint-Germain are marginal favourites, worth about 0.45 goals of edge and a 48% win probability -- a lean, not a call. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.17-1.62 on expected goals, with 1-1 the single most likely scoreline at 11.7%.",
+   "thesis": "Paris Saint-Germain are marginal favourites, worth about 0.45 goals of edge and a 48% win probability -- a lean, not a call. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.18-1.62 on expected goals, with 1-1 the single most likely scoreline at 11.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -42407,11 +42441,11 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.353
+     "delta_goals": -0.352
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.457,
     "away_defence": 0.745,
@@ -42465,7 +42499,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.603,
-  "pred_xg_away": 1.942,
+  "pred_xg_away": 1.941,
   "win_home_pct": 32.1,
   "draw_pct": 22.0,
   "win_away_pct": 45.9,
@@ -42479,7 +42513,7 @@
    [
     1,
     1,
-    9.07
+    9.08
    ],
    [
     1,
@@ -42489,7 +42523,7 @@
    [
     2,
     1,
-    7.2
+    7.21
    ],
    [
     2,
@@ -42523,7 +42557,7 @@
      "side": "home",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.264
+     "delta_goals": 0.263
     },
     {
      "side": "home",
@@ -42547,7 +42581,7 @@
    "rating_snapshot": {
     "home_attack": 0.757,
     "home_defence": 1.158,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -42598,11 +42632,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.501,
+  "pred_xg_home": 2.499,
   "pred_xg_away": 1.0,
   "win_home_pct": 70.0,
   "draw_pct": 17.0,
-  "win_away_pct": 13.0,
+  "win_away_pct": 13.1,
   "xpts_home": 2.27,
   "xpts_away": 0.56,
   "most_likely_scoreline": [
@@ -42618,22 +42652,22 @@
    [
     2,
     1,
-    9.43
+    9.44
    ],
    [
     3,
     0,
-    7.87
+    7.86
    ],
    [
     3,
     1,
-    7.87
+    7.86
    ],
    [
     1,
     1,
-    7.61
+    7.62
    ]
   ],
   "over_2_5_pct": 67.9,
@@ -42657,13 +42691,13 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.508
+     "delta_goals": 0.507
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.49
+     "delta_goals": 0.489
     },
     {
      "side": "away",
@@ -42752,12 +42786,12 @@
    [
     2,
     0,
-    12.8
+    12.79
    ],
    [
     1,
     1,
-    10.21
+    10.22
    ],
    [
     2,
@@ -42767,10 +42801,10 @@
    [
     3,
     0,
-    8.05
+    8.04
    ]
   ],
-  "over_2_5_pct": 48.9,
+  "over_2_5_pct": 49.0,
   "btts_pct": 44.7,
   "reasoning": {
    "thesis": "Lille should win comfortably. The model has them 1.14 goals clear of Angers, a 64% win probability. Angers are being outcreated by 1.35 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.89-0.75 on expected goals, with 1-0 the single most likely scoreline at 13.5%.",
@@ -42784,8 +42818,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -42803,7 +42837,7 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
@@ -42866,7 +42900,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.757,
+  "pred_xg_home": 1.758,
   "pred_xg_away": 1.086,
   "win_home_pct": 53.0,
   "draw_pct": 23.7,
@@ -42881,7 +42915,7 @@
    [
     1,
     1,
-    11.22
+    11.21
    ],
    [
     1,
@@ -42891,7 +42925,7 @@
    [
     2,
     1,
-    9.76
+    9.77
    ],
    [
     2,
@@ -42943,11 +42977,11 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.237
+     "delta_goals": -0.236
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 0.976,
     "away_defence": 1.114,
@@ -43071,13 +43105,13 @@
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.257
+     "delta_goals": 0.256
     }
    ],
    "rating_snapshot": {
@@ -43134,7 +43168,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.3,
+  "pred_xg_home": 1.301,
   "pred_xg_away": 1.266,
   "win_home_pct": 37.4,
   "draw_pct": 26.8,
@@ -43149,12 +43183,12 @@
    [
     1,
     1,
-    12.77
+    12.76
    ],
    [
     1,
     0,
-    9.88
+    9.87
    ],
    [
     0,
@@ -43173,7 +43207,7 @@
    ]
   ],
   "over_2_5_pct": 47.3,
-  "btts_pct": 52.3,
+  "btts_pct": 52.4,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.03 goals, and the most likely single outcome is a draw at 27%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.30-1.27 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
    "confidence": {
@@ -43211,14 +43245,14 @@
      "side": "away",
      "label": "Monaco defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.214
+     "delta_goals": -0.213
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.006,
     "home_defence": 0.856,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -43268,7 +43302,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.553,
+  "pred_xg_home": 2.552,
   "pred_xg_away": 1.011,
   "win_home_pct": 70.6,
   "draw_pct": 16.6,
@@ -43333,7 +43367,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.5
+     "delta_goals": 0.499
     },
     {
      "side": "away",
@@ -43402,7 +43436,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.909,
+  "pred_xg_home": 1.91,
   "pred_xg_away": 1.071,
   "win_home_pct": 56.8,
   "draw_pct": 22.3,
@@ -43461,7 +43495,7 @@
      "side": "home",
      "label": "Troyes defence",
      "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.102
+     "delta_goals": 0.103
     },
     {
      "side": "home",
@@ -43485,7 +43519,7 @@
    "rating_snapshot": {
     "home_attack": 1.058,
     "home_defence": 1.016,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -43551,7 +43585,7 @@
    [
     1,
     0,
-    13.06
+    13.05
    ],
    [
     1,
@@ -43571,7 +43605,7 @@
    [
     2,
     0,
-    8.82
+    8.81
    ]
   ],
   "over_2_5_pct": 40.9,
@@ -43595,7 +43629,7 @@
      "side": "home",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.288
+     "delta_goals": -0.287
     },
     {
      "side": "home",
@@ -43607,7 +43641,7 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
@@ -43671,7 +43705,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.076,
-  "pred_xg_away": 1.97,
+  "pred_xg_away": 1.969,
   "win_home_pct": 20.2,
   "draw_pct": 21.8,
   "win_away_pct": 58.0,
@@ -43685,7 +43719,7 @@
    [
     1,
     1,
-    10.17
+    10.18
    ],
    [
     1,
@@ -43700,12 +43734,12 @@
    [
     0,
     2,
-    9.23
+    9.22
    ],
    [
     1,
     3,
-    6.52
+    6.51
    ]
   ],
   "over_2_5_pct": 58.7,
@@ -43723,13 +43757,13 @@
      "side": "home",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "home",
      "label": "Brest defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.114
+     "delta_goals": -0.113
     },
     {
      "side": "home",
@@ -43747,7 +43781,7 @@
      "side": "away",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.466
+     "delta_goals": 0.465
     }
    ],
    "rating_snapshot": {
@@ -43808,7 +43842,7 @@
   "pred_xg_away": 1.549,
   "win_home_pct": 26.1,
   "draw_pct": 25.6,
-  "win_away_pct": 48.3,
+  "win_away_pct": 48.2,
   "xpts_home": 1.04,
   "xpts_away": 1.7,
   "most_likely_scoreline": [
@@ -43829,12 +43863,12 @@
    [
     1,
     2,
-    9.36
+    9.35
    ],
    [
     0,
     2,
-    8.74
+    8.73
    ],
    [
     1,
@@ -43863,7 +43897,7 @@
      "side": "home",
      "label": "Lille defence",
      "detail": "excellent (0.76x league average conceded)",
-     "delta_goals": -0.27
+     "delta_goals": -0.269
     },
     {
      "side": "home",
@@ -43874,8 +43908,8 @@
     {
      "side": "away",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "away",
@@ -44072,9 +44106,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.573,
-  "pred_xg_away": 1.625,
-  "win_home_pct": 58.2,
+  "pred_xg_home": 2.572,
+  "pred_xg_away": 1.624,
+  "win_home_pct": 58.1,
   "draw_pct": 18.5,
   "win_away_pct": 23.4,
   "xpts_home": 1.93,
@@ -44087,7 +44121,7 @@
    [
     2,
     1,
-    8.08
+    8.09
    ],
    [
     3,
@@ -44102,7 +44136,7 @@
    [
     1,
     1,
-    6.34
+    6.35
    ],
    [
     3,
@@ -44125,7 +44159,7 @@
      "side": "home",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "home",
@@ -44155,7 +44189,7 @@
    "rating_snapshot": {
     "home_attack": 1.215,
     "home_defence": 0.969,
-    "away_attack": 1.238,
+    "away_attack": 1.237,
     "away_defence": 1.257,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -44206,7 +44240,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.096,
+  "pred_xg_home": 1.097,
   "pred_xg_away": 1.001,
   "win_home_pct": 37.4,
   "draw_pct": 30.2,
@@ -44226,12 +44260,12 @@
    [
     1,
     0,
-    13.34
+    13.33
    ],
    [
     0,
     0,
-    12.41
+    12.39
    ],
    [
     0,
@@ -44245,7 +44279,7 @@
    ]
   ],
   "over_2_5_pct": 35.0,
-  "btts_pct": 42.2,
+  "btts_pct": 42.3,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 30%. Lorient are converting 0.73 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.10-1.00 on expected goals, with 1-1 the single most likely scoreline at 13.6%.",
    "confidence": {
@@ -44259,7 +44293,7 @@
      "side": "home",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -44283,13 +44317,13 @@
      "side": "away",
      "label": "Lorient defence",
      "detail": "excellent (0.79x league average conceded)",
-     "delta_goals": -0.268
+     "delta_goals": -0.267
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.793,
     "home_defence": 0.789,
-    "away_attack": 0.936,
+    "away_attack": 0.937,
     "away_defence": 0.821,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -44370,12 +44404,12 @@
    [
     1,
     0,
-    8.15
+    8.14
    ],
    [
     0,
     1,
-    8.0
+    7.99
    ]
   ],
   "over_2_5_pct": 54.5,
@@ -44509,11 +44543,11 @@
    [
     3,
     1,
-    6.93
+    6.92
    ]
   ],
   "over_2_5_pct": 64.2,
-  "btts_pct": 61.1,
+  "btts_pct": 61.2,
   "reasoning": {
    "thesis": "Paris FC should win comfortably. The model has them 0.94 goals clear of Marseille, a 59% win probability. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Marseille are scoring 1.01 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.13-1.18 on expected goals, with 2-1 the single most likely scoreline at 9.8%.",
    "confidence": {
@@ -44533,7 +44567,7 @@
      "side": "home",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.231
+     "delta_goals": 0.23
     },
     {
      "side": "home",
@@ -44551,12 +44585,12 @@
      "side": "away",
      "label": "Paris FC defence",
      "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.359
+     "delta_goals": -0.358
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.092,
-    "home_defence": 0.767,
+    "home_defence": 0.768,
     "away_attack": 1.137,
     "away_defence": 1.156,
     "league_base": 1.355,
@@ -44608,9 +44642,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.964,
-  "pred_xg_away": 0.935,
-  "win_home_pct": 61.3,
+  "pred_xg_home": 1.963,
+  "pred_xg_away": 0.936,
+  "win_home_pct": 61.2,
   "draw_pct": 21.5,
   "win_away_pct": 17.2,
   "xpts_home": 2.05,
@@ -44757,7 +44791,7 @@
    [
     0,
     2,
-    10.17
+    10.16
    ],
    [
     1,
@@ -44777,7 +44811,7 @@
    [
     0,
     3,
-    7.17
+    7.16
    ]
   ],
   "over_2_5_pct": 59.7,
@@ -44823,7 +44857,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.778,
+    "home_attack": 0.779,
     "home_defence": 1.072,
     "away_attack": 1.457,
     "away_defence": 0.745,
@@ -44935,7 +44969,7 @@
      "side": "home",
      "label": "Le Havre defence",
      "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.347
+     "delta_goals": 0.346
     },
     {
      "side": "home",
@@ -45010,7 +45044,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.812,
+  "pred_xg_home": 1.811,
   "pred_xg_away": 1.455,
   "win_home_pct": 46.0,
   "draw_pct": 23.0,
@@ -45030,12 +45064,12 @@
    [
     2,
     1,
-    9.11
+    9.1
    ],
    [
     1,
     2,
-    7.31
+    7.32
    ],
    [
     1,
@@ -45069,19 +45103,19 @@
      "side": "home",
      "label": "Lens defence",
      "detail": "solid (0.97x league average conceded)",
-     "delta_goals": -0.046
+     "delta_goals": -0.047
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.24x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.355
+     "delta_goals": 0.354
     },
     {
      "side": "away",
      "label": "Lens attack",
      "detail": "strong (1.22x league average)",
-     "delta_goals": 0.292
+     "delta_goals": 0.291
     },
     {
      "side": "away",
@@ -45159,7 +45193,7 @@
    [
     1,
     1,
-    11.98
+    11.97
    ],
    [
     1,
@@ -45179,10 +45213,10 @@
    [
     0,
     0,
-    7.46
+    7.45
    ]
   ],
-  "over_2_5_pct": 48.4,
+  "over_2_5_pct": 48.5,
   "btts_pct": 50.8,
   "reasoning": {
    "thesis": "Lille are clear favourites, projected 0.60 goals better than Le Mans on the day, which prices the win at 51%. Projected 1.60-1.01 on expected goals, with 1-1 the single most likely scoreline at 12.0%.",
@@ -45196,8 +45230,8 @@
     {
      "side": "home",
      "label": "Lille attack",
-     "detail": "modest (0.85x league average)",
-     "delta_goals": -0.197
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.196
     },
     {
      "side": "home",
@@ -45278,7 +45312,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.21,
+  "pred_xg_home": 1.211,
   "pred_xg_away": 1.215,
   "win_home_pct": 36.0,
   "draw_pct": 27.7,
@@ -45298,17 +45332,17 @@
    [
     0,
     1,
-    10.63
+    10.62
    ],
    [
     1,
     0,
-    10.59
+    10.58
    ],
    [
     0,
     0,
-    8.97
+    8.96
    ],
    [
     1,
@@ -45319,7 +45353,7 @@
   "over_2_5_pct": 43.7,
   "btts_pct": 49.5,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.01 goals, and the most likely single outcome is a draw at 28%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.21-1.22 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.00 goals, and the most likely single outcome is a draw at 28%. Paris FC are creating +0.85 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.21-1.22 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -45355,14 +45389,14 @@
      "side": "away",
      "label": "Lyon defence",
      "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.265
+     "delta_goals": -0.264
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.936,
+    "home_attack": 0.937,
     "home_defence": 0.821,
     "away_attack": 1.092,
-    "away_defence": 0.767,
+    "away_defence": 0.768,
     "league_base": 1.355,
     "home_advantage": 1.243
    },
@@ -45412,8 +45446,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.511,
-  "pred_xg_away": 1.241,
+  "pred_xg_home": 1.512,
+  "pred_xg_away": 1.242,
   "win_home_pct": 43.4,
   "draw_pct": 25.5,
   "win_away_pct": 31.1,
@@ -45447,7 +45481,7 @@
    [
     1,
     2,
-    7.43
+    7.42
    ]
   ],
   "over_2_5_pct": 51.9,
@@ -45483,13 +45517,13 @@
      "side": "away",
      "label": "Lorient attack",
      "detail": "poor (0.79x league average)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "away",
      "label": "Marseille defence",
      "detail": "leaky (1.16x league average conceded)",
-     "delta_goals": 0.168
+     "delta_goals": 0.167
     }
    ],
    "rating_snapshot": {
@@ -45546,7 +45580,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.815,
+  "pred_xg_home": 1.816,
   "pred_xg_away": 0.902,
   "win_home_pct": 58.8,
   "draw_pct": 22.9,
@@ -45561,12 +45595,12 @@
    [
     1,
     0,
-    11.89
+    11.88
    ],
    [
     1,
     1,
-    10.92
+    10.91
    ],
    [
     2,
@@ -45581,13 +45615,13 @@
    [
     0,
     0,
-    6.71
+    6.7
    ]
   ],
   "over_2_5_pct": 51.1,
   "btts_pct": 49.9,
   "reasoning": {
-   "thesis": "Monaco should win comfortably. The model has them 0.91 goals clear of Troyes, a 59% win probability. Projected 1.81-0.90 on expected goals, with 1-0 the single most likely scoreline at 11.9%.",
+   "thesis": "Monaco should win comfortably. The model has them 0.91 goals clear of Troyes, a 59% win probability. Projected 1.82-0.90 on expected goals, with 1-0 the single most likely scoreline at 11.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -45605,7 +45639,7 @@
      "side": "home",
      "label": "Troyes defence",
      "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.097
+     "delta_goals": 0.098
     },
     {
      "side": "home",
@@ -45629,7 +45663,7 @@
    "rating_snapshot": {
     "home_attack": 1.006,
     "home_defence": 0.856,
-    "away_attack": 0.778,
+    "away_attack": 0.779,
     "away_defence": 1.072,
     "league_base": 1.355,
     "home_advantage": 1.243
@@ -45681,7 +45715,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.238,
-  "pred_xg_away": 1.015,
+  "pred_xg_away": 1.016,
   "win_home_pct": 64.9,
   "draw_pct": 19.3,
   "win_away_pct": 15.8,
@@ -45710,7 +45744,7 @@
    [
     1,
     0,
-    8.56
+    8.57
    ],
    [
     3,
@@ -45721,7 +45755,7 @@
   "over_2_5_pct": 63.1,
   "btts_pct": 57.1,
   "reasoning": {
-   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.22 goals clear of Toulouse, a 65% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.24-1.01 on expected goals, with 2-1 the single most likely scoreline at 9.8%.",
+   "thesis": "Paris Saint-Germain should win comfortably. The model has them 1.22 goals clear of Toulouse, a 65% win probability. Paris Saint-Germain are creating +1.18 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.24-1.02 on expected goals, with 2-1 the single most likely scoreline at 9.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -45814,7 +45848,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.731,
+  "pred_xg_home": 2.729,
   "pred_xg_away": 1.231,
   "win_home_pct": 68.9,
   "draw_pct": 16.3,
@@ -45842,13 +45876,13 @@
     7.1
    ],
    [
-    3,
-    0,
+    1,
+    1,
     6.46
    ],
    [
-    1,
-    1,
+    3,
+    0,
     6.46
    ]
   ],
@@ -45873,7 +45907,7 @@
      "side": "home",
      "label": "Angers defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.52
+     "delta_goals": 0.519
     },
     {
      "side": "home",
@@ -45885,17 +45919,17 @@
      "side": "away",
      "label": "Angers attack",
      "detail": "poor (0.72x league average)",
-     "delta_goals": -0.376
+     "delta_goals": -0.375
     },
     {
      "side": "away",
      "label": "Rennes defence",
      "detail": "poor (1.26x league average conceded)",
-     "delta_goals": 0.252
+     "delta_goals": 0.251
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.238,
+    "home_attack": 1.237,
     "home_defence": 1.257,
     "away_attack": 0.723,
     "away_defence": 1.31,
