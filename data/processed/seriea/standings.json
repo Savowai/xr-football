@@ -141,7 +141,7 @@
   "xg_diff": -0.03,
   "luck": 1.99,
   "position": 8,
-  "xposition": 9
+  "xposition": 10
  },
  {
   "team": "Napoli",
@@ -195,23 +195,23 @@
   "xg_diff": -5.07,
   "luck": 1.07,
   "position": 11,
-  "xposition": 14
+  "xposition": 15
  },
  {
   "team": "Cagliari",
-  "played": 13,
+  "played": 14,
   "won": 5,
   "drawn": 1,
-  "lost": 7,
-  "gf": 10,
-  "ga": 18,
-  "gd": -8,
+  "lost": 8,
+  "gf": 11,
+  "ga": 21,
+  "gd": -10,
   "points": 16,
-  "xg_for": 13.14,
-  "xg_against": 21.79,
-  "xpts": 13.14,
-  "xg_diff": -8.65,
-  "luck": 2.86,
+  "xg_for": 13.41,
+  "xg_against": 25.05,
+  "xpts": 13.24,
+  "xg_diff": -11.64,
+  "luck": 2.76,
   "position": 12,
   "xposition": 19
  },
@@ -231,7 +231,7 @@
   "xg_diff": -4.64,
   "luck": -1.59,
   "position": 13,
-  "xposition": 13
+  "xposition": 14
  },
  {
   "team": "Monza",
@@ -249,7 +249,7 @@
   "xg_diff": 0.55,
   "luck": -7.06,
   "position": 14,
-  "xposition": 8
+  "xposition": 9
  },
  {
   "team": "Lecce",
@@ -271,38 +271,56 @@
  },
  {
   "team": "Fiorentina",
-  "played": 13,
-  "won": 2,
+  "played": 14,
+  "won": 3,
   "drawn": 3,
   "lost": 8,
-  "gf": 17,
-  "ga": 29,
-  "gd": -12,
-  "points": 9,
-  "xg_for": 20.19,
-  "xg_against": 19.76,
-  "xpts": 18.6,
-  "xg_diff": 0.43,
-  "luck": -9.6,
+  "gf": 20,
+  "ga": 30,
+  "gd": -10,
+  "points": 12,
+  "xg_for": 23.45,
+  "xg_against": 20.03,
+  "xpts": 21.44,
+  "xg_diff": 3.42,
+  "luck": -9.44,
   "position": 16,
-  "xposition": 10
+  "xposition": 8
+ },
+ {
+  "team": "Venezia",
+  "played": 14,
+  "won": 3,
+  "drawn": 1,
+  "lost": 10,
+  "gf": 10,
+  "ga": 26,
+  "gd": -16,
+  "points": 10,
+  "xg_for": 21.62,
+  "xg_against": 24.66,
+  "xpts": 17.82,
+  "xg_diff": -3.04,
+  "luck": -7.82,
+  "position": 17,
+  "xposition": 13
  },
  {
   "team": "Sassuolo",
-  "played": 13,
+  "played": 14,
   "won": 2,
   "drawn": 3,
-  "lost": 8,
-  "gf": 16,
-  "ga": 31,
-  "gd": -15,
+  "lost": 9,
+  "gf": 17,
+  "ga": 33,
+  "gd": -16,
   "points": 9,
-  "xg_for": 16.49,
-  "xg_against": 24.52,
-  "xpts": 14.11,
-  "xg_diff": -8.03,
-  "luck": -5.11,
-  "position": 17,
+  "xg_for": 17.19,
+  "xg_against": 28.25,
+  "xpts": 14.28,
+  "xg_diff": -11.06,
+  "luck": -5.28,
+  "position": 18,
   "xposition": 17
  },
  {
@@ -320,7 +338,7 @@
   "xpts": 13.62,
   "xg_diff": -11.71,
   "luck": -4.62,
-  "position": 18,
+  "position": 19,
   "xposition": 18
  },
  {
@@ -338,25 +356,7 @@
   "xpts": 10.09,
   "xg_diff": -15.83,
   "luck": -2.09,
-  "position": 19,
-  "xposition": 20
- },
- {
-  "team": "Venezia",
-  "played": 13,
-  "won": 2,
-  "drawn": 1,
-  "lost": 10,
-  "gf": 8,
-  "ga": 25,
-  "gd": -17,
-  "points": 7,
-  "xg_for": 17.89,
-  "xg_against": 23.96,
-  "xpts": 15.06,
-  "xg_diff": -6.07,
-  "luck": -8.06,
   "position": 20,
-  "xposition": 15
+  "xposition": 20
  }
 ]
