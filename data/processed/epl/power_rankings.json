@@ -2,7 +2,7 @@
  {
   "team": "Arsenal",
   "attack": 1.158,
-  "defence": 0.675,
+  "defence": 0.676,
   "expected_gf_per_game": 1.4,
   "expected_ga_per_game": 0.82,
   "net_rating": 0.583,
@@ -24,20 +24,10 @@
   "attack": 1.178,
   "defence": 0.799,
   "expected_gf_per_game": 1.42,
-  "expected_ga_per_game": 0.96,
-  "net_rating": 0.458,
+  "expected_ga_per_game": 0.97,
+  "net_rating": 0.457,
   "evidence_matches": 11.3,
   "rank": 3
- },
- {
-  "team": "Liverpool",
-  "attack": 1.126,
-  "defence": 0.868,
-  "expected_gf_per_game": 1.36,
-  "expected_ga_per_game": 1.05,
-  "net_rating": 0.313,
-  "evidence_matches": 11.3,
-  "rank": 4
  },
  {
   "team": "Bournemouth",
@@ -47,11 +37,21 @@
   "expected_ga_per_game": 1.08,
   "net_rating": 0.312,
   "evidence_matches": 11.3,
+  "rank": 4
+ },
+ {
+  "team": "Liverpool",
+  "attack": 1.126,
+  "defence": 0.868,
+  "expected_gf_per_game": 1.36,
+  "expected_ga_per_game": 1.05,
+  "net_rating": 0.312,
+  "evidence_matches": 11.3,
   "rank": 5
  },
  {
   "team": "Brentford",
-  "attack": 1.193,
+  "attack": 1.192,
   "defence": 0.958,
   "expected_gf_per_game": 1.44,
   "expected_ga_per_game": 1.16,
@@ -62,7 +62,7 @@
  {
   "team": "Leeds United",
   "attack": 0.967,
-  "defence": 0.778,
+  "defence": 0.779,
   "expected_gf_per_game": 1.17,
   "expected_ga_per_game": 0.94,
   "net_rating": 0.228,
@@ -72,7 +72,7 @@
  {
   "team": "Tottenham Hotspur",
   "attack": 0.855,
-  "defence": 0.796,
+  "defence": 0.797,
   "expected_gf_per_game": 1.03,
   "expected_ga_per_game": 0.96,
   "net_rating": 0.071,
@@ -121,7 +121,7 @@
  },
  {
   "team": "Newcastle United",
-  "attack": 0.921,
+  "attack": 0.922,
   "defence": 1.049,
   "expected_gf_per_game": 1.11,
   "expected_ga_per_game": 1.27,
@@ -131,8 +131,8 @@
  },
  {
   "team": "Hull City",
-  "attack": 0.823,
-  "defence": 0.955,
+  "attack": 0.824,
+  "defence": 0.956,
   "expected_gf_per_game": 0.99,
   "expected_ga_per_game": 1.15,
   "net_rating": -0.159,
@@ -155,7 +155,7 @@
   "defence": 1.289,
   "expected_gf_per_game": 1.32,
   "expected_ga_per_game": 1.56,
-  "net_rating": -0.24,
+  "net_rating": -0.239,
   "evidence_matches": 11.3,
   "rank": 16
  },
@@ -182,20 +182,20 @@
  {
   "team": "Crystal Palace",
   "attack": 0.935,
-  "defence": 1.362,
+  "defence": 1.361,
   "expected_gf_per_game": 1.13,
-  "expected_ga_per_game": 1.65,
-  "net_rating": -0.516,
+  "expected_ga_per_game": 1.64,
+  "net_rating": -0.515,
   "evidence_matches": 11.3,
   "rank": 19
  },
  {
   "team": "Ipswich Town",
   "attack": 0.825,
-  "defence": 1.31,
+  "defence": 1.309,
   "expected_gf_per_game": 1.0,
   "expected_ga_per_game": 1.58,
-  "net_rating": -0.586,
+  "net_rating": -0.585,
   "evidence_matches": 11.3,
   "rank": 20
  }
