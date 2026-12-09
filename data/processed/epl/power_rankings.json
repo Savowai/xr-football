@@ -21,23 +21,13 @@
  },
  {
   "team": "Brighton",
-  "attack": 1.178,
-  "defence": 0.799,
+  "attack": 1.177,
+  "defence": 0.8,
   "expected_gf_per_game": 1.42,
   "expected_ga_per_game": 0.97,
-  "net_rating": 0.457,
+  "net_rating": 0.456,
   "evidence_matches": 11.2,
   "rank": 3
- },
- {
-  "team": "Bournemouth",
-  "attack": 1.151,
-  "defence": 0.893,
-  "expected_gf_per_game": 1.39,
-  "expected_ga_per_game": 1.08,
-  "net_rating": 0.312,
-  "evidence_matches": 11.2,
-  "rank": 4
  },
  {
   "team": "Liverpool",
@@ -46,6 +36,16 @@
   "expected_gf_per_game": 1.36,
   "expected_ga_per_game": 1.05,
   "net_rating": 0.312,
+  "evidence_matches": 11.2,
+  "rank": 4
+ },
+ {
+  "team": "Bournemouth",
+  "attack": 1.151,
+  "defence": 0.893,
+  "expected_gf_per_game": 1.39,
+  "expected_ga_per_game": 1.08,
+  "net_rating": 0.311,
   "evidence_matches": 11.2,
   "rank": 5
  },
@@ -65,7 +65,7 @@
   "defence": 0.779,
   "expected_gf_per_game": 1.17,
   "expected_ga_per_game": 0.94,
-  "net_rating": 0.228,
+  "net_rating": 0.227,
   "evidence_matches": 11.2,
   "rank": 7
  },
@@ -95,13 +95,13 @@
   "defence": 0.926,
   "expected_gf_per_game": 1.14,
   "expected_ga_per_game": 1.12,
-  "net_rating": 0.021,
+  "net_rating": 0.02,
   "evidence_matches": 11.2,
   "rank": 10
  },
  {
   "team": "Fulham",
-  "attack": 0.871,
+  "attack": 0.872,
   "defence": 0.959,
   "expected_gf_per_game": 1.05,
   "expected_ga_per_game": 1.16,
@@ -145,7 +145,7 @@
   "defence": 1.048,
   "expected_gf_per_game": 1.1,
   "expected_ga_per_game": 1.27,
-  "net_rating": -0.166,
+  "net_rating": -0.165,
   "evidence_matches": 11.2,
   "rank": 15
  },
@@ -155,7 +155,7 @@
   "defence": 1.288,
   "expected_gf_per_game": 1.32,
   "expected_ga_per_game": 1.56,
-  "net_rating": -0.238,
+  "net_rating": -0.237,
   "evidence_matches": 11.2,
   "rank": 16
  },
@@ -175,17 +175,17 @@
   "defence": 1.235,
   "expected_gf_per_game": 0.99,
   "expected_ga_per_game": 1.49,
-  "net_rating": -0.507,
+  "net_rating": -0.506,
   "evidence_matches": 11.2,
   "rank": 18
  },
  {
   "team": "Crystal Palace",
   "attack": 0.935,
-  "defence": 1.361,
+  "defence": 1.36,
   "expected_gf_per_game": 1.13,
   "expected_ga_per_game": 1.64,
-  "net_rating": -0.514,
+  "net_rating": -0.513,
   "evidence_matches": 11.2,
   "rank": 19
  },

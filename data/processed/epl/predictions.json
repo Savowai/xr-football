@@ -4929,7 +4929,7 @@
    [
     0,
     1,
-    15.06
+    15.07
    ],
    [
     0,
@@ -24816,7 +24816,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.289,
-  "pred_xg_away": 1.382,
+  "pred_xg_away": 1.381,
   "win_home_pct": 33.8,
   "draw_pct": 28.1,
   "win_away_pct": 38.1,
@@ -24850,7 +24850,7 @@
    [
     2,
     1,
-    7.94
+    7.95
    ]
   ],
   "over_2_5_pct": 49.9,
@@ -24896,7 +24896,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 1.192,
     "away_defence": 0.958,
@@ -25020,7 +25020,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -25083,8 +25083,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.348,
-  "pred_xg_away": 1.018,
+  "pred_xg_home": 1.349,
+  "pred_xg_away": 1.019,
   "win_home_pct": 43.2,
   "draw_pct": 29.6,
   "win_away_pct": 27.2,
@@ -25098,22 +25098,22 @@
    [
     1,
     1,
-    13.99
+    13.98
    ],
    [
     1,
     0,
-    11.54
+    11.53
    ],
    [
     0,
     0,
-    10.49
+    10.48
    ],
    [
     2,
     1,
-    8.68
+    8.69
    ],
    [
     2,
@@ -25160,7 +25160,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -25238,7 +25238,7 @@
   "pred_xg_away": 1.121,
   "win_home_pct": 59.8,
   "draw_pct": 21.9,
-  "win_away_pct": 18.3,
+  "win_away_pct": 18.4,
   "xpts_home": 2.01,
   "xpts_away": 0.77,
   "most_likely_scoreline": [
@@ -25249,7 +25249,7 @@
    [
     1,
     1,
-    10.01
+    10.02
    ],
    [
     2,
@@ -25317,7 +25317,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -25397,11 +25397,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.597,
-  "pred_xg_away": 0.94,
-  "win_home_pct": 51.7,
+  "pred_xg_home": 1.595,
+  "pred_xg_away": 0.946,
+  "win_home_pct": 51.5,
   "draw_pct": 27.1,
-  "win_away_pct": 21.2,
+  "win_away_pct": 21.3,
   "xpts_home": 1.82,
   "xpts_away": 0.91,
   "most_likely_scoreline": [
@@ -25412,17 +25412,17 @@
    [
     1,
     1,
-    12.9
+    12.91
    ],
    [
     1,
     0,
-    11.61
+    11.55
    ],
    [
     2,
     0,
-    10.09
+    10.02
    ],
    [
     2,
@@ -25432,13 +25432,13 @@
    [
     0,
     0,
-    8.93
+    8.91
    ]
   ],
-  "over_2_5_pct": 46.6,
-  "btts_pct": 49.6,
+  "over_2_5_pct": 46.7,
+  "btts_pct": 49.8,
   "reasoning": {
-   "thesis": "Arsenal are clear favourites, projected 0.66 goals better than Bournemouth on the day, which prices the win at 52%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.60-0.94 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
+   "thesis": "Arsenal are clear favourites, projected 0.65 goals better than Bournemouth on the day, which prices the win at 52%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Arsenal are without Guimar\u00e3es, Mosquera, Timber, which the model treats as a marginal cost given the cover behind them. Projected 1.59-0.95 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -25451,6 +25451,12 @@
      "label": "Arsenal attack",
      "detail": "strong (1.16x league average)",
      "delta_goals": 0.191
+    },
+    {
+     "side": "home",
+     "label": "Arsenal unavailable",
+     "detail": "Guimar\u00e3es, Mosquera, Timber out (1.00x attack)",
+     "delta_goals": -0.002
     },
     {
      "side": "home",
@@ -25475,6 +25481,12 @@
      "label": "Arsenal defence",
      "detail": "excellent (0.68x league average conceded)",
      "delta_goals": -0.451
+    },
+    {
+     "side": "away",
+     "label": "Arsenal defence weakened",
+     "detail": "Guimar\u00e3es, Mosquera, Timber out (1.01x conceded)",
+     "delta_goals": 0.006
     }
    ],
    "rating_snapshot": {
@@ -25486,11 +25498,15 @@
     "home_advantage": 1.279
    },
    "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
+    "home_attack_mult": 0.998,
+    "home_defence_mult": 1.006,
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
-    "home_missing": [],
+    "home_missing": [
+     "Bruno Guimar\u00e3es",
+     "Cristhian Mosquera",
+     "Jurri\u00ebn Timber"
+    ],
     "away_missing": []
    }
   }
@@ -25531,48 +25547,48 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.906,
-  "pred_xg_away": 0.879,
-  "win_home_pct": 60.6,
-  "draw_pct": 23.5,
-  "win_away_pct": 15.9,
-  "xpts_home": 2.05,
-  "xpts_away": 0.71,
+  "pred_xg_home": 1.91,
+  "pred_xg_away": 0.859,
+  "win_home_pct": 61.2,
+  "draw_pct": 23.4,
+  "win_away_pct": 15.4,
+  "xpts_home": 2.07,
+  "xpts_away": 0.7,
   "most_likely_scoreline": [
-   1,
-   1
+   2,
+   0
   ],
   "top_5_scorelines": [
    [
+    2,
+    0,
+    11.44
+   ],
+   [
     1,
     1,
-    11.23
+    11.18
+   ],
+   [
+    1,
+    0,
+    11.09
    ],
    [
     2,
-    0,
-    11.21
-   ],
-   [
     1,
-    0,
-    10.87
-   ],
-   [
-    2,
-    1,
-    9.86
+    9.83
    ],
    [
     3,
     0,
-    7.12
+    7.28
    ]
   ],
-  "over_2_5_pct": 52.7,
-  "btts_pct": 50.7,
+  "over_2_5_pct": 52.3,
+  "btts_pct": 50.0,
   "reasoning": {
-   "thesis": "Brighton should win comfortably. The model has them 1.03 goals clear of Everton, a 61% win probability. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.91-0.88 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Brighton should win comfortably. The model has them 1.05 goals clear of Everton, a 61% win probability. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Brighton are without Rutter, which the model treats as a marginal cost given the cover behind them. Everton are missing Garner; weighting the absentees by value against the depth behind them, the model marks their attack down 2% for this fixture. Projected 1.91-0.86 on expected goals, with 2-0 the single most likely scoreline at 11.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -25584,19 +25600,31 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
+    },
+    {
+     "side": "home",
+     "label": "Brighton unavailable",
+     "detail": "Rutter out (0.99x attack)",
+     "delta_goals": -0.016
     },
     {
      "side": "home",
      "label": "Everton defence",
      "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.068
+     "delta_goals": 0.067
+    },
+    {
+     "side": "home",
+     "label": "Everton defence weakened",
+     "detail": "Garner out (1.01x conceded)",
+     "delta_goals": 0.02
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.415
+     "delta_goals": 0.416
     },
     {
      "side": "away",
@@ -25606,26 +25634,42 @@
     },
     {
      "side": "away",
+     "label": "Everton unavailable",
+     "detail": "Garner out (0.98x attack)",
+     "delta_goals": -0.027
+    },
+    {
+     "side": "away",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.221
+     "delta_goals": -0.215
+    },
+    {
+     "side": "away",
+     "label": "Brighton defence weakened",
+     "detail": "Rutter out (1.00x conceded)",
+     "delta_goals": 0.001
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.911,
     "away_defence": 1.048,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
    "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
+    "home_attack_mult": 0.989,
+    "home_defence_mult": 1.001,
+    "away_attack_mult": 0.976,
+    "away_defence_mult": 1.014,
+    "home_missing": [
+     "Georginio Rutter"
+    ],
+    "away_missing": [
+     "James Garner"
+    ]
    }
   }
  },
@@ -25668,7 +25712,7 @@
   "pred_xg_home": 1.169,
   "pred_xg_away": 1.158,
   "win_home_pct": 35.0,
-  "draw_pct": 30.5,
+  "draw_pct": 30.4,
   "win_away_pct": 34.5,
   "xpts_home": 1.36,
   "xpts_away": 1.34,
@@ -25759,7 +25803,9 @@
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
     "home_missing": [],
-    "away_missing": []
+    "away_missing": [
+     "Ibrahim Sangar\u00e9"
+    ]
    }
   }
  },
@@ -25800,7 +25846,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.383,
-  "pred_xg_away": 1.5,
+  "pred_xg_away": 1.499,
   "win_home_pct": 34.0,
   "draw_pct": 26.8,
   "win_away_pct": 39.2,
@@ -25829,7 +25875,7 @@
    [
     0,
     1,
-    7.39
+    7.4
    ],
    [
     1,
@@ -25935,13 +25981,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.861,
-  "pred_xg_away": 1.794,
-  "win_home_pct": 39.7,
-  "draw_pct": 23.2,
-  "win_away_pct": 37.0,
-  "xpts_home": 1.42,
-  "xpts_away": 1.34,
+  "pred_xg_home": 1.849,
+  "pred_xg_away": 1.837,
+  "win_home_pct": 38.7,
+  "draw_pct": 23.1,
+  "win_away_pct": 38.2,
+  "xpts_home": 1.39,
+  "xpts_away": 1.38,
   "most_likely_scoreline": [
    1,
    1
@@ -25950,33 +25996,33 @@
    [
     1,
     1,
-    9.38
+    9.25
    ],
    [
     2,
     1,
-    8.04
+    7.87
    ],
    [
     1,
     2,
-    7.75
+    7.82
    ],
    [
     2,
     2,
-    7.21
+    7.23
    ],
    [
     3,
     1,
-    4.98
+    4.85
    ]
   ],
-  "over_2_5_pct": 70.7,
-  "btts_pct": 71.1,
+  "over_2_5_pct": 71.2,
+  "btts_pct": 71.6,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.07 goals, and the most likely single outcome is a draw at 23%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.86-1.79 on expected goals, with 1-1 the single most likely scoreline at 9.4%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.01 goals, and the most likely single outcome is a draw at 23%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Palace are without Riad, Ahanor, which the model treats as a marginal cost given the cover behind them. Projected 1.85-1.84 on expected goals, with 1-1 the single most likely scoreline at 9.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -25992,15 +26038,21 @@
     },
     {
      "side": "home",
+     "label": "Palace unavailable",
+     "detail": "Riad, Ahanor out (0.99x attack)",
+     "delta_goals": -0.007
+    },
+    {
+     "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.326
+     "delta_goals": 0.323
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.406
+     "delta_goals": 0.403
     },
     {
      "side": "away",
@@ -26012,27 +26064,36 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.476
+     "delta_goals": 0.475
+    },
+    {
+     "side": "away",
+     "label": "Palace defence weakened",
+     "detail": "Riad, Ahanor out (1.02x conceded)",
+     "delta_goals": 0.044
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.091,
     "away_defence": 1.288,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
    "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
+    "home_attack_mult": 0.994,
+    "home_defence_mult": 1.025,
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
     "home_missing": [
-     "Chadi Riad"
+     "Chadi Riad",
+     "Honest Ahanor"
     ],
     "away_missing": [
-     "Manuel Ugarte"
+     "Manuel Ugarte",
+     "Mason Mount",
+     "Tom Heaton"
     ]
    }
   }
@@ -26073,7 +26134,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.016,
+  "pred_xg_home": 1.017,
   "pred_xg_away": 0.983,
   "win_home_pct": 34.3,
   "draw_pct": 33.2,
@@ -26088,7 +26149,7 @@
    [
     0,
     0,
-    14.71
+    14.7
    ],
    [
     1,
@@ -26103,7 +26164,7 @@
    [
     0,
     1,
-    12.15
+    12.14
    ],
    [
     2,
@@ -26144,7 +26205,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.221
+     "delta_goals": 0.222
     },
     {
      "side": "away",
@@ -26223,8 +26284,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.932,
-  "pred_xg_away": 1.066,
+  "pred_xg_home": 1.931,
+  "pred_xg_away": 1.067,
   "win_home_pct": 56.6,
   "draw_pct": 23.7,
   "win_away_pct": 19.7,
@@ -26248,7 +26309,7 @@
    [
     2,
     0,
-    9.31
+    9.3
    ],
    [
     1,
@@ -26264,7 +26325,7 @@
   "over_2_5_pct": 57.6,
   "btts_pct": 57.0,
   "reasoning": {
-   "thesis": "Brentford are clear favourites, projected 0.87 goals better than Newcastle on the day, which prices the win at 57%. Projected 1.93-1.07 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Brentford are clear favourites, projected 0.86 goals better than Newcastle on the day, which prices the win at 57%. Projected 1.93-1.07 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -26294,7 +26355,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -26358,7 +26419,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.196,
-  "pred_xg_away": 0.88,
+  "pred_xg_away": 0.881,
   "win_home_pct": 66.6,
   "draw_pct": 20.4,
   "win_away_pct": 13.0,
@@ -26382,7 +26443,7 @@
    [
     1,
     1,
-    9.68
+    9.69
    ],
    [
     1,
@@ -26422,7 +26483,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.479
+     "delta_goals": 0.478
     },
     {
      "side": "away",
@@ -26496,7 +26557,7 @@
   "win_home_pct": 50.5,
   "draw_pct": 29.1,
   "win_away_pct": 20.4,
-  "xpts_home": 1.81,
+  "xpts_home": 1.8,
   "xpts_away": 0.9,
   "most_likely_scoreline": [
    1,
@@ -26506,7 +26567,7 @@
    [
     1,
     0,
-    14.0
+    13.99
    ],
    [
     1,
@@ -26516,7 +26577,7 @@
    [
     0,
     0,
-    11.57
+    11.56
    ],
    [
     2,
@@ -26529,7 +26590,7 @@
     8.85
    ]
   ],
-  "over_2_5_pct": 39.1,
+  "over_2_5_pct": 39.2,
   "btts_pct": 43.7,
   "reasoning": {
    "thesis": "Leeds are clear favourites, projected 0.61 goals better than Fulham on the day, which prices the win at 50%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.43-0.82 on expected goals, with 1-0 the single most likely scoreline at 14.0%.",
@@ -26544,7 +26605,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -26568,13 +26629,13 @@
      "side": "away",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.233
+     "delta_goals": -0.232
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.967,
     "home_defence": 0.779,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -26627,9 +26688,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.874,
+  "pred_xg_home": 1.875,
   "pred_xg_away": 0.869,
-  "win_home_pct": 60.1,
+  "win_home_pct": 60.2,
   "draw_pct": 23.8,
   "win_away_pct": 16.0,
   "xpts_home": 2.04,
@@ -26647,7 +26708,7 @@
    [
     2,
     0,
-    11.31
+    11.3
    ],
    [
     1,
@@ -26668,7 +26729,7 @@
   "over_2_5_pct": 51.7,
   "btts_pct": 50.1,
   "reasoning": {
-   "thesis": "Man City should win comfortably. The model has them 1.01 goals clear of Hull, a 60% win probability. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Man City are without O'Reilly, which the model treats as a marginal cost given the cover behind them. Projected 1.87-0.87 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
+   "thesis": "Man City should win comfortably. The model has them 1.01 goals clear of Hull, a 60% win probability. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Man City are without O'Reilly, which the model treats as a marginal cost given the cover behind them. Projected 1.88-0.87 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -26692,7 +26753,7 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.068
+     "delta_goals": -0.067
     },
     {
      "side": "home",
@@ -26710,7 +26771,7 @@
      "side": "away",
      "label": "Man City defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.129
+     "delta_goals": -0.128
     },
     {
      "side": "away",
@@ -26777,7 +26838,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.383,
+  "pred_xg_home": 1.384,
   "pred_xg_away": 0.896,
   "win_home_pct": 47.1,
   "draw_pct": 29.6,
@@ -26797,12 +26858,12 @@
    [
     1,
     0,
-    13.07
+    13.06
    ],
    [
     0,
     0,
-    11.33
+    11.32
    ],
    [
     2,
@@ -26812,10 +26873,10 @@
    [
     2,
     1,
-    8.77
+    8.78
    ]
   ],
-  "over_2_5_pct": 39.8,
+  "over_2_5_pct": 39.9,
   "btts_pct": 45.4,
   "reasoning": {
    "thesis": "Liverpool are clear favourites, projected 0.49 goals better than Spurs on the day, which prices the win at 47%. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Liverpool are without Bradley, Ekitik\u00e9, which the model treats as a marginal cost given the cover behind them. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.38-0.90 on expected goals, with 1-1 the single most likely scoreline at 13.8%.",
@@ -26854,7 +26915,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.301
+     "delta_goals": 0.302
     },
     {
      "side": "away",
@@ -26940,8 +27001,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.381,
-  "pred_xg_away": 0.796,
+  "pred_xg_home": 2.38,
+  "pred_xg_away": 0.797,
   "win_home_pct": 71.9,
   "draw_pct": 18.1,
   "win_away_pct": 10.0,
@@ -26993,13 +27054,13 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.44
+     "delta_goals": 0.439
     },
     {
      "side": "home",
@@ -27021,8 +27082,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.825,
     "away_defence": 1.309,
     "league_base": 1.208,
@@ -27080,7 +27141,7 @@
   "draw_pct": 27.8,
   "win_away_pct": 24.2,
   "xpts_home": 1.72,
-  "xpts_away": 1.0,
+  "xpts_away": 1.01,
   "most_likely_scoreline": [
    1,
    1
@@ -27292,7 +27353,7 @@
     "home_attack": 0.817,
     "home_defence": 1.017,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -27344,12 +27405,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.304,
+  "pred_xg_home": 2.303,
   "pred_xg_away": 0.891,
-  "win_home_pct": 68.4,
+  "win_home_pct": 68.3,
   "draw_pct": 19.4,
-  "win_away_pct": 12.2,
-  "xpts_home": 2.25,
+  "win_away_pct": 12.3,
+  "xpts_home": 2.24,
   "xpts_away": 0.56,
   "most_likely_scoreline": [
    2,
@@ -27369,7 +27430,7 @@
    [
     1,
     1,
-    9.13
+    9.14
    ],
    [
     1,
@@ -27480,9 +27541,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.863,
+  "pred_xg_home": 1.862,
   "pred_xg_away": 1.299,
-  "win_home_pct": 49.8,
+  "win_home_pct": 49.7,
   "draw_pct": 24.4,
   "win_away_pct": 25.9,
   "xpts_home": 1.74,
@@ -27510,7 +27571,7 @@
    [
     1,
     0,
-    7.0
+    7.01
    ],
    [
     1,
@@ -27533,7 +27594,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -27619,7 +27680,7 @@
   "pred_xg_home": 1.209,
   "pred_xg_away": 1.282,
   "win_home_pct": 33.6,
-  "draw_pct": 29.3,
+  "draw_pct": 29.2,
   "win_away_pct": 37.1,
   "xpts_home": 1.3,
   "xpts_away": 1.41,
@@ -27641,7 +27702,7 @@
    [
     0,
     0,
-    9.39
+    9.38
    ],
    [
     1,
@@ -27681,13 +27742,13 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.263
+     "delta_goals": 0.264
     },
     {
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -27769,7 +27830,7 @@
    [
     1,
     1,
-    13.67
+    13.66
    ],
    [
     1,
@@ -27890,7 +27951,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.076,
   "pred_xg_away": 1.365,
-  "win_home_pct": 28.4,
+  "win_home_pct": 28.5,
   "draw_pct": 29.2,
   "win_away_pct": 42.3,
   "xpts_home": 1.15,
@@ -27908,7 +27969,7 @@
    [
     0,
     1,
-    10.79
+    10.78
    ],
    [
     0,
@@ -27953,13 +28014,13 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.234
+     "delta_goals": 0.235
     },
     {
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -27969,10 +28030,10 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -28023,9 +28084,9 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.22,
-  "pred_xg_away": 1.885,
+  "pred_xg_away": 1.884,
   "win_home_pct": 23.7,
-  "draw_pct": 24.2,
+  "draw_pct": 24.3,
   "win_away_pct": 52.0,
   "xpts_home": 0.95,
   "xpts_away": 1.8,
@@ -28042,7 +28103,7 @@
    [
     1,
     2,
-    9.72
+    9.71
    ],
    [
     0,
@@ -28063,7 +28124,7 @@
   "over_2_5_pct": 60.0,
   "btts_pct": 60.7,
   "reasoning": {
-   "thesis": "Brentford are clear favourites, projected 0.67 goals better than Ipswich on the day, which prices the win at 52%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.22-1.89 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Brentford are clear favourites, projected 0.66 goals better than Ipswich on the day, which prices the win at 52%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.22-1.88 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -28176,12 +28237,12 @@
    [
     0,
     0,
-    11.32
+    11.31
    ],
    [
     1,
     0,
-    10.81
+    10.8
    ],
    [
     0,
@@ -28305,7 +28366,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.109,
-  "pred_xg_away": 1.294,
+  "pred_xg_away": 1.295,
   "win_home_pct": 30.6,
   "draw_pct": 29.7,
   "win_away_pct": 39.6,
@@ -28343,7 +28404,7 @@
    ]
   ],
   "over_2_5_pct": 43.1,
-  "btts_pct": 49.7,
+  "btts_pct": 49.8,
   "reasoning": {
    "thesis": "Liverpool are marginal favourites, worth about 0.19 goals of edge and a 40% win probability -- a lean, not a call. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Liverpool are without Bradley, Ekitik\u00e9, which the model treats as a marginal cost given the cover behind them. Projected 1.11-1.29 on expected goals, with 1-1 the single most likely scoreline at 14.1%.",
    "confidence": {
@@ -28393,7 +28454,7 @@
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.06
+     "delta_goals": -0.059
     }
    ],
    "rating_snapshot": {
@@ -28455,7 +28516,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.243,
+  "pred_xg_home": 1.244,
   "pred_xg_away": 1.609,
   "win_home_pct": 28.6,
   "draw_pct": 26.5,
@@ -28496,7 +28557,7 @@
   "over_2_5_pct": 54.3,
   "btts_pct": 57.9,
   "reasoning": {
-   "thesis": "Man City are marginal favourites, worth about 0.37 goals of edge and a 45% win probability -- a lean, not a call. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Man City are without O'Reilly, which the model treats as a marginal cost given the cover behind them. Projected 1.24-1.61 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
+   "thesis": "Man City are marginal favourites, worth about 0.36 goals of edge and a 45% win probability -- a lean, not a call. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Man City are without O'Reilly, which the model treats as a marginal cost given the cover behind them. Projected 1.24-1.61 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -28508,7 +28569,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -28618,7 +28679,7 @@
    [
     1,
     1,
-    12.09
+    12.1
    ],
    [
     1,
@@ -28642,7 +28703,7 @@
    ]
   ],
   "over_2_5_pct": 57.4,
-  "btts_pct": 60.7,
+  "btts_pct": 60.6,
   "reasoning": {
    "thesis": "Chelsea are marginal favourites, worth about 0.29 goals of edge and a 43% win probability -- a lean, not a call. Coventry are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.35-1.64 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
    "confidence": {
@@ -28674,13 +28735,13 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
      "label": "Coventry defence",
      "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.313
+     "delta_goals": 0.312
     }
    ],
    "rating_snapshot": {
@@ -28737,7 +28798,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.56,
+  "pred_xg_home": 1.561,
   "pred_xg_away": 1.467,
   "win_home_pct": 39.0,
   "draw_pct": 26.1,
@@ -28796,7 +28857,7 @@
      "side": "home",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.098
+     "delta_goals": -0.097
     },
     {
      "side": "home",
@@ -28877,7 +28938,7 @@
   "pred_xg_away": 1.903,
   "win_home_pct": 18.0,
   "draw_pct": 23.8,
-  "win_away_pct": 58.2,
+  "win_away_pct": 58.1,
   "xpts_home": 0.78,
   "xpts_away": 1.98,
   "most_likely_scoreline": [
@@ -28888,7 +28949,7 @@
    [
     1,
     1,
-    11.33
+    11.34
    ],
    [
     0,
@@ -28950,12 +29011,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.505
+     "delta_goals": 0.504
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.158,
     "away_defence": 0.676,
     "league_base": 1.208,
@@ -29024,12 +29085,12 @@
    [
     1,
     1,
-    14.61
+    14.6
    ],
    [
     0,
     0,
-    13.31
+    13.3
    ],
    [
     0,
@@ -29047,8 +29108,8 @@
     7.58
    ]
   ],
-  "over_2_5_pct": 35.2,
-  "btts_pct": 43.4,
+  "over_2_5_pct": 35.3,
+  "btts_pct": 43.5,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.13 goals, and the most likely single outcome is a draw at 32%. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.99-1.12 on expected goals, with 1-1 the single most likely scoreline at 14.6%.",
    "confidence": {
@@ -29080,13 +29141,13 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.052
+     "delta_goals": -0.051
     }
    ],
    "rating_snapshot": {
@@ -29162,7 +29223,7 @@
    [
     1,
     1,
-    14.56
+    14.55
    ],
    [
     0,
@@ -29172,12 +29233,12 @@
    [
     0,
     1,
-    11.6
+    11.59
    ],
    [
     1,
     0,
-    10.64
+    10.63
    ],
    [
     1,
@@ -29224,13 +29285,13 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.289
+     "delta_goals": -0.288
     },
     {
      "side": "away",
@@ -29242,8 +29303,8 @@
    "rating_snapshot": {
     "home_attack": 0.855,
     "home_defence": 0.797,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -29443,11 +29504,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.207,
-  "pred_xg_away": 1.779,
+  "pred_xg_home": 1.208,
+  "pred_xg_away": 1.778,
   "win_home_pct": 25.0,
   "draw_pct": 25.2,
-  "win_away_pct": 49.9,
+  "win_away_pct": 49.8,
   "xpts_home": 1.0,
   "xpts_away": 1.75,
   "most_likely_scoreline": [
@@ -29458,7 +29519,7 @@
    [
     1,
     1,
-    11.77
+    11.78
    ],
    [
     1,
@@ -29473,12 +29534,12 @@
    [
     0,
     2,
-    7.99
+    7.98
    ],
    [
     2,
     1,
-    6.54
+    6.55
    ]
   ],
   "over_2_5_pct": 57.4,
@@ -29502,7 +29563,7 @@
      "side": "home",
      "label": "Brentford defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.042
+     "delta_goals": -0.041
     },
     {
      "side": "home",
@@ -29578,7 +29639,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.29,
-  "pred_xg_away": 1.892,
+  "pred_xg_away": 1.891,
   "win_home_pct": 25.2,
   "draw_pct": 24.2,
   "win_away_pct": 50.6,
@@ -29592,7 +29653,7 @@
    [
     1,
     1,
-    11.0
+    11.01
    ],
    [
     1,
@@ -29612,7 +29673,7 @@
    [
     2,
     1,
-    6.53
+    6.54
    ]
   ],
   "over_2_5_pct": 61.6,
@@ -29636,7 +29697,7 @@
      "side": "home",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.121
+     "delta_goals": -0.12
     },
     {
      "side": "home",
@@ -29654,12 +29715,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.502
+     "delta_goals": 0.501
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.151,
     "away_defence": 0.893,
     "league_base": 1.208,
@@ -29713,11 +29774,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.909,
+  "pred_xg_home": 0.91,
   "pred_xg_away": 1.342,
   "win_home_pct": 24.3,
   "draw_pct": 30.1,
-  "win_away_pct": 45.7,
+  "win_away_pct": 45.6,
   "xpts_home": 1.03,
   "xpts_away": 1.67,
   "most_likely_scoreline": [
@@ -29743,7 +29804,7 @@
    [
     0,
     2,
-    9.48
+    9.47
    ],
    [
     1,
@@ -29794,7 +29855,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 1.158,
     "away_defence": 0.676,
@@ -29848,8 +29909,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.713,
-  "pred_xg_away": 1.272,
-  "win_home_pct": 46.8,
+  "pred_xg_away": 1.271,
+  "win_home_pct": 46.9,
   "draw_pct": 25.6,
   "win_away_pct": 27.5,
   "xpts_home": 1.66,
@@ -29924,7 +29985,7 @@
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.285
+     "delta_goals": 0.284
     }
    ],
    "rating_snapshot": {
@@ -29983,7 +30044,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.318,
+  "pred_xg_home": 1.319,
   "pred_xg_away": 1.195,
   "win_home_pct": 38.4,
   "draw_pct": 29.1,
@@ -30036,7 +30097,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -30117,11 +30178,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.35,
+  "pred_xg_home": 1.351,
   "pred_xg_away": 1.487,
   "win_home_pct": 33.4,
   "draw_pct": 27.0,
-  "win_away_pct": 39.6,
+  "win_away_pct": 39.5,
   "xpts_home": 1.27,
   "xpts_away": 1.46,
   "most_likely_scoreline": [
@@ -30137,7 +30198,7 @@
    [
     1,
     2,
-    8.75
+    8.74
    ],
    [
     2,
@@ -30147,7 +30208,7 @@
    [
     0,
     1,
-    7.7
+    7.69
    ],
    [
     1,
@@ -30269,7 +30330,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.364,
-  "pred_xg_away": 1.738,
+  "pred_xg_away": 1.737,
   "win_home_pct": 29.3,
   "draw_pct": 25.2,
   "win_away_pct": 45.4,
@@ -30307,7 +30368,7 @@
    ]
   ],
   "over_2_5_pct": 59.9,
-  "btts_pct": 62.3,
+  "btts_pct": 62.2,
   "reasoning": {
    "thesis": "Chelsea are marginal favourites, worth about 0.37 goals of edge and a 45% win probability -- a lean, not a call. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.36-1.74 on expected goals, with 1-1 the single most likely scoreline at 11.6%.",
    "confidence": {
@@ -30339,7 +30400,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -30427,21 +30488,21 @@
    [
     2,
     0,
-    10.87
+    10.86
    ],
    [
     0,
     0,
-    9.9
+    9.89
    ],
    [
     2,
     1,
-    9.31
+    9.32
    ]
   ],
   "over_2_5_pct": 43.6,
-  "btts_pct": 46.5,
+  "btts_pct": 46.6,
   "reasoning": {
    "thesis": "Leeds are clear favourites, projected 0.71 goals better than Everton on the day, which prices the win at 53%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.56-0.86 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
    "confidence": {
@@ -30455,7 +30516,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -30538,11 +30599,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.343,
+  "pred_xg_home": 2.342,
   "pred_xg_away": 1.054,
   "win_home_pct": 65.4,
   "draw_pct": 19.8,
-  "win_away_pct": 14.8,
+  "win_away_pct": 14.9,
   "xpts_home": 2.16,
   "xpts_away": 0.64,
   "most_likely_scoreline": [
@@ -30553,7 +30614,7 @@
    [
     2,
     1,
-    9.68
+    9.69
    ],
    [
     2,
@@ -30573,10 +30634,10 @@
    [
     3,
     0,
-    7.18
+    7.17
    ]
   ],
-  "over_2_5_pct": 66.0,
+  "over_2_5_pct": 65.9,
   "btts_pct": 59.6,
   "reasoning": {
    "thesis": "Brighton should win comfortably. The model has them 1.29 goals clear of Man Utd, a 65% win probability. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.34-1.05 on expected goals, with 2-1 the single most likely scoreline at 9.7%.",
@@ -30591,19 +30652,19 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.41
+     "delta_goals": 0.409
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.511
+     "delta_goals": 0.51
     },
     {
      "side": "away",
@@ -30619,8 +30680,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 1.091,
     "away_defence": 1.288,
     "league_base": 1.208,
@@ -30674,7 +30735,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.341,
+  "pred_xg_home": 2.34,
   "pred_xg_away": 0.673,
   "win_home_pct": 74.1,
   "draw_pct": 17.6,
@@ -30694,22 +30755,22 @@
    [
     1,
     0,
-    10.82
+    10.83
    ],
    [
     3,
     0,
-    10.5
+    10.49
    ],
    [
     2,
     1,
-    9.05
+    9.06
    ],
    [
     1,
     1,
-    8.4
+    8.41
    ]
   ],
   "over_2_5_pct": 58.0,
@@ -30808,7 +30869,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.506,
+  "pred_xg_home": 2.504,
   "pred_xg_away": 1.082,
   "win_home_pct": 67.7,
   "draw_pct": 18.5,
@@ -30828,7 +30889,7 @@
    [
     2,
     0,
-    8.68
+    8.69
    ],
    [
     1,
@@ -30849,7 +30910,7 @@
   "over_2_5_pct": 69.5,
   "btts_pct": 61.4,
   "reasoning": {
-   "thesis": "Brentford should win comfortably. The model has them 1.42 goals clear of Palace, a 68% win probability. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.51-1.08 on expected goals, with 2-1 the single most likely scoreline at 9.4%.",
+   "thesis": "Brentford should win comfortably. The model has them 1.42 goals clear of Palace, a 68% win probability. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.50-1.08 on expected goals, with 2-1 the single most likely scoreline at 9.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -30867,7 +30928,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.52
+     "delta_goals": 0.519
     },
     {
      "side": "home",
@@ -30892,7 +30953,7 @@
     "home_attack": 1.192,
     "home_defence": 0.958,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -30979,11 +31040,11 @@
    [
     3,
     0,
-    8.14
+    8.13
    ]
   ],
   "over_2_5_pct": 57.6,
-  "btts_pct": 51.6,
+  "btts_pct": 51.7,
   "reasoning": {
    "thesis": "Liverpool should win comfortably. The model has them 1.28 goals clear of Coventry, a 66% win probability. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Coventry are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Liverpool are without Bradley, Ekitik\u00e9, which the model treats as a marginal cost given the cover behind them. Projected 2.14-0.86 on expected goals, with 2-0 the single most likely scoreline at 11.4%.",
    "confidence": {
@@ -31097,7 +31158,7 @@
   "pred_xg_away": 0.975,
   "win_home_pct": 45.6,
   "draw_pct": 29.3,
-  "win_away_pct": 25.1,
+  "win_away_pct": 25.2,
   "xpts_home": 1.66,
   "xpts_away": 1.05,
   "most_likely_scoreline": [
@@ -31158,7 +31219,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.305
+     "delta_goals": 0.304
     },
     {
      "side": "away",
@@ -31176,7 +31237,7 @@
    "rating_snapshot": {
     "home_attack": 0.943,
     "home_defence": 0.926,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -31227,7 +31288,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.206,
+  "pred_xg_home": 1.207,
   "pred_xg_away": 1.011,
   "win_home_pct": 39.3,
   "draw_pct": 31.1,
@@ -31242,12 +31303,12 @@
    [
     1,
     1,
-    14.43
+    14.42
    ],
    [
     0,
     0,
-    12.03
+    12.02
    ],
    [
     1,
@@ -31257,7 +31318,7 @@
    [
     0,
     1,
-    9.87
+    9.86
    ],
    [
     2,
@@ -31286,7 +31347,7 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.044
+     "delta_goals": -0.043
     },
     {
      "side": "home",
@@ -31363,10 +31424,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.951,
+  "pred_xg_home": 1.95,
   "pred_xg_away": 1.084,
   "win_home_pct": 56.6,
-  "draw_pct": 23.5,
+  "draw_pct": 23.6,
   "win_away_pct": 19.8,
   "xpts_home": 1.93,
   "xpts_away": 0.83,
@@ -31378,7 +31439,7 @@
    [
     1,
     1,
-    11.04
+    11.05
    ],
    [
     2,
@@ -31402,9 +31463,9 @@
    ]
   ],
   "over_2_5_pct": 58.5,
-  "btts_pct": 57.6,
+  "btts_pct": 57.7,
   "reasoning": {
-   "thesis": "Bournemouth are clear favourites, projected 0.87 goals better than Villa on the day, which prices the win at 57%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.95-1.08 on expected goals, with 1-1 the single most likely scoreline at 11.0%.",
+   "thesis": "Bournemouth are clear favourites, projected 0.87 goals better than Villa on the day, which prices the win at 57%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.95-1.08 on expected goals, with 1-1 the single most likely scoreline at 11.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -31440,7 +31501,7 @@
      "side": "away",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.13
+     "delta_goals": -0.129
     }
    ],
    "rating_snapshot": {
@@ -31514,7 +31575,7 @@
    [
     1,
     1,
-    11.79
+    11.8
    ],
    [
     2,
@@ -31552,7 +31613,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -31570,7 +31631,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -31636,7 +31697,7 @@
   "pred_xg_home": 1.567,
   "pred_xg_away": 0.898,
   "win_home_pct": 52.0,
-  "draw_pct": 27.5,
+  "draw_pct": 27.4,
   "win_away_pct": 20.5,
   "xpts_home": 1.83,
   "xpts_away": 0.89,
@@ -31710,7 +31771,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.341
+     "delta_goals": 0.342
     },
     {
      "side": "away",
@@ -31930,7 +31991,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.624,
-  "pred_xg_away": 1.111,
+  "pred_xg_away": 1.112,
   "win_home_pct": 48.3,
   "draw_pct": 26.7,
   "win_away_pct": 25.0,
@@ -31982,7 +32043,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -32010,8 +32071,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 1.151,
     "away_defence": 0.893,
     "league_base": 1.208,
@@ -32199,7 +32260,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.392,
+  "pred_xg_home": 1.393,
   "pred_xg_away": 0.921,
   "win_home_pct": 46.8,
   "draw_pct": 29.5,
@@ -32224,7 +32285,7 @@
    [
     0,
     0,
-    10.99
+    10.98
    ],
    [
     2,
@@ -32237,7 +32298,7 @@
     8.83
    ]
   ],
-  "over_2_5_pct": 40.7,
+  "over_2_5_pct": 40.8,
   "btts_pct": 46.3,
   "reasoning": {
    "thesis": "Forest are clear favourites, projected 0.47 goals better than Hull on the day, which prices the win at 47%. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.39-0.92 on expected goals, with 1-1 the single most likely scoreline at 13.8%.",
@@ -32499,7 +32560,7 @@
    [
     1,
     1,
-    10.61
+    10.62
    ],
    [
     1,
@@ -32514,7 +32575,7 @@
    [
     2,
     2,
-    6.83
+    6.82
    ],
    [
     0,
@@ -32555,18 +32616,18 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.479
+     "delta_goals": 0.478
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.099,
     "away_defence": 1.071,
     "league_base": 1.208,
@@ -32620,8 +32681,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.075,
-  "pred_xg_away": 0.986,
+  "pred_xg_home": 1.076,
+  "pred_xg_away": 0.987,
   "win_home_pct": 36.0,
   "draw_pct": 32.6,
   "win_away_pct": 31.4,
@@ -32640,7 +32701,7 @@
    [
     0,
     0,
-    13.89
+    13.88
    ],
    [
     1,
@@ -32650,7 +32711,7 @@
    [
     0,
     1,
-    11.39
+    11.38
    ],
    [
     2,
@@ -32661,7 +32722,7 @@
   "over_2_5_pct": 34.0,
   "btts_pct": 42.5,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 33%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.07-0.99 on expected goals, with 1-1 the single most likely scoreline at 14.7%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 33%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.08-0.99 on expected goals, with 1-1 the single most likely scoreline at 14.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -32679,7 +32740,7 @@
      "side": "home",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.214
+     "delta_goals": -0.213
     },
     {
      "side": "home",
@@ -32713,7 +32774,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.855,
     "away_defence": 0.797,
@@ -32768,7 +32829,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.574,
+  "pred_xg_home": 1.573,
   "pred_xg_away": 1.29,
   "win_home_pct": 43.0,
   "draw_pct": 26.7,
@@ -32827,7 +32888,7 @@
      "side": "home",
      "label": "Coventry defence",
      "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.235
+     "delta_goals": 0.234
     },
     {
      "side": "home",
@@ -32845,7 +32906,7 @@
      "side": "away",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.305
+     "delta_goals": 0.304
     }
    ],
    "rating_snapshot": {
@@ -32922,12 +32983,12 @@
    [
     1,
     0,
-    9.62
+    9.61
    ],
    [
     0,
     0,
-    9.32
+    9.31
    ],
    [
     0,
@@ -32955,7 +33016,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -32991,7 +33052,7 @@
      "side": "away",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.339
+     "delta_goals": -0.338
     }
    ],
    "rating_snapshot": {
@@ -33077,7 +33138,7 @@
    [
     1,
     2,
-    7.4
+    7.39
    ],
    [
     2,
@@ -33123,7 +33184,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -33322,7 +33383,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.726,
+  "pred_xg_home": 1.725,
   "pred_xg_away": 1.057,
   "win_home_pct": 52.1,
   "draw_pct": 25.7,
@@ -33352,7 +33413,7 @@
    [
     2,
     0,
-    9.22
+    9.21
    ],
    [
     0,
@@ -33375,7 +33436,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -33476,12 +33537,12 @@
    [
     0,
     1,
-    13.77
+    13.76
    ],
    [
     0,
     0,
-    12.22
+    12.21
    ],
    [
     0,
@@ -33515,7 +33576,7 @@
      "side": "home",
      "label": "Arsenal defence",
      "detail": "excellent (0.68x league average conceded)",
-     "delta_goals": -0.323
+     "delta_goals": -0.322
     },
     {
      "side": "home",
@@ -33533,7 +33594,7 @@
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.062
+     "delta_goals": -0.061
     }
    ],
    "rating_snapshot": {
@@ -33590,7 +33651,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.367,
+  "pred_xg_home": 2.366,
   "pred_xg_away": 0.981,
   "win_home_pct": 67.5,
   "draw_pct": 19.2,
@@ -33615,16 +33676,16 @@
    [
     1,
     1,
-    8.86
+    8.87
    ],
    [
     3,
     0,
-    7.78
+    7.77
    ],
    [
-    3,
     1,
+    0,
     7.62
    ]
   ],
@@ -33649,7 +33710,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.491
+     "delta_goals": 0.49
     },
     {
      "side": "home",
@@ -33674,7 +33735,7 @@
     "home_attack": 1.126,
     "home_defence": 0.868,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -33746,7 +33807,7 @@
    [
     1,
     0,
-    10.02
+    10.01
    ],
    [
     2,
@@ -33785,7 +33846,7 @@
      "side": "home",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.114
+     "delta_goals": -0.113
     },
     {
      "side": "home",
@@ -33885,7 +33946,7 @@
    [
     0,
     0,
-    9.56
+    9.55
    ],
    [
     2,
@@ -33913,7 +33974,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -33943,7 +34004,7 @@
    "rating_snapshot": {
     "home_attack": 0.922,
     "home_defence": 1.049,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -34000,7 +34061,7 @@
   "draw_pct": 23.2,
   "win_away_pct": 27.1,
   "xpts_home": 1.72,
-  "xpts_away": 1.04,
+  "xpts_away": 1.05,
   "most_likely_scoreline": [
    1,
    1
@@ -34009,7 +34070,7 @@
    [
     1,
     1,
-    10.01
+    10.02
    ],
    [
     2,
@@ -34053,7 +34114,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.35
+     "delta_goals": 0.349
     },
     {
      "side": "home",
@@ -34132,7 +34193,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.327,
+  "pred_xg_home": 2.326,
   "pred_xg_away": 0.89,
   "win_home_pct": 68.8,
   "draw_pct": 19.2,
@@ -34157,7 +34218,7 @@
    [
     1,
     1,
-    9.01
+    9.02
    ],
    [
     1,
@@ -34170,7 +34231,7 @@
     8.42
    ]
   ],
-  "over_2_5_pct": 62.4,
+  "over_2_5_pct": 62.3,
   "btts_pct": 53.9,
   "reasoning": {
    "thesis": "Bournemouth should win comfortably. The model has them 1.44 goals clear of Ipswich, a 69% win probability. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.33-0.89 on expected goals, with 2-0 the single most likely scoreline at 10.8%.",
@@ -34191,7 +34252,7 @@
      "side": "home",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.43
+     "delta_goals": 0.429
     },
     {
      "side": "home",
@@ -34281,7 +34342,7 @@
    [
     0,
     0,
-    15.28
+    15.27
    ],
    [
     1,
@@ -34291,12 +34352,12 @@
    [
     1,
     0,
-    13.3
+    13.29
    ],
    [
     0,
     1,
-    12.02
+    12.01
    ],
    [
     2,
@@ -34343,7 +34404,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -34444,7 +34505,7 @@
    [
     1,
     0,
-    7.63
+    7.64
    ],
    [
     0,
@@ -34473,7 +34534,7 @@
      "side": "home",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.289
+     "delta_goals": -0.288
     },
     {
      "side": "home",
@@ -34485,7 +34546,7 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -34497,8 +34558,8 @@
    "rating_snapshot": {
     "home_attack": 1.192,
     "home_defence": 0.958,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -34607,7 +34668,7 @@
      "side": "home",
      "label": "Villa defence",
      "detail": "leaky (1.10x league average conceded)",
-     "delta_goals": 0.103
+     "delta_goals": 0.102
     },
     {
      "side": "home",
@@ -34629,7 +34690,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 1.005,
     "away_defence": 1.097,
@@ -34684,13 +34745,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.217,
+  "pred_xg_home": 1.218,
   "pred_xg_away": 1.302,
   "win_home_pct": 33.5,
   "draw_pct": 29.0,
   "win_away_pct": 37.5,
   "xpts_home": 1.29,
-  "xpts_away": 1.42,
+  "xpts_away": 1.41,
   "most_likely_scoreline": [
    1,
    1
@@ -34709,7 +34770,7 @@
    [
     0,
     0,
-    9.15
+    9.14
    ],
    [
     1,
@@ -34819,7 +34880,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.876,
-  "pred_xg_away": 0.752,
+  "pred_xg_away": 0.753,
   "win_home_pct": 63.2,
   "draw_pct": 23.4,
   "win_away_pct": 13.5,
@@ -34889,7 +34950,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -34958,7 +35019,7 @@
   "draw_pct": 26.8,
   "win_away_pct": 28.6,
   "xpts_home": 1.61,
-  "xpts_away": 1.12,
+  "xpts_away": 1.13,
   "most_likely_scoreline": [
    1,
    1
@@ -34982,7 +35043,7 @@
    [
     2,
     0,
-    7.55
+    7.54
    ],
    [
     1,
@@ -35005,7 +35066,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -35033,8 +35094,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 1.271,
     "away_defence": 0.871,
     "league_base": 1.208,
@@ -35086,9 +35147,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.154,
+  "pred_xg_home": 1.155,
   "pred_xg_away": 1.399,
-  "win_home_pct": 29.9,
+  "win_home_pct": 30.0,
   "draw_pct": 28.6,
   "win_away_pct": 41.5,
   "xpts_home": 1.18,
@@ -35106,12 +35167,12 @@
    [
     0,
     1,
-    9.81
+    9.8
    ],
    [
     0,
     0,
-    8.87
+    8.86
    ],
    [
     1,
@@ -35125,9 +35186,9 @@
    ]
   ],
   "over_2_5_pct": 47.0,
-  "btts_pct": 52.6,
+  "btts_pct": 52.7,
   "reasoning": {
-   "thesis": "Spurs are marginal favourites, worth about 0.25 goals of edge and a 42% win probability -- a lean, not a call. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.15-1.40 on expected goals, with 1-1 the single most likely scoreline at 13.7%.",
+   "thesis": "Spurs are marginal favourites, worth about 0.24 goals of edge and a 42% win probability -- a lean, not a call. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.16-1.40 on expected goals, with 1-1 the single most likely scoreline at 13.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -35175,12 +35236,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.371
+     "delta_goals": 0.37
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 0.855,
     "away_defence": 0.797,
     "league_base": 1.208,
@@ -35236,8 +35297,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.347,
-  "pred_xg_away": 1.509,
+  "pred_xg_home": 1.348,
+  "pred_xg_away": 1.508,
   "win_home_pct": 32.9,
   "draw_pct": 26.9,
   "win_away_pct": 40.2,
@@ -35429,13 +35490,13 @@
      "side": "home",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.122
+     "delta_goals": -0.121
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.283
+     "delta_goals": 0.284
     },
     {
      "side": "away",
@@ -35639,7 +35700,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.463,
-  "pred_xg_away": 1.753,
+  "pred_xg_away": 1.752,
   "win_home_pct": 31.4,
   "draw_pct": 24.9,
   "win_away_pct": 43.7,
@@ -35780,7 +35841,7 @@
   "draw_pct": 27.0,
   "win_away_pct": 23.5,
   "xpts_home": 1.75,
-  "xpts_away": 0.97,
+  "xpts_away": 0.98,
   "most_likely_scoreline": [
    1,
    1
@@ -35794,7 +35855,7 @@
    [
     1,
     0,
-    10.47
+    10.46
    ],
    [
     2,
@@ -35804,16 +35865,16 @@
    [
     2,
     0,
-    9.19
+    9.18
    ],
    [
     0,
     0,
-    8.21
+    8.2
    ]
   ],
   "over_2_5_pct": 49.0,
-  "btts_pct": 52.4,
+  "btts_pct": 52.5,
   "reasoning": {
    "thesis": "Leeds are clear favourites, projected 0.56 goals better than Chelsea on the day, which prices the win at 50%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.60-1.03 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
    "confidence": {
@@ -35827,25 +35888,25 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
      "label": "Chelsea defence",
      "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.083
+     "delta_goals": 0.082
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.349
+     "delta_goals": 0.348
     },
     {
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -35923,7 +35984,7 @@
    [
     1,
     1,
-    11.75
+    11.76
    ],
    [
     1,
@@ -36042,7 +36103,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.032,
+  "pred_xg_home": 2.031,
   "pred_xg_away": 1.093,
   "win_home_pct": 58.2,
   "draw_pct": 22.8,
@@ -36178,7 +36239,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.138,
+  "pred_xg_home": 1.139,
   "pred_xg_away": 1.492,
   "win_home_pct": 27.9,
   "draw_pct": 27.8,
@@ -36198,7 +36259,7 @@
    [
     0,
     1,
-    9.7
+    9.69
    ],
    [
     1,
@@ -36231,7 +36292,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -36249,7 +36310,7 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -36261,8 +36322,8 @@
    "rating_snapshot": {
     "home_attack": 0.922,
     "home_defence": 1.049,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -36365,7 +36426,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -36485,7 +36546,7 @@
    ]
   ],
   "over_2_5_pct": 49.3,
-  "btts_pct": 50.8,
+  "btts_pct": 50.9,
   "reasoning": {
    "thesis": "Bournemouth are clear favourites, projected 0.77 goals better than Fulham on the day, which prices the win at 54%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.71-0.94 on expected goals, with 1-1 the single most likely scoreline at 12.4%.",
    "confidence": {
@@ -36529,7 +36590,7 @@
    "rating_snapshot": {
     "home_attack": 1.151,
     "home_defence": 0.893,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -36585,7 +36646,7 @@
   "win_home_pct": 24.6,
   "draw_pct": 28.7,
   "win_away_pct": 46.7,
-  "xpts_home": 1.02,
+  "xpts_home": 1.03,
   "xpts_away": 1.69,
   "most_likely_scoreline": [
    1,
@@ -36600,7 +36661,7 @@
    [
     0,
     1,
-    11.69
+    11.68
    ],
    [
     0,
@@ -36610,7 +36671,7 @@
    [
     0,
     2,
-    9.22
+    9.21
    ],
    [
     1,
@@ -36651,7 +36712,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -36716,7 +36777,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.731,
   "pred_xg_away": 1.08,
-  "win_home_pct": 51.7,
+  "win_home_pct": 51.6,
   "draw_pct": 25.7,
   "win_away_pct": 22.7,
   "xpts_home": 1.81,
@@ -36739,7 +36800,7 @@
    [
     1,
     0,
-    9.45
+    9.44
    ],
    [
     2,
@@ -36749,7 +36810,7 @@
    [
     0,
     0,
-    6.98
+    6.99
    ]
   ],
   "over_2_5_pct": 53.3,
@@ -36798,7 +36859,7 @@
     "home_attack": 0.824,
     "home_defence": 0.956,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -36865,7 +36926,7 @@
    [
     1,
     0,
-    14.88
+    14.87
    ],
    [
     1,
@@ -36875,7 +36936,7 @@
    [
     0,
     0,
-    13.03
+    13.02
    ],
    [
     2,
@@ -37057,7 +37118,7 @@
      "side": "home",
      "label": "Arsenal defence",
      "detail": "excellent (0.68x league average conceded)",
-     "delta_goals": -0.498
+     "delta_goals": -0.497
     },
     {
      "side": "home",
@@ -37132,11 +37193,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.372,
-  "pred_xg_away": 1.262,
+  "pred_xg_home": 2.371,
+  "pred_xg_away": 1.263,
   "win_home_pct": 61.3,
   "draw_pct": 20.2,
-  "win_away_pct": 18.4,
+  "win_away_pct": 18.5,
   "xpts_home": 2.04,
   "xpts_away": 0.76,
   "most_likely_scoreline": [
@@ -37191,7 +37252,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.415
+     "delta_goals": 0.414
     },
     {
      "side": "home",
@@ -37209,7 +37270,7 @@
      "side": "away",
      "label": "Brentford defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.056
+     "delta_goals": -0.055
     }
    ],
    "rating_snapshot": {
@@ -37268,8 +37329,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.552,
-  "pred_xg_away": 0.919,
+  "pred_xg_home": 1.553,
+  "pred_xg_away": 0.92,
   "win_home_pct": 51.1,
   "draw_pct": 27.6,
   "win_away_pct": 21.3,
@@ -37327,7 +37388,7 @@
      "side": "home",
      "label": "Liverpool defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.185
+     "delta_goals": -0.184
     },
     {
      "side": "home",
@@ -37402,8 +37463,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.738,
-  "pred_xg_away": 0.795,
+  "pred_xg_home": 1.739,
+  "pred_xg_away": 0.796,
   "win_home_pct": 58.9,
   "draw_pct": 25.2,
   "win_away_pct": 15.9,
@@ -37455,13 +37516,13 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.063
+     "delta_goals": -0.062
     },
     {
      "side": "home",
@@ -37479,12 +37540,12 @@
      "side": "away",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.2
+     "delta_goals": -0.199
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.824,
     "away_defence": 0.956,
     "league_base": 1.208,
@@ -37537,7 +37598,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.784,
-  "pred_xg_away": 1.342,
+  "pred_xg_away": 1.341,
   "win_home_pct": 47.0,
   "draw_pct": 24.9,
   "win_away_pct": 28.0,
@@ -37575,7 +37636,7 @@
    ]
   ],
   "over_2_5_pct": 60.4,
-  "btts_pct": 62.4,
+  "btts_pct": 62.3,
   "reasoning": {
    "thesis": "Palace are marginal favourites, worth about 0.44 goals of edge and a 47% win probability -- a lean, not a call. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Coventry are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.78-1.34 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
    "confidence": {
@@ -37613,12 +37674,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.356
+     "delta_goals": 0.355
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 0.816,
     "away_defence": 1.235,
     "league_base": 1.208,
@@ -37743,7 +37804,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -37807,7 +37868,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.172,
-  "pred_xg_away": 1.473,
+  "pred_xg_away": 1.472,
   "win_home_pct": 29.1,
   "draw_pct": 27.9,
   "win_away_pct": 43.0,
@@ -37826,7 +37887,7 @@
    [
     0,
     1,
-    9.41
+    9.4
    ],
    [
     1,
@@ -37845,7 +37906,7 @@
    ]
   ],
   "over_2_5_pct": 49.3,
-  "btts_pct": 54.2,
+  "btts_pct": 54.3,
   "reasoning": {
    "thesis": "Man City are marginal favourites, worth about 0.30 goals of edge and a 43% win probability -- a lean, not a call. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.17-1.47 on expected goals, with 1-1 the single most likely scoreline at 13.3%.",
    "confidence": {
@@ -37887,7 +37948,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 1.271,
     "away_defence": 0.871,
@@ -37979,7 +38040,7 @@
    ]
   ],
   "over_2_5_pct": 42.1,
-  "btts_pct": 48.3,
+  "btts_pct": 48.4,
   "reasoning": {
    "thesis": "Spurs are marginal favourites, worth about 0.33 goals of edge and a 43% win probability -- a lean, not a call. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Spurs are without Simons, which the model treats as a marginal cost given the cover behind them. Projected 1.02-1.35 on expected goals, with 1-1 the single most likely scoreline at 14.0%.",
    "confidence": {
@@ -38029,7 +38090,7 @@
      "side": "away",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.318
+     "delta_goals": 0.317
     }
    ],
    "rating_snapshot": {
@@ -38088,7 +38149,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.334,
+  "pred_xg_home": 1.335,
   "pred_xg_away": 1.083,
   "win_home_pct": 41.3,
   "draw_pct": 29.5,
@@ -38108,12 +38169,12 @@
    [
     1,
     0,
-    10.79
+    10.78
    ],
    [
     0,
     0,
-    10.03
+    10.02
    ],
    [
     2,
@@ -38123,7 +38184,7 @@
    [
     0,
     1,
-    8.55
+    8.54
    ]
   ],
   "over_2_5_pct": 43.5,
@@ -38141,7 +38202,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -38223,7 +38284,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.804,
-  "pred_xg_away": 1.71,
+  "pred_xg_away": 1.709,
   "win_home_pct": 40.0,
   "draw_pct": 23.8,
   "win_away_pct": 36.2,
@@ -38293,13 +38354,13 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.383
+     "delta_goals": 0.382
     }
    ],
    "rating_snapshot": {
@@ -38435,7 +38496,7 @@
      "side": "away",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.107
+     "delta_goals": -0.106
     }
    ],
    "rating_snapshot": {
@@ -38517,7 +38578,7 @@
    [
     2,
     1,
-    8.63
+    8.62
    ],
    [
     0,
@@ -38629,7 +38690,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.386,
-  "pred_xg_away": 1.526,
+  "pred_xg_away": 1.525,
   "win_home_pct": 33.6,
   "draw_pct": 26.6,
   "win_away_pct": 39.8,
@@ -38658,7 +38719,7 @@
    [
     0,
     1,
-    7.31
+    7.3
    ],
    [
     1,
@@ -38669,7 +38730,7 @@
   "over_2_5_pct": 55.7,
   "btts_pct": 59.7,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.14 goals, and the most likely single outcome is a draw at 27%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.39-1.53 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.14 goals, and the most likely single outcome is a draw at 27%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.39-1.52 on expected goals, with 1-1 the single most likely scoreline at 12.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -38687,7 +38748,7 @@
      "side": "home",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.13
+     "delta_goals": -0.129
     },
     {
      "side": "home",
@@ -38766,7 +38827,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.094,
   "pred_xg_away": 1.681,
-  "win_home_pct": 23.7,
+  "win_home_pct": 23.8,
   "draw_pct": 26.2,
   "win_away_pct": 50.1,
   "xpts_home": 0.97,
@@ -38898,12 +38959,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.383,
-  "pred_xg_away": 1.96,
+  "pred_xg_home": 1.384,
+  "pred_xg_away": 1.958,
   "win_home_pct": 26.3,
   "draw_pct": 23.6,
   "win_away_pct": 50.1,
-  "xpts_home": 1.02,
+  "xpts_home": 1.03,
   "xpts_away": 1.74,
   "most_likely_scoreline": [
    1,
@@ -38913,7 +38974,7 @@
    [
     1,
     1,
-    10.4
+    10.41
    ],
    [
     1,
@@ -38939,7 +39000,7 @@
   "over_2_5_pct": 64.9,
   "btts_pct": 65.2,
   "reasoning": {
-   "thesis": "Brentford are clear favourites, projected 0.58 goals better than Palace on the day, which prices the win at 50%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.38-1.96 on expected goals, with 1-1 the single most likely scoreline at 10.4%.",
+   "thesis": "Brentford are clear favourites, projected 0.57 goals better than Palace on the day, which prices the win at 50%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.38-1.96 on expected goals, with 1-1 the single most likely scoreline at 10.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -38975,12 +39036,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.52
+     "delta_goals": 0.519
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.192,
     "away_defence": 0.958,
     "league_base": 1.208,
@@ -39038,7 +39099,7 @@
   "pred_xg_away": 1.224,
   "win_home_pct": 31.6,
   "draw_pct": 30.4,
-  "win_away_pct": 38.0,
+  "win_away_pct": 37.9,
   "xpts_home": 1.25,
   "xpts_away": 1.44,
   "most_likely_scoreline": [
@@ -39059,7 +39120,7 @@
    [
     0,
     1,
-    10.9
+    10.89
    ],
    [
     1,
@@ -39105,7 +39166,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -39188,7 +39249,7 @@
    [
     1,
     0,
-    10.89
+    10.88
    ],
    [
     0,
@@ -39198,7 +39259,7 @@
    [
     0,
     1,
-    9.41
+    9.4
    ],
    [
     2,
@@ -39249,7 +39310,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.943,
     "away_defence": 0.926,
@@ -39303,10 +39364,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.293,
-  "pred_xg_away": 0.943,
+  "pred_xg_away": 0.944,
   "win_home_pct": 43.4,
   "draw_pct": 30.5,
-  "win_away_pct": 26.0,
+  "win_away_pct": 26.1,
   "xpts_home": 1.61,
   "xpts_away": 1.09,
   "most_likely_scoreline": [
@@ -39332,7 +39393,7 @@
    [
     0,
     1,
-    8.96
+    8.95
    ],
    [
     2,
@@ -39379,7 +39440,7 @@
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.044
+     "delta_goals": -0.043
     }
    ],
    "rating_snapshot": {
@@ -39437,7 +39498,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 0.861,
-  "pred_xg_away": 1.831,
+  "pred_xg_away": 1.83,
   "win_home_pct": 16.3,
   "draw_pct": 24.3,
   "win_away_pct": 59.4,
@@ -39570,8 +39631,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.347,
-  "pred_xg_away": 1.833,
+  "pred_xg_home": 1.348,
+  "pred_xg_away": 1.831,
   "win_home_pct": 27.4,
   "draw_pct": 24.6,
   "win_away_pct": 48.0,
@@ -39585,7 +39646,7 @@
    [
     1,
     1,
-    11.15
+    11.16
    ],
    [
     1,
@@ -39611,7 +39672,7 @@
   "over_2_5_pct": 61.6,
   "btts_pct": 63.0,
   "reasoning": {
-   "thesis": "Brighton are clear favourites, projected 0.49 goals better than Man Utd on the day, which prices the win at 48%. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.35-1.83 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Brighton are clear favourites, projected 0.48 goals better than Man Utd on the day, which prices the win at 48%. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.35-1.83 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -39641,20 +39702,20 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.41
+     "delta_goals": 0.409
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.091,
     "home_defence": 1.288,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -39759,7 +39820,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -39777,7 +39838,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -39860,7 +39921,7 @@
    [
     0,
     0,
-    10.45
+    10.44
    ],
    [
     0,
@@ -39870,7 +39931,7 @@
    [
     1,
     0,
-    9.59
+    9.58
    ],
    [
     1,
@@ -39917,7 +39978,7 @@
      "side": "away",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.312
+     "delta_goals": -0.311
     }
    ],
    "rating_snapshot": {
@@ -39994,7 +40055,7 @@
    [
     2,
     0,
-    13.0
+    12.99
    ],
    [
     1,
@@ -40009,7 +40070,7 @@
    [
     2,
     1,
-    9.24
+    9.25
    ]
   ],
   "over_2_5_pct": 43.7,
@@ -40057,7 +40118,7 @@
    "rating_snapshot": {
     "home_attack": 1.158,
     "home_defence": 0.676,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -40108,7 +40169,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.419,
+  "pred_xg_home": 2.418,
   "pred_xg_away": 1.009,
   "win_home_pct": 67.8,
   "draw_pct": 18.9,
@@ -40128,25 +40189,25 @@
    [
     2,
     0,
-    9.5
+    9.49
    ],
    [
     1,
     1,
-    8.6
+    8.61
    ],
    [
     3,
     1,
-    7.73
+    7.72
    ],
    [
     3,
     0,
-    7.66
+    7.65
    ]
   ],
-  "over_2_5_pct": 66.6,
+  "over_2_5_pct": 66.5,
   "btts_pct": 58.6,
   "reasoning": {
    "thesis": "Bournemouth should win comfortably. The model has them 1.41 goals clear of Palace, a 68% win probability. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.42-1.01 on expected goals, with 2-1 the single most likely scoreline at 9.6%.",
@@ -40167,7 +40228,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.502
+     "delta_goals": 0.501
     },
     {
      "side": "home",
@@ -40185,14 +40246,14 @@
      "side": "away",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.121
+     "delta_goals": -0.12
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.151,
     "home_defence": 0.893,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -40244,10 +40305,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.275,
+  "pred_xg_home": 2.274,
   "pred_xg_away": 0.944,
   "win_home_pct": 66.6,
-  "draw_pct": 19.9,
+  "draw_pct": 20.0,
   "win_away_pct": 13.5,
   "xpts_home": 2.2,
   "xpts_away": 0.6,
@@ -40269,7 +40330,7 @@
    [
     1,
     1,
-    9.33
+    9.34
    ],
    [
     1,
@@ -40279,7 +40340,7 @@
    [
     3,
     0,
-    7.85
+    7.84
    ]
   ],
   "over_2_5_pct": 62.4,
@@ -40309,7 +40370,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.496
+     "delta_goals": 0.495
     },
     {
      "side": "away",
@@ -40321,7 +40382,7 @@
      "side": "away",
      "label": "Brentford defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.042
+     "delta_goals": -0.041
     }
    ],
    "rating_snapshot": {
@@ -40378,11 +40439,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.449,
+  "pred_xg_home": 1.45,
   "pred_xg_away": 0.826,
   "win_home_pct": 50.7,
   "draw_pct": 28.9,
-  "win_away_pct": 20.3,
+  "win_away_pct": 20.4,
   "xpts_home": 1.81,
   "xpts_away": 0.9,
   "most_likely_scoreline": [
@@ -40393,7 +40454,7 @@
    [
     1,
     0,
-    13.84
+    13.83
    ],
    [
     1,
@@ -40403,17 +40464,17 @@
    [
     0,
     0,
-    11.34
+    11.33
    ],
    [
     2,
     0,
-    10.8
+    10.79
    ],
    [
     2,
     1,
-    8.91
+    8.92
    ]
   ],
   "over_2_5_pct": 39.7,
@@ -40431,13 +40492,13 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.289
+     "delta_goals": -0.288
     },
     {
      "side": "home",
@@ -40459,8 +40520,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.855,
     "away_defence": 0.797,
     "league_base": 1.208,
@@ -40512,9 +40573,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.222,
+  "pred_xg_home": 2.221,
   "pred_xg_away": 1.066,
-  "win_home_pct": 62.8,
+  "win_home_pct": 62.7,
   "draw_pct": 20.9,
   "win_away_pct": 16.3,
   "xpts_home": 2.09,
@@ -40532,7 +40593,7 @@
    [
     1,
     1,
-    9.6
+    9.61
    ],
    [
     2,
@@ -40547,7 +40608,7 @@
    [
     3,
     1,
-    7.28
+    7.27
    ]
   ],
   "over_2_5_pct": 63.8,
@@ -40565,7 +40626,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -40647,8 +40708,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.639,
-  "pred_xg_away": 0.945,
-  "win_home_pct": 52.7,
+  "pred_xg_away": 0.946,
+  "win_home_pct": 52.6,
   "draw_pct": 26.6,
   "win_away_pct": 20.7,
   "xpts_home": 1.85,
@@ -40666,7 +40727,7 @@
    [
     1,
     0,
-    11.36
+    11.35
    ],
    [
     2,
@@ -40681,13 +40742,13 @@
    [
     0,
     0,
-    8.55
+    8.54
    ]
   ],
   "over_2_5_pct": 47.8,
   "btts_pct": 50.3,
   "reasoning": {
-   "thesis": "Leeds are clear favourites, projected 0.69 goals better than Villa on the day, which prices the win at 53%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.64-0.94 on expected goals, with 1-1 the single most likely scoreline at 12.7%.",
+   "thesis": "Leeds are clear favourites, projected 0.69 goals better than Villa on the day, which prices the win at 53%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.64-0.95 on expected goals, with 1-1 the single most likely scoreline at 12.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -40699,7 +40760,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -40802,7 +40863,7 @@
    [
     1,
     0,
-    12.31
+    12.3
    ],
    [
     2,
@@ -40812,7 +40873,7 @@
    [
     2,
     1,
-    9.54
+    9.55
    ],
    [
     0,
@@ -40936,7 +40997,7 @@
    [
     2,
     0,
-    10.26
+    10.25
    ],
    [
     2,
@@ -40975,7 +41036,7 @@
      "side": "home",
      "label": "Newcastle defence",
      "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.076
+     "delta_goals": 0.075
     },
     {
      "side": "home",
@@ -40987,7 +41048,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -41051,10 +41112,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.876,
-  "pred_xg_away": 1.22,
+  "pred_xg_away": 1.221,
   "win_home_pct": 51.8,
   "draw_pct": 24.3,
-  "win_away_pct": 23.8,
+  "win_away_pct": 23.9,
   "xpts_home": 1.8,
   "xpts_away": 0.96,
   "most_likely_scoreline": [
@@ -41075,7 +41136,7 @@
    [
     2,
     0,
-    7.96
+    7.95
    ],
    [
     1,
@@ -41091,7 +41152,7 @@
   "over_2_5_pct": 59.8,
   "btts_pct": 60.6,
   "reasoning": {
-   "thesis": "Forest are clear favourites, projected 0.66 goals better than Man Utd on the day, which prices the win at 52%. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.88-1.22 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Forest are clear favourites, projected 0.65 goals better than Man Utd on the day, which prices the win at 52%. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.88-1.22 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -41127,7 +41188,7 @@
      "side": "away",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.098
+     "delta_goals": -0.097
     }
    ],
    "rating_snapshot": {
@@ -41320,8 +41381,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.662,
-  "pred_xg_away": 1.457,
+  "pred_xg_home": 1.661,
+  "pred_xg_away": 1.456,
   "win_home_pct": 41.7,
   "draw_pct": 25.5,
   "win_away_pct": 32.8,
@@ -41340,7 +41401,7 @@
    [
     2,
     1,
-    8.89
+    8.9
    ],
    [
     1,
@@ -41361,7 +41422,7 @@
   "over_2_5_pct": 60.3,
   "btts_pct": 63.1,
   "reasoning": {
-   "thesis": "Villa are marginal favourites, worth about 0.20 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.66-1.46 on expected goals, with 1-1 the single most likely scoreline at 11.6%.",
+   "thesis": "Villa are marginal favourites, worth about 0.21 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.66-1.46 on expected goals, with 1-1 the single most likely scoreline at 11.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -41391,7 +41452,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -41457,12 +41518,12 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.126,
-  "pred_xg_away": 1.718,
+  "pred_xg_away": 1.717,
   "win_home_pct": 24.0,
   "draw_pct": 25.8,
-  "win_away_pct": 50.3,
+  "win_away_pct": 50.2,
   "xpts_home": 0.98,
-  "xpts_away": 1.77,
+  "xpts_away": 1.76,
   "most_likely_scoreline": [
    1,
    1
@@ -41610,7 +41671,7 @@
    [
     2,
     1,
-    8.7
+    8.71
    ],
    [
     1,
@@ -41672,7 +41733,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 0.817,
     "away_defence": 1.017,
     "league_base": 1.208,
@@ -41726,7 +41787,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.302,
+  "pred_xg_home": 1.303,
   "pred_xg_away": 1.194,
   "win_home_pct": 38.0,
   "draw_pct": 29.2,
@@ -41751,7 +41812,7 @@
    [
     0,
     0,
-    9.35
+    9.34
    ],
    [
     0,
@@ -41860,7 +41921,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.048,
+  "pred_xg_home": 1.049,
   "pred_xg_away": 1.121,
   "win_home_pct": 32.3,
   "draw_pct": 31.7,
@@ -41880,12 +41941,12 @@
    [
     0,
     0,
-    12.58
+    12.57
    ],
    [
     0,
     1,
-    11.65
+    11.64
    ],
    [
     1,
@@ -41919,19 +41980,19 @@
      "side": "home",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.233
+     "delta_goals": -0.232
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.228
+     "delta_goals": 0.229
     },
     {
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -41941,7 +42002,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.967,
     "away_defence": 0.779,
@@ -42053,7 +42114,7 @@
      "side": "home",
      "label": "Man City defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.129
+     "delta_goals": -0.128
     },
     {
      "side": "home",
@@ -42071,7 +42132,7 @@
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.068
+     "delta_goals": -0.067
     }
    ],
    "rating_snapshot": {
@@ -42129,7 +42190,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.018,
-  "pred_xg_away": 1.862,
+  "pred_xg_away": 1.861,
   "win_home_pct": 19.5,
   "draw_pct": 24.3,
   "win_away_pct": 56.2,
@@ -42199,20 +42260,20 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.44
+     "delta_goals": 0.439
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.825,
     "home_defence": 1.309,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -42263,10 +42324,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.139,
-  "pred_xg_away": 1.802,
-  "win_home_pct": 23.0,
+  "pred_xg_away": 1.801,
+  "win_home_pct": 23.1,
   "draw_pct": 25.0,
-  "win_away_pct": 52.0,
+  "win_away_pct": 51.9,
   "xpts_home": 0.94,
   "xpts_away": 1.81,
   "most_likely_scoreline": [
@@ -42277,7 +42338,7 @@
    [
     1,
     1,
-    11.77
+    11.78
    ],
    [
     1,
@@ -42292,7 +42353,7 @@
    [
     0,
     2,
-    8.58
+    8.57
    ],
    [
     0,
@@ -42399,7 +42460,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.364,
-  "pred_xg_away": 1.511,
+  "pred_xg_away": 1.51,
   "win_home_pct": 33.3,
   "draw_pct": 26.8,
   "win_away_pct": 39.9,
@@ -42418,7 +42479,7 @@
    [
     1,
     2,
-    8.79
+    8.78
    ],
    [
     2,
@@ -42451,7 +42512,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -42532,8 +42593,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.146,
-  "pred_xg_away": 1.084,
+  "pred_xg_home": 1.147,
+  "pred_xg_away": 1.085,
   "win_home_pct": 36.0,
   "draw_pct": 31.2,
   "win_away_pct": 32.9,
@@ -42552,12 +42613,12 @@
    [
     0,
     0,
-    11.9
+    11.89
    ],
    [
     1,
     0,
-    11.17
+    11.16
    ],
    [
     0,
@@ -42570,7 +42631,7 @@
     7.66
    ]
   ],
-  "over_2_5_pct": 38.5,
+  "over_2_5_pct": 38.6,
   "btts_pct": 46.3,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.06 goals, and the most likely single outcome is a draw at 31%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.15-1.08 on expected goals, with 1-1 the single most likely scoreline at 14.5%.",
@@ -42666,10 +42727,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.434,
+  "pred_xg_home": 2.433,
   "pred_xg_away": 0.763,
-  "win_home_pct": 73.6,
-  "draw_pct": 17.3,
+  "win_home_pct": 73.5,
+  "draw_pct": 17.4,
   "win_away_pct": 9.1,
   "xpts_home": 2.38,
   "xpts_away": 0.45,
@@ -42701,7 +42762,7 @@
    [
     1,
     1,
-    8.25
+    8.26
    ]
   ],
   "over_2_5_pct": 61.9,
@@ -42725,7 +42786,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.505
+     "delta_goals": 0.504
     },
     {
      "side": "home",
@@ -42750,7 +42811,7 @@
     "home_attack": 1.158,
     "home_defence": 0.676,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -42837,10 +42898,10 @@
    [
     2,
     1,
-    8.92
+    8.93
    ]
   ],
-  "over_2_5_pct": 41.4,
+  "over_2_5_pct": 41.5,
   "btts_pct": 46.7,
   "reasoning": {
    "thesis": "Bournemouth are clear favourites, projected 0.49 goals better than Spurs on the day, which prices the win at 47%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.42-0.92 on expected goals, with 1-1 the single most likely scoreline at 13.7%.",
@@ -42936,7 +42997,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.41,
+  "pred_xg_home": 2.409,
   "pred_xg_away": 0.954,
   "win_home_pct": 68.8,
   "draw_pct": 18.7,
@@ -42956,7 +43017,7 @@
    [
     2,
     1,
-    9.58
+    9.59
    ],
    [
     1,
@@ -42977,7 +43038,7 @@
   "over_2_5_pct": 65.3,
   "btts_pct": 56.6,
   "reasoning": {
-   "thesis": "Brentford should win comfortably. The model has them 1.46 goals clear of Ipswich, a 69% win probability. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.41-0.95 on expected goals, with 2-0 the single most likely scoreline at 10.1%.",
+   "thesis": "Brentford should win comfortably. The model has them 1.45 goals clear of Ipswich, a 69% win probability. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.41-0.95 on expected goals, with 2-0 the single most likely scoreline at 10.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -43071,8 +43132,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.745,
-  "pred_xg_away": 0.841,
-  "win_home_pct": 57.9,
+  "pred_xg_away": 0.842,
+  "win_home_pct": 57.8,
   "draw_pct": 25.3,
   "win_away_pct": 16.9,
   "xpts_home": 1.99,
@@ -43085,7 +43146,7 @@
    [
     1,
     0,
-    12.19
+    12.18
    ],
    [
     1,
@@ -43123,7 +43184,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -43151,9 +43212,9 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
-    "away_attack": 0.871,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -43204,7 +43265,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.097,
+  "pred_xg_home": 2.096,
   "pred_xg_away": 1.055,
   "win_home_pct": 60.5,
   "draw_pct": 22.1,
@@ -43257,13 +43318,13 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
      "label": "Coventry defence",
      "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.313
+     "delta_goals": 0.312
     },
     {
      "side": "home",
@@ -43363,7 +43424,7 @@
    [
     0,
     0,
-    12.1
+    12.09
    ],
    [
     2,
@@ -43377,7 +43438,7 @@
    ]
   ],
   "over_2_5_pct": 37.8,
-  "btts_pct": 42.0,
+  "btts_pct": 42.1,
   "reasoning": {
    "thesis": "Leeds are clear favourites, projected 0.65 goals better than Hull on the day, which prices the win at 52%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.43-0.78 on expected goals, with 1-0 the single most likely scoreline at 14.7%.",
    "confidence": {
@@ -43391,13 +43452,13 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.052
+     "delta_goals": -0.051
     },
     {
      "side": "home",
@@ -43531,7 +43592,7 @@
      "side": "home",
      "label": "Villa defence",
      "detail": "leaky (1.10x league average conceded)",
-     "delta_goals": 0.133
+     "delta_goals": 0.132
     },
     {
      "side": "home",
@@ -43762,7 +43823,7 @@
    [
     1,
     0,
-    10.78
+    10.77
    ],
    [
     2,
@@ -43813,7 +43874,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -43876,7 +43937,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.626,
+  "pred_xg_home": 1.625,
   "pred_xg_away": 1.34,
   "win_home_pct": 43.2,
   "draw_pct": 26.1,
@@ -43917,7 +43978,7 @@
   "over_2_5_pct": 56.9,
   "btts_pct": 60.3,
   "reasoning": {
-   "thesis": "Sunderland are marginal favourites, worth about 0.29 goals of edge and a 43% win probability -- a lean, not a call. Sunderland are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.63-1.34 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
+   "thesis": "Sunderland are marginal favourites, worth about 0.28 goals of edge and a 43% win probability -- a lean, not a call. Sunderland are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.62-1.34 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -43935,7 +43996,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.285
+     "delta_goals": 0.284
     },
     {
      "side": "home",
@@ -44012,13 +44073,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.483,
+  "pred_xg_home": 1.484,
   "pred_xg_away": 1.092,
   "win_home_pct": 45.1,
   "draw_pct": 28.1,
   "win_away_pct": 26.8,
   "xpts_home": 1.63,
-  "xpts_away": 1.09,
+  "xpts_away": 1.08,
   "most_likely_scoreline": [
    1,
    1
@@ -44042,7 +44103,7 @@
    [
     0,
     0,
-    8.68
+    8.67
    ],
    [
     2,
@@ -44071,7 +44132,7 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.054
+     "delta_goals": -0.053
     },
     {
      "side": "home",
@@ -44149,8 +44210,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.865,
-  "pred_xg_away": 0.994,
-  "win_home_pct": 56.9,
+  "pred_xg_away": 0.995,
+  "win_home_pct": 56.8,
   "draw_pct": 24.3,
   "win_away_pct": 18.9,
   "xpts_home": 1.95,
@@ -44168,7 +44229,7 @@
    [
     2,
     0,
-    9.97
+    9.96
    ],
    [
     2,
@@ -44219,7 +44280,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -44317,7 +44378,7 @@
    [
     0,
     2,
-    7.97
+    7.96
    ]
   ],
   "over_2_5_pct": 49.3,
@@ -44335,7 +44396,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -44431,7 +44492,7 @@
    [
     1,
     1,
-    11.32
+    11.33
    ],
    [
     1,
@@ -44441,7 +44502,7 @@
    [
     0,
     2,
-    9.01
+    9.0
    ],
    [
     0,
@@ -44565,7 +44626,7 @@
    [
     1,
     1,
-    12.87
+    12.88
    ],
    [
     1,
@@ -44627,13 +44688,13 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.38
+     "delta_goals": 0.379
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
-    "away_attack": 0.871,
+    "home_defence": 1.36,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -44686,7 +44747,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.194,
+  "pred_xg_home": 1.195,
   "pred_xg_away": 1.108,
   "win_home_pct": 36.8,
   "draw_pct": 30.6,
@@ -44711,7 +44772,7 @@
    [
     1,
     0,
-    10.81
+    10.8
    ],
    [
     0,
@@ -44721,13 +44782,13 @@
    [
     2,
     1,
-    7.9
+    7.91
    ]
   ],
   "over_2_5_pct": 40.5,
   "btts_pct": 47.8,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 31%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.19-1.11 on expected goals, with 1-1 the single most likely scoreline at 14.4%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 31%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.20-1.11 on expected goals, with 1-1 the single most likely scoreline at 14.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -44739,7 +44800,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -44757,7 +44818,7 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -44769,8 +44830,8 @@
    "rating_snapshot": {
     "home_attack": 0.967,
     "home_defence": 0.779,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -44879,7 +44940,7 @@
      "side": "home",
      "label": "Ipswich defence",
      "detail": "poor (1.31x league average conceded)",
-     "delta_goals": 0.421
+     "delta_goals": 0.42
     },
     {
      "side": "home",
@@ -44989,10 +45050,10 @@
    [
     2,
     0,
-    6.46
+    6.47
    ]
   ],
-  "over_2_5_pct": 61.7,
+  "over_2_5_pct": 61.6,
   "btts_pct": 63.7,
   "reasoning": {
    "thesis": "Man Utd are marginal favourites, worth about 0.35 goals of edge and a 45% win probability -- a lean, not a call. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.77-1.42 on expected goals, with 1-1 the single most likely scoreline at 11.3%.",
@@ -45115,7 +45176,7 @@
    [
     1,
     2,
-    8.95
+    8.94
    ],
    [
     0,
@@ -45244,12 +45305,12 @@
    [
     1,
     0,
-    13.39
+    13.38
    ],
    [
     0,
     0,
-    13.01
+    13.0
    ],
    [
     0,
@@ -45283,7 +45344,7 @@
      "side": "home",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.077
+     "delta_goals": -0.076
     },
     {
      "side": "home",
@@ -45383,7 +45444,7 @@
    [
     1,
     1,
-    10.97
+    10.98
    ],
    [
     0,
@@ -45393,7 +45454,7 @@
    [
     2,
     1,
-    9.18
+    9.19
    ]
   ],
   "over_2_5_pct": 45.2,
@@ -45492,7 +45553,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.645,
+  "pred_xg_home": 1.644,
   "pred_xg_away": 1.332,
   "win_home_pct": 43.9,
   "draw_pct": 26.0,
@@ -45517,7 +45578,7 @@
    [
     1,
     2,
-    7.43
+    7.44
    ],
    [
     1,
@@ -45533,7 +45594,7 @@
   "over_2_5_pct": 57.1,
   "btts_pct": 60.3,
   "reasoning": {
-   "thesis": "Brentford are marginal favourites, worth about 0.31 goals of edge and a 44% win probability -- a lean, not a call. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.65-1.33 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
+   "thesis": "Brentford are marginal favourites, worth about 0.31 goals of edge and a 44% win probability -- a lean, not a call. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.64-1.33 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -45569,7 +45630,7 @@
      "side": "away",
      "label": "Brentford defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.059
+     "delta_goals": -0.058
     }
    ],
    "rating_snapshot": {
@@ -45626,7 +45687,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.247,
+  "pred_xg_home": 2.246,
   "pred_xg_away": 0.788,
   "win_home_pct": 69.7,
   "draw_pct": 19.4,
@@ -45641,7 +45702,7 @@
    [
     2,
     0,
-    12.14
+    12.13
    ],
    [
     1,
@@ -45651,12 +45712,12 @@
    [
     2,
     1,
-    9.56
+    9.57
    ],
    [
     1,
     1,
-    9.24
+    9.25
    ],
    [
     3,
@@ -45664,7 +45725,7 @@
     9.09
    ]
   ],
-  "over_2_5_pct": 58.5,
+  "over_2_5_pct": 58.4,
   "btts_pct": 49.5,
   "reasoning": {
    "thesis": "Brighton should win comfortably. The model has them 1.46 goals clear of Coventry, a 70% win probability. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Coventry are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.25-0.79 on expected goals, with 2-0 the single most likely scoreline at 12.1%.",
@@ -45679,7 +45740,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -45691,7 +45752,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.49
+     "delta_goals": 0.489
     },
     {
      "side": "away",
@@ -45707,8 +45768,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.816,
     "away_defence": 1.235,
     "league_base": 1.208,
@@ -45780,17 +45841,17 @@
    [
     0,
     0,
-    12.2
+    12.19
    ],
    [
     1,
     0,
-    11.23
+    11.22
    ],
    [
     0,
     1,
-    10.8
+    10.79
    ],
    [
     2,
@@ -45894,12 +45955,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.168,
+  "pred_xg_home": 1.169,
   "pred_xg_away": 1.305,
   "win_home_pct": 32.1,
   "draw_pct": 29.3,
   "win_away_pct": 38.6,
-  "xpts_home": 1.25,
+  "xpts_home": 1.26,
   "xpts_away": 1.45,
   "most_likely_scoreline": [
    1,
@@ -45914,12 +45975,12 @@
    [
     0,
     1,
-    9.9
+    9.89
    ],
    [
     0,
     0,
-    9.54
+    9.53
    ],
    [
     1,
@@ -45975,7 +46036,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 1.126,
     "away_defence": 0.868,
@@ -46053,12 +46114,12 @@
    [
     2,
     1,
-    8.48
+    8.47
    ],
    [
     0,
     0,
-    8.28
+    8.27
    ],
    [
     0,
@@ -46099,13 +46160,13 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.059
+     "delta_goals": -0.058
     }
    ],
    "rating_snapshot": {
@@ -46163,7 +46224,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.733,
-  "pred_xg_away": 1.479,
+  "pred_xg_away": 1.478,
   "win_home_pct": 42.9,
   "draw_pct": 25.0,
   "win_away_pct": 32.1,
@@ -46177,7 +46238,7 @@
    [
     1,
     1,
-    11.21
+    11.22
    ],
    [
     2,
@@ -46197,13 +46258,13 @@
    [
     1,
     0,
-    6.09
+    6.1
    ]
   ],
-  "over_2_5_pct": 62.3,
-  "btts_pct": 64.5,
+  "over_2_5_pct": 62.2,
+  "btts_pct": 64.4,
   "reasoning": {
-   "thesis": "Ipswich are marginal favourites, worth about 0.25 goals of edge and a 43% win probability -- a lean, not a call. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.73-1.48 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
+   "thesis": "Ipswich are marginal favourites, worth about 0.26 goals of edge and a 43% win probability -- a lean, not a call. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.73-1.48 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -46246,7 +46307,7 @@
     "home_attack": 0.825,
     "home_defence": 1.309,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -46298,10 +46359,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.528,
+  "pred_xg_home": 2.527,
   "pred_xg_away": 1.148,
   "win_home_pct": 66.7,
-  "draw_pct": 18.5,
+  "draw_pct": 18.6,
   "win_away_pct": 14.8,
   "xpts_home": 2.19,
   "xpts_away": 0.63,
@@ -46318,12 +46379,12 @@
    [
     2,
     0,
-    8.09
+    8.1
    ],
    [
     1,
     1,
-    7.98
+    7.99
    ],
    [
     3,
@@ -46357,7 +46418,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.443
+     "delta_goals": 0.442
     },
     {
      "side": "home",
@@ -46434,7 +46495,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.109,
+  "pred_xg_home": 1.11,
   "pred_xg_away": 1.226,
   "win_home_pct": 32.0,
   "draw_pct": 30.3,
@@ -46454,12 +46515,12 @@
    [
     0,
     0,
-    10.82
+    10.81
    ],
    [
     0,
     1,
-    10.74
+    10.73
    ],
    [
     1,
@@ -46487,7 +46548,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -46505,7 +46566,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -46598,7 +46659,7 @@
    [
     2,
     0,
-    8.4
+    8.39
    ],
    [
     0,
@@ -46705,10 +46766,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.241,
-  "pred_xg_away": 1.561,
+  "pred_xg_away": 1.56,
   "win_home_pct": 29.3,
   "draw_pct": 26.9,
-  "win_away_pct": 43.8,
+  "win_away_pct": 43.7,
   "xpts_home": 1.15,
   "xpts_away": 1.58,
   "most_likely_scoreline": [
@@ -46724,7 +46785,7 @@
    [
     1,
     2,
-    9.18
+    9.17
    ],
    [
     0,
@@ -46734,12 +46795,12 @@
    [
     0,
     2,
-    7.4
+    7.39
    ],
    [
     2,
     1,
-    7.29
+    7.3
    ]
   ],
   "over_2_5_pct": 53.1,
@@ -46763,7 +46824,7 @@
      "side": "home",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.244
+     "delta_goals": -0.243
     },
     {
      "side": "home",
@@ -46775,20 +46836,20 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
      "label": "Villa defence",
      "detail": "leaky (1.10x league average conceded)",
-     "delta_goals": 0.139
+     "delta_goals": 0.138
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.005,
     "home_defence": 1.097,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -47027,7 +47088,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -47057,7 +47118,7 @@
    "rating_snapshot": {
     "home_attack": 1.099,
     "home_defence": 1.071,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -47133,7 +47194,7 @@
    [
     0,
     2,
-    11.32
+    11.31
    ],
    [
     1,
@@ -47246,7 +47307,7 @@
   "pred_xg_away": 1.497,
   "win_home_pct": 37.3,
   "draw_pct": 26.2,
-  "win_away_pct": 36.6,
+  "win_away_pct": 36.5,
   "xpts_home": 1.38,
   "xpts_away": 1.36,
   "most_likely_scoreline": [
@@ -47257,7 +47318,7 @@
    [
     1,
     1,
-    12.12
+    12.13
    ],
    [
     2,
@@ -47267,7 +47328,7 @@
    [
     1,
     2,
-    8.36
+    8.35
    ],
    [
     1,
@@ -47277,7 +47338,7 @@
    [
     0,
     1,
-    6.41
+    6.42
    ]
   ],
   "over_2_5_pct": 57.9,
@@ -47319,12 +47380,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.397
+     "delta_goals": 0.396
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 0.911,
     "away_defence": 1.048,
     "league_base": 1.208,
@@ -47378,8 +47439,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.383,
-  "pred_xg_away": 0.887,
+  "pred_xg_home": 1.384,
+  "pred_xg_away": 0.888,
   "win_home_pct": 47.4,
   "draw_pct": 29.6,
   "win_away_pct": 23.0,
@@ -47403,7 +47464,7 @@
    [
     0,
     0,
-    11.42
+    11.41
    ],
    [
     2,
@@ -47413,7 +47474,7 @@
    [
     2,
     1,
-    8.76
+    8.77
    ]
   ],
   "over_2_5_pct": 39.6,
@@ -47431,13 +47492,13 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.087
+     "delta_goals": -0.086
     },
     {
      "side": "home",
@@ -47455,7 +47516,7 @@
      "side": "away",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.252
+     "delta_goals": -0.251
     }
    ],
    "rating_snapshot": {
@@ -47513,7 +47574,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.825,
-  "pred_xg_away": 0.966,
+  "pred_xg_away": 0.967,
   "win_home_pct": 56.6,
   "draw_pct": 24.6,
   "win_away_pct": 18.8,
@@ -47583,7 +47644,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -47647,7 +47708,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.611,
-  "pred_xg_away": 1.282,
+  "pred_xg_away": 1.281,
   "win_home_pct": 44.1,
   "draw_pct": 26.4,
   "win_away_pct": 29.5,
@@ -47671,7 +47732,7 @@
    [
     1,
     0,
-    7.94
+    7.95
    ],
    [
     1,
@@ -47681,7 +47742,7 @@
    [
     2,
     0,
-    7.19
+    7.2
    ]
   ],
   "over_2_5_pct": 55.2,
@@ -47723,7 +47784,7 @@
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.287
+     "delta_goals": 0.286
     }
    ],
    "rating_snapshot": {
@@ -47815,7 +47876,7 @@
    [
     0,
     0,
-    7.96
+    7.97
    ]
   ],
   "over_2_5_pct": 49.8,
@@ -47939,7 +48000,7 @@
    [
     0,
     0,
-    10.08
+    10.07
    ],
    [
     0,
@@ -47973,7 +48034,7 @@
      "side": "home",
      "label": "Brentford defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.044
+     "delta_goals": -0.043
     },
     {
      "side": "home",
@@ -48048,7 +48109,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.963,
+  "pred_xg_home": 1.962,
   "pred_xg_away": 0.82,
   "win_home_pct": 63.3,
   "draw_pct": 22.7,
@@ -48125,7 +48186,7 @@
      "side": "away",
      "label": "Arsenal defence",
      "detail": "excellent (0.68x league average conceded)",
-     "delta_goals": -0.394
+     "delta_goals": -0.393
     }
    ],
    "rating_snapshot": {
@@ -48197,12 +48258,12 @@
    [
     1,
     1,
-    13.57
+    13.56
    ],
    [
     1,
     0,
-    10.09
+    10.08
    ],
    [
     2,
@@ -48212,7 +48273,7 @@
    [
     0,
     0,
-    8.86
+    8.85
    ],
    [
     2,
@@ -48253,7 +48314,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -48319,8 +48380,8 @@
   "pred_xg_home": 1.947,
   "pred_xg_away": 1.061,
   "win_home_pct": 57.1,
-  "draw_pct": 23.5,
-  "win_away_pct": 19.3,
+  "draw_pct": 23.6,
+  "win_away_pct": 19.4,
   "xpts_home": 1.95,
   "xpts_away": 0.82,
   "most_likely_scoreline": [
@@ -48351,7 +48412,7 @@
    [
     3,
     1,
-    6.45
+    6.44
    ]
   ],
   "over_2_5_pct": 57.9,
@@ -48369,7 +48430,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -48387,7 +48448,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -48397,8 +48458,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 1.099,
     "away_defence": 1.071,
     "league_base": 1.208,
@@ -48450,11 +48511,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.256,
+  "pred_xg_home": 1.257,
   "pred_xg_away": 1.457,
   "win_home_pct": 31.6,
   "draw_pct": 27.7,
-  "win_away_pct": 40.8,
+  "win_away_pct": 40.7,
   "xpts_home": 1.22,
   "xpts_away": 1.5,
   "most_likely_scoreline": [
@@ -48475,7 +48536,7 @@
    [
     0,
     1,
-    8.62
+    8.61
    ],
    [
     0,
@@ -48509,7 +48570,7 @@
      "side": "home",
      "label": "Bournemouth defence",
      "detail": "strong (0.89x league average conceded)",
-     "delta_goals": -0.118
+     "delta_goals": -0.117
     },
     {
      "side": "home",
@@ -48527,7 +48588,7 @@
      "side": "away",
      "label": "Everton defence",
      "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.067
+     "delta_goals": 0.066
     }
    ],
    "rating_snapshot": {
@@ -48609,7 +48670,7 @@
    [
     0,
     0,
-    10.98
+    10.97
    ],
    [
     2,
@@ -48665,7 +48726,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.817,
     "away_defence": 1.017,
@@ -48718,8 +48779,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.572,
-  "pred_xg_away": 0.942,
+  "pred_xg_home": 1.571,
+  "pred_xg_away": 0.943,
   "win_home_pct": 51.0,
   "draw_pct": 27.4,
   "win_away_pct": 21.6,
@@ -48743,7 +48804,7 @@
    [
     2,
     0,
-    10.0
+    9.99
    ],
    [
     2,
@@ -48795,7 +48856,7 @@
      "side": "away",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.044
+     "delta_goals": -0.043
     }
    ],
    "rating_snapshot": {
@@ -48852,11 +48913,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.641,
+  "pred_xg_home": 1.64,
   "pred_xg_away": 1.725,
   "win_home_pct": 36.0,
   "draw_pct": 24.4,
-  "win_away_pct": 39.5,
+  "win_away_pct": 39.6,
   "xpts_home": 1.32,
   "xpts_away": 1.43,
   "most_likely_scoreline": [
@@ -48867,7 +48928,7 @@
    [
     1,
     1,
-    10.61
+    10.62
    ],
    [
     1,
@@ -48893,7 +48954,7 @@
   "over_2_5_pct": 65.4,
   "btts_pct": 67.1,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.08 goals, and the most likely single outcome is a draw at 24%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.64-1.73 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.09 goals, and the most likely single outcome is a draw at 24%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.64-1.73 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -48917,7 +48978,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.358
+     "delta_goals": 0.357
     },
     {
      "side": "away",
@@ -48986,9 +49047,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.671,
+  "pred_xg_home": 2.669,
   "pred_xg_away": 0.984,
-  "win_home_pct": 72.6,
+  "win_home_pct": 72.5,
   "draw_pct": 16.6,
   "win_away_pct": 10.9,
   "xpts_home": 2.34,
@@ -49011,7 +49072,7 @@
    [
     3,
     0,
-    8.22
+    8.21
    ],
    [
     3,
@@ -49024,10 +49085,10 @@
     7.39
    ]
   ],
-  "over_2_5_pct": 70.7,
+  "over_2_5_pct": 70.6,
   "btts_pct": 58.9,
   "reasoning": {
-   "thesis": "Man City should win comfortably. The model has them 1.69 goals clear of Palace, a 73% win probability. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.67-0.98 on expected goals, with 2-0 the single most likely scoreline at 9.2%.",
+   "thesis": "Man City should win comfortably. The model has them 1.69 goals clear of Palace, a 72% win probability. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.67-0.98 on expected goals, with 2-0 the single most likely scoreline at 9.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -49045,7 +49106,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.554
+     "delta_goals": 0.553
     },
     {
      "side": "home",
@@ -49070,7 +49131,7 @@
     "home_attack": 1.271,
     "home_defence": 0.871,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -49122,7 +49183,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.134,
+  "pred_xg_home": 1.135,
   "pred_xg_away": 1.084,
   "win_home_pct": 35.6,
   "draw_pct": 31.3,
@@ -49142,7 +49203,7 @@
    [
     0,
     0,
-    12.03
+    12.02
    ],
    [
     1,
@@ -49152,7 +49213,7 @@
    [
     0,
     1,
-    10.64
+    10.63
    ],
    [
     2,
@@ -49161,9 +49222,9 @@
    ]
   ],
   "over_2_5_pct": 38.2,
-  "btts_pct": 46.0,
+  "btts_pct": 46.1,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.05 goals, and the most likely single outcome is a draw at 31%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.13-1.08 on expected goals, with 1-1 the single most likely scoreline at 14.5%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.05 goals, and the most likely single outcome is a draw at 31%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.14-1.08 on expected goals, with 1-1 the single most likely scoreline at 14.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -49175,7 +49236,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -49259,7 +49320,7 @@
   "pred_xg_home": 1.264,
   "pred_xg_away": 1.26,
   "win_home_pct": 35.6,
-  "draw_pct": 29.1,
+  "draw_pct": 29.0,
   "win_away_pct": 35.4,
   "xpts_home": 1.36,
   "xpts_away": 1.35,
@@ -49286,7 +49347,7 @@
    [
     0,
     1,
-    9.0
+    8.99
    ],
    [
     2,
@@ -49321,7 +49382,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.275
+     "delta_goals": 0.276
     },
     {
      "side": "away",
@@ -49392,7 +49453,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.917,
   "pred_xg_away": 1.082,
-  "win_home_pct": 56.0,
+  "win_home_pct": 55.9,
   "draw_pct": 23.9,
   "win_away_pct": 20.2,
   "xpts_home": 1.92,
@@ -49420,7 +49481,7 @@
    [
     1,
     0,
-    8.66
+    8.67
    ],
    [
     3,
@@ -49554,15 +49615,15 @@
    [
     1,
     0,
-    9.25
+    9.24
    ],
    [
     1,
     2,
-    8.08
+    8.09
    ]
   ],
-  "over_2_5_pct": 44.3,
+  "over_2_5_pct": 44.4,
   "btts_pct": 51.0,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.05 goals, and the most likely single outcome is a draw at 30%. Bournemouth are converting 0.48 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.20-1.25 on expected goals, with 1-1 the single most likely scoreline at 14.1%.",
@@ -49658,7 +49719,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.767,
+  "pred_xg_home": 1.766,
   "pred_xg_away": 1.008,
   "win_home_pct": 54.2,
   "draw_pct": 25.3,
@@ -49673,7 +49734,7 @@
    [
     1,
     1,
-    12.06
+    12.07
    ],
    [
     1,
@@ -49741,7 +49802,7 @@
    "rating_snapshot": {
     "home_attack": 1.192,
     "home_defence": 0.958,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -49807,7 +49868,7 @@
    [
     1,
     1,
-    11.63
+    11.64
    ],
    [
     1,
@@ -49845,7 +49906,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -49926,11 +49987,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.124,
+  "pred_xg_home": 1.125,
   "pred_xg_away": 1.49,
-  "win_home_pct": 27.5,
+  "win_home_pct": 27.6,
   "draw_pct": 27.9,
-  "win_away_pct": 44.6,
+  "win_away_pct": 44.5,
   "xpts_home": 1.11,
   "xpts_away": 1.62,
   "most_likely_scoreline": [
@@ -49961,13 +50022,13 @@
    [
     0,
     2,
-    8.13
+    8.12
    ]
   ],
   "over_2_5_pct": 48.5,
   "btts_pct": 53.4,
   "reasoning": {
-   "thesis": "Brighton are marginal favourites, worth about 0.37 goals of edge and a 45% win probability -- a lean, not a call. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.12-1.49 on expected goals, with 1-1 the single most likely scoreline at 13.3%.",
+   "thesis": "Brighton are marginal favourites, worth about 0.36 goals of edge and a 44% win probability -- a lean, not a call. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.12-1.49 on expected goals, with 1-1 the single most likely scoreline at 13.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -49985,7 +50046,7 @@
      "side": "home",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.221
+     "delta_goals": -0.22
     },
     {
      "side": "home",
@@ -49997,7 +50058,7 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -50009,8 +50070,8 @@
    "rating_snapshot": {
     "home_attack": 0.911,
     "home_defence": 1.048,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -50064,7 +50125,7 @@
   "pred_xg_away": 1.06,
   "win_home_pct": 40.8,
   "draw_pct": 30.0,
-  "win_away_pct": 29.2,
+  "win_away_pct": 29.3,
   "xpts_home": 1.52,
   "xpts_away": 1.18,
   "most_likely_scoreline": [
@@ -50080,12 +50141,12 @@
    [
     1,
     0,
-    11.17
+    11.16
    ],
    [
     0,
     0,
-    10.6
+    10.59
    ],
    [
     0,
@@ -50113,7 +50174,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -50137,7 +50198,7 @@
      "side": "away",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.301
+     "delta_goals": -0.3
     }
    ],
    "rating_snapshot": {
@@ -50209,7 +50270,7 @@
    [
     2,
     1,
-    9.01
+    9.02
    ],
    [
     1,
@@ -50229,10 +50290,10 @@
    [
     2,
     0,
-    6.19
+    6.2
    ]
   ],
-  "over_2_5_pct": 72.3,
+  "over_2_5_pct": 72.2,
   "btts_pct": 69.6,
   "reasoning": {
    "thesis": "Man Utd are clear favourites, projected 0.84 goals better than Palace on the day, which prices the win at 56%. Man Utd are converting 0.56 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.29-1.46 on expected goals, with 2-1 the single most likely scoreline at 9.0%.",
@@ -50253,7 +50314,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.476
+     "delta_goals": 0.475
     },
     {
      "side": "home",
@@ -50271,14 +50332,14 @@
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.326
+     "delta_goals": 0.325
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.091,
     "home_defence": 1.288,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -50383,7 +50444,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -50598,7 +50659,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.262,
+  "pred_xg_home": 1.263,
   "pred_xg_away": 0.793,
   "win_home_pct": 46.3,
   "draw_pct": 31.4,
@@ -50623,20 +50684,20 @@
    [
     0,
     0,
-    13.91
+    13.9
    ],
    [
     2,
     0,
-    10.21
+    10.2
    ],
    [
     0,
     1,
-    9.05
+    9.04
    ]
   ],
-  "over_2_5_pct": 33.8,
+  "over_2_5_pct": 33.9,
   "btts_pct": 40.4,
   "reasoning": {
    "thesis": "Spurs are clear favourites, projected 0.47 goals better than Hull on the day, which prices the win at 46%. Spurs are creating +0.93 xG per game more than they concede over their last 6, the profile of a side controlling matches. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.26-0.79 on expected goals, with 1-0 the single most likely scoreline at 15.1%.",
@@ -50657,7 +50718,7 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.046
+     "delta_goals": -0.045
     },
     {
      "side": "home",
@@ -50732,7 +50793,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.425,
+  "pred_xg_home": 1.426,
   "pred_xg_away": 0.698,
   "win_home_pct": 53.5,
   "draw_pct": 29.2,
@@ -50747,12 +50808,12 @@
    [
     1,
     0,
-    16.03
+    16.02
    ],
    [
     0,
     0,
-    12.99
+    12.98
    ],
    [
     1,
@@ -50919,7 +50980,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -50943,12 +51004,12 @@
      "side": "away",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.229
+     "delta_goals": -0.228
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.943,
     "away_defence": 0.926,
     "league_base": 1.208,
@@ -51000,7 +51061,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.624,
+  "pred_xg_home": 1.623,
   "pred_xg_away": 1.628,
   "win_home_pct": 37.4,
   "draw_pct": 25.0,
@@ -51135,7 +51196,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.585,
-  "pred_xg_away": 1.652,
+  "pred_xg_away": 1.651,
   "win_home_pct": 36.1,
   "draw_pct": 25.0,
   "win_away_pct": 38.9,
@@ -51149,12 +51210,12 @@
    [
     1,
     1,
-    11.17
+    11.18
    ],
    [
     1,
     2,
-    8.5
+    8.49
    ],
    [
     2,
@@ -51169,11 +51230,11 @@
    [
     0,
     1,
-    5.6
+    5.61
    ]
   ],
   "over_2_5_pct": 62.8,
-  "btts_pct": 65.2,
+  "btts_pct": 65.1,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.07 goals, and the most likely single outcome is a draw at 25%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.58-1.65 on expected goals, with 1-1 the single most likely scoreline at 11.2%.",
    "confidence": {
@@ -51211,12 +51272,12 @@
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.438
+     "delta_goals": 0.437
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 1.005,
     "away_defence": 1.097,
     "league_base": 1.208,
@@ -51271,7 +51332,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.41,
-  "pred_xg_away": 1.055,
+  "pred_xg_away": 1.056,
   "win_home_pct": 44.0,
   "draw_pct": 28.9,
   "win_away_pct": 27.1,
@@ -51311,7 +51372,7 @@
   "over_2_5_pct": 44.7,
   "btts_pct": 50.4,
   "reasoning": {
-   "thesis": "Fulham are marginal favourites, worth about 0.35 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.41-1.05 on expected goals, with 1-1 the single most likely scoreline at 13.7%.",
+   "thesis": "Fulham are marginal favourites, worth about 0.35 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.41-1.06 on expected goals, with 1-1 the single most likely scoreline at 13.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -51351,7 +51412,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.911,
     "away_defence": 1.048,
@@ -51429,7 +51490,7 @@
    [
     0,
     0,
-    9.61
+    9.6
    ],
    [
     1,
@@ -51538,7 +51599,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.992,
+  "pred_xg_home": 0.993,
   "pred_xg_away": 1.529,
   "win_home_pct": 23.5,
   "draw_pct": 27.8,
@@ -51558,12 +51619,12 @@
    [
     0,
     1,
-    11.24
+    11.23
    ],
    [
     0,
     2,
-    9.4
+    9.39
    ],
    [
     1,
@@ -51577,7 +51638,7 @@
    ]
   ],
   "over_2_5_pct": 46.2,
-  "btts_pct": 50.3,
+  "btts_pct": 50.4,
   "reasoning": {
    "thesis": "Leeds are clear favourites, projected 0.54 goals better than Ipswich on the day, which prices the win at 49%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.99-1.53 on expected goals, with 1-1 the single most likely scoreline at 13.2%.",
    "confidence": {
@@ -51609,7 +51670,7 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
@@ -51687,7 +51748,7 @@
    [
     1,
     1,
-    11.43
+    11.44
    ],
    [
     2,
@@ -51743,7 +51804,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -51836,7 +51897,7 @@
    [
     1,
     0,
-    7.3
+    7.31
    ],
    [
     1,
@@ -52011,7 +52072,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -52074,12 +52135,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.29,
-  "pred_xg_away": 1.177,
+  "pred_xg_home": 2.289,
+  "pred_xg_away": 1.178,
   "win_home_pct": 61.6,
   "draw_pct": 20.7,
   "win_away_pct": 17.7,
-  "xpts_home": 2.06,
+  "xpts_home": 2.05,
   "xpts_away": 0.74,
   "most_likely_scoreline": [
    2,
@@ -52094,7 +52155,7 @@
    [
     1,
     1,
-    9.13
+    9.14
    ],
    [
     2,
@@ -52133,7 +52194,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.401
+     "delta_goals": 0.4
     },
     {
      "side": "home",
@@ -52208,9 +52269,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.021,
+  "pred_xg_home": 2.02,
   "pred_xg_away": 1.163,
-  "win_home_pct": 56.4,
+  "win_home_pct": 56.3,
   "draw_pct": 23.0,
   "win_away_pct": 20.6,
   "xpts_home": 1.92,
@@ -52243,10 +52304,10 @@
    [
     3,
     1,
-    6.63
+    6.62
    ]
   ],
-  "over_2_5_pct": 61.7,
+  "over_2_5_pct": 61.6,
   "btts_pct": 60.5,
   "reasoning": {
    "thesis": "Brentford are clear favourites, projected 0.86 goals better than Villa on the day, which prices the win at 56%. Projected 2.02-1.16 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
@@ -52395,7 +52456,7 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
@@ -52423,8 +52484,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 0.817,
     "away_defence": 1.017,
     "league_base": 1.208,
@@ -52476,7 +52537,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.344,
+  "pred_xg_home": 1.345,
   "pred_xg_away": 1.042,
   "win_home_pct": 42.5,
   "draw_pct": 29.6,
@@ -52501,7 +52562,7 @@
    [
     0,
     0,
-    10.3
+    10.29
    ],
    [
     2,
@@ -52535,7 +52596,7 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.049
+     "delta_goals": -0.048
     },
     {
      "side": "home",
@@ -52640,7 +52701,7 @@
    [
     2,
     1,
-    9.8
+    9.79
    ],
    [
     0,
@@ -52691,7 +52752,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.825,
     "away_defence": 1.309,
@@ -52744,10 +52805,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.009,
-  "pred_xg_away": 1.089,
+  "pred_xg_home": 1.01,
+  "pred_xg_away": 1.09,
   "win_home_pct": 31.8,
-  "draw_pct": 32.3,
+  "draw_pct": 32.2,
   "win_away_pct": 35.9,
   "xpts_home": 1.28,
   "xpts_away": 1.4,
@@ -52764,7 +52825,7 @@
    [
     0,
     0,
-    13.42
+    13.41
    ],
    [
     0,
@@ -52779,11 +52840,11 @@
    [
     1,
     2,
-    7.34
+    7.35
    ]
   ],
   "over_2_5_pct": 35.0,
-  "btts_pct": 43.3,
+  "btts_pct": 43.4,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.08 goals, and the most likely single outcome is a draw at 32%. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.01-1.09 on expected goals, with 1-1 the single most likely scoreline at 14.6%.",
    "confidence": {
@@ -52797,7 +52858,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -52878,9 +52939,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.703,
+  "pred_xg_home": 1.704,
   "pred_xg_away": 1.185,
-  "win_home_pct": 48.5,
+  "win_home_pct": 48.6,
   "draw_pct": 25.9,
   "win_away_pct": 25.6,
   "xpts_home": 1.72,
@@ -52917,9 +52978,9 @@
    ]
   ],
   "over_2_5_pct": 55.1,
-  "btts_pct": 57.7,
+  "btts_pct": 57.8,
   "reasoning": {
-   "thesis": "Man City are clear favourites, projected 0.52 goals better than Liverpool on the day, which prices the win at 48%. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.70-1.19 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
+   "thesis": "Man City are clear favourites, projected 0.52 goals better than Liverpool on the day, which prices the win at 49%. Man City are converting 0.47 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Liverpool are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.70-1.19 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -52937,7 +52998,7 @@
      "side": "home",
      "label": "Liverpool defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.203
+     "delta_goals": -0.202
     },
     {
      "side": "home",
@@ -53065,7 +53126,7 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
@@ -53089,7 +53150,7 @@
      "side": "away",
      "label": "Newcastle defence",
      "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.049
+     "delta_goals": 0.048
     }
    ],
    "rating_snapshot": {
@@ -53146,7 +53207,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.982,
+  "pred_xg_home": 1.981,
   "pred_xg_away": 1.046,
   "win_home_pct": 58.2,
   "draw_pct": 23.2,
@@ -53161,7 +53222,7 @@
    [
     1,
     1,
-    10.9
+    10.91
    ],
    [
     2,
@@ -53205,7 +53266,7 @@
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.411
+     "delta_goals": 0.41
     },
     {
      "side": "home",
@@ -53230,7 +53291,7 @@
     "home_attack": 0.943,
     "home_defence": 0.926,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -53353,13 +53414,13 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.27
+     "delta_goals": -0.269
     }
    ],
    "rating_snapshot": {
@@ -53475,7 +53536,7 @@
      "side": "home",
      "label": "Forest defence",
      "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.104
+     "delta_goals": -0.103
     },
     {
      "side": "home",
@@ -53621,7 +53682,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -53737,19 +53798,19 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
      "label": "Everton defence",
      "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.064
+     "delta_goals": 0.063
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.388
+     "delta_goals": 0.387
     },
     {
      "side": "away",
@@ -53818,7 +53879,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.004,
+  "pred_xg_home": 1.005,
   "pred_xg_away": 1.276,
   "win_home_pct": 28.1,
   "draw_pct": 30.4,
@@ -53838,7 +53899,7 @@
    [
     0,
     1,
-    11.92
+    11.91
    ],
    [
     0,
@@ -53953,11 +54014,11 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.155,
-  "pred_xg_away": 1.936,
+  "pred_xg_away": 1.935,
   "win_home_pct": 21.6,
   "draw_pct": 23.8,
-  "win_away_pct": 54.7,
-  "xpts_home": 0.88,
+  "win_away_pct": 54.6,
+  "xpts_home": 0.89,
   "xpts_away": 1.88,
   "most_likely_scoreline": [
    1,
@@ -53967,7 +54028,7 @@
    [
     1,
     1,
-    11.04
+    11.05
    ],
    [
     1,
@@ -53987,13 +54048,13 @@
    [
     1,
     3,
-    6.35
+    6.34
    ]
   ],
   "over_2_5_pct": 59.7,
   "btts_pct": 59.5,
   "reasoning": {
-   "thesis": "Brighton are clear favourites, projected 0.78 goals better than Palace on the day, which prices the win at 55%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.16-1.94 on expected goals, with 1-1 the single most likely scoreline at 11.0%.",
+   "thesis": "Brighton are clear favourites, projected 0.78 goals better than Palace on the day, which prices the win at 55%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Brighton are converting 1.12 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.16-1.94 on expected goals, with 1-1 the single most likely scoreline at 11.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -54011,7 +54072,7 @@
      "side": "home",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.227
+     "delta_goals": -0.226
     },
     {
      "side": "home",
@@ -54023,20 +54084,20 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.513
+     "delta_goals": 0.512
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "home_defence": 1.36,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -54088,11 +54149,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.22,
+  "pred_xg_home": 1.221,
   "pred_xg_away": 1.006,
   "win_home_pct": 39.9,
   "draw_pct": 31.0,
-  "win_away_pct": 29.1,
+  "win_away_pct": 29.2,
   "xpts_home": 1.51,
   "xpts_away": 1.18,
   "most_likely_scoreline": [
@@ -54108,28 +54169,28 @@
    [
     1,
     0,
-    12.03
+    12.02
    ],
    [
     0,
     0,
-    11.93
+    11.92
    ],
    [
     0,
     1,
-    9.72
+    9.71
    ],
    [
     2,
     1,
-    8.08
+    8.09
    ]
   ],
-  "over_2_5_pct": 38.4,
+  "over_2_5_pct": 38.5,
   "btts_pct": 45.9,
   "reasoning": {
-   "thesis": "Hull are marginal favourites, worth about 0.21 goals of edge and a 40% win probability -- a lean, not a call. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.22-1.01 on expected goals, with 1-1 the single most likely scoreline at 14.4%.",
+   "thesis": "Hull are marginal favourites, worth about 0.22 goals of edge and a 40% win probability -- a lean, not a call. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.22-1.01 on expected goals, with 1-1 the single most likely scoreline at 14.4%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -54171,7 +54232,7 @@
    "rating_snapshot": {
     "home_attack": 0.824,
     "home_defence": 0.956,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -54561,13 +54622,13 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.337
+     "delta_goals": 0.336
     }
    ],
    "rating_snapshot": {
@@ -54624,11 +54685,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.127,
+  "pred_xg_home": 1.128,
   "pred_xg_away": 1.413,
   "win_home_pct": 29.0,
   "draw_pct": 28.6,
-  "win_away_pct": 42.5,
+  "win_away_pct": 42.4,
   "xpts_home": 1.15,
   "xpts_away": 1.56,
   "most_likely_scoreline": [
@@ -54773,7 +54834,7 @@
    [
     1,
     1,
-    11.16
+    11.17
    ],
    [
     2,
@@ -54793,7 +54854,7 @@
    [
     3,
     1,
-    6.21
+    6.2
    ]
   ],
   "over_2_5_pct": 59.6,
@@ -54829,7 +54890,7 @@
      "side": "away",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "away",
@@ -54907,7 +54968,7 @@
    [
     1,
     1,
-    12.09
+    12.08
    ],
    [
     1,
@@ -54917,7 +54978,7 @@
    [
     2,
     0,
-    10.28
+    10.27
    ],
    [
     2,
@@ -54930,7 +54991,7 @@
     7.59
    ]
   ],
-  "over_2_5_pct": 50.9,
+  "over_2_5_pct": 51.0,
   "btts_pct": 51.8,
   "reasoning": {
    "thesis": "Brentford are clear favourites, projected 0.81 goals better than Hull on the day, which prices the win at 55%. Hull are scoring 0.52 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.76-0.95 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
@@ -54951,13 +55012,13 @@
      "side": "home",
      "label": "Hull defence",
      "detail": "solid (0.96x league average conceded)",
-     "delta_goals": -0.064
+     "delta_goals": -0.063
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.28x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.384
+     "delta_goals": 0.383
     },
     {
      "side": "away",
@@ -55046,7 +55107,7 @@
    [
     1,
     0,
-    9.95
+    9.94
    ],
    [
     2,
@@ -55079,13 +55140,13 @@
      "side": "home",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "home",
      "label": "Liverpool defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.188
+     "delta_goals": -0.187
     },
     {
      "side": "home",
@@ -55107,8 +55168,8 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.178,
-    "home_defence": 0.799,
+    "home_attack": 1.177,
+    "home_defence": 0.8,
     "away_attack": 1.126,
     "away_defence": 0.868,
     "league_base": 1.208,
@@ -55160,8 +55221,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.95,
-  "pred_xg_away": 1.466,
+  "pred_xg_home": 0.951,
+  "pred_xg_away": 1.465,
   "win_home_pct": 23.4,
   "draw_pct": 28.6,
   "win_away_pct": 48.0,
@@ -55190,7 +55251,7 @@
    [
     0,
     2,
-    9.59
+    9.58
    ],
    [
     1,
@@ -55198,10 +55259,10 @@
     9.11
    ]
   ],
-  "over_2_5_pct": 43.4,
-  "btts_pct": 48.2,
+  "over_2_5_pct": 43.5,
+  "btts_pct": 48.3,
   "reasoning": {
-   "thesis": "Arsenal are clear favourites, projected 0.52 goals better than Everton on the day, which prices the win at 48%. Projected 0.95-1.47 on expected goals, with 1-1 the single most likely scoreline at 13.5%.",
+   "thesis": "Arsenal are clear favourites, projected 0.51 goals better than Everton on the day, which prices the win at 48%. Projected 0.95-1.47 on expected goals, with 1-1 the single most likely scoreline at 13.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -55375,7 +55436,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.871,
+    "home_attack": 0.872,
     "home_defence": 0.959,
     "away_attack": 0.816,
     "away_defence": 1.235,
@@ -55443,7 +55504,7 @@
    [
     1,
     0,
-    14.4
+    14.39
    ],
    [
     1,
@@ -55453,7 +55514,7 @@
    [
     2,
     0,
-    11.71
+    11.7
    ],
    [
     0,
@@ -55481,7 +55542,7 @@
      "side": "home",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "home",
@@ -55562,10 +55623,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.154,
+  "pred_xg_home": 2.153,
   "pred_xg_away": 1.057,
   "win_home_pct": 61.6,
-  "draw_pct": 21.5,
+  "draw_pct": 21.6,
   "win_away_pct": 16.9,
   "xpts_home": 2.06,
   "xpts_away": 0.72,
@@ -55621,7 +55682,7 @@
      "side": "home",
      "label": "Villa defence",
      "detail": "leaky (1.10x league average conceded)",
-     "delta_goals": 0.15
+     "delta_goals": 0.149
     },
     {
      "side": "home",
@@ -55711,7 +55772,7 @@
    [
     1,
     1,
-    10.98
+    10.99
    ],
    [
     2,
@@ -55731,7 +55792,7 @@
    [
     3,
     1,
-    6.33
+    6.32
    ]
   ],
   "over_2_5_pct": 60.4,
@@ -55749,13 +55810,13 @@
      "side": "home",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "home",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.402
+     "delta_goals": 0.401
     },
     {
      "side": "home",
@@ -55780,7 +55841,7 @@
     "home_attack": 0.922,
     "home_defence": 1.049,
     "away_attack": 0.935,
-    "away_defence": 1.361,
+    "away_defence": 1.36,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -55832,8 +55893,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.907,
-  "pred_xg_away": 0.922,
+  "pred_xg_home": 1.906,
+  "pred_xg_away": 0.923,
   "win_home_pct": 59.5,
   "draw_pct": 23.7,
   "win_away_pct": 16.8,
@@ -55847,12 +55908,12 @@
    [
     1,
     1,
-    11.28
+    11.29
    ],
    [
     2,
     0,
-    10.74
+    10.73
    ],
    [
     1,
@@ -55966,8 +56027,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.702,
-  "pred_xg_away": 1.05,
+  "pred_xg_home": 1.701,
+  "pred_xg_away": 1.051,
   "win_home_pct": 51.6,
   "draw_pct": 26.0,
   "win_away_pct": 22.4,
@@ -55986,7 +56047,7 @@
    [
     1,
     0,
-    9.88
+    9.87
    ],
    [
     2,
@@ -55996,7 +56057,7 @@
    [
     2,
     0,
-    9.24
+    9.23
    ],
    [
     0,
@@ -56025,7 +56086,7 @@
      "side": "home",
      "label": "Man Utd defence",
      "detail": "poor (1.29x league average conceded)",
-     "delta_goals": 0.298
+     "delta_goals": 0.297
     },
     {
      "side": "home",
@@ -56043,7 +56104,7 @@
      "side": "away",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.268
+     "delta_goals": -0.267
     }
    ],
    "rating_snapshot": {
@@ -56159,7 +56220,7 @@
      "side": "home",
      "label": "Brighton defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.281
+     "delta_goals": -0.28
     },
     {
      "side": "home",
@@ -56171,7 +56232,7 @@
      "side": "away",
      "label": "Brighton attack",
      "detail": "strong (1.18x league average)",
-     "delta_goals": 0.215
+     "delta_goals": 0.214
     },
     {
      "side": "away",
@@ -56183,8 +56244,8 @@
    "rating_snapshot": {
     "home_attack": 1.158,
     "home_defence": 0.676,
-    "away_attack": 1.178,
-    "away_defence": 0.799,
+    "away_attack": 1.177,
+    "away_defence": 0.8,
     "league_base": 1.208,
     "home_advantage": 1.279
    },
@@ -56264,7 +56325,7 @@
    [
     0,
     1,
-    9.47
+    9.46
    ],
    [
     2,
@@ -56293,7 +56354,7 @@
      "side": "home",
      "label": "Spurs defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.247
+     "delta_goals": -0.246
     },
     {
      "side": "home",
@@ -56311,7 +56372,7 @@
      "side": "away",
      "label": "Villa defence",
      "detail": "leaky (1.10x league average conceded)",
-     "delta_goals": 0.101
+     "delta_goals": 0.1
     }
    ],
    "rating_snapshot": {
@@ -56369,7 +56430,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.626,
-  "pred_xg_away": 1.542,
+  "pred_xg_away": 1.541,
   "win_home_pct": 39.1,
   "draw_pct": 25.4,
   "win_away_pct": 35.5,
@@ -56383,7 +56444,7 @@
    [
     1,
     1,
-    11.46
+    11.47
    ],
    [
     2,
@@ -56393,7 +56454,7 @@
    [
     1,
     2,
-    8.14
+    8.13
    ],
    [
     2,
@@ -56421,7 +56482,7 @@
      "side": "home",
      "label": "Chelsea attack",
      "detail": "solid (1.10x league average)",
-     "delta_goals": 0.12
+     "delta_goals": 0.119
     },
     {
      "side": "home",
@@ -56522,7 +56583,7 @@
    [
     0,
     1,
-    9.65
+    9.64
    ],
    [
     1,
@@ -56636,7 +56697,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.125,
+  "pred_xg_home": 1.126,
   "pred_xg_away": 1.59,
   "win_home_pct": 25.9,
   "draw_pct": 27.0,
@@ -56656,7 +56717,7 @@
    [
     0,
     1,
-    9.51
+    9.5
    ],
    [
     1,
@@ -56666,7 +56727,7 @@
    [
     0,
     2,
-    8.37
+    8.36
    ],
    [
     0,
@@ -56677,7 +56738,7 @@
   "over_2_5_pct": 51.0,
   "btts_pct": 54.8,
   "reasoning": {
-   "thesis": "Leeds are clear favourites, projected 0.47 goals better than Palace on the day, which prices the win at 47%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.12-1.59 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
+   "thesis": "Leeds are clear favourites, projected 0.46 goals better than Palace on the day, which prices the win at 47%. Palace are being outcreated by 0.96 xG per game over their last 6, which is why the model is cautious regardless of recent results. Leeds are creating +0.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.13-1.59 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
@@ -56695,7 +56756,7 @@
      "side": "home",
      "label": "Leeds defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.25
+     "delta_goals": -0.249
     },
     {
      "side": "home",
@@ -56707,18 +56768,18 @@
      "side": "away",
      "label": "Leeds attack",
      "detail": "solid (0.97x league average)",
-     "delta_goals": -0.04
+     "delta_goals": -0.039
     },
     {
      "side": "away",
      "label": "Palace defence",
      "detail": "poor (1.36x league average conceded)",
-     "delta_goals": 0.422
+     "delta_goals": 0.421
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.935,
-    "home_defence": 1.361,
+    "home_defence": 1.36,
     "away_attack": 0.967,
     "away_defence": 0.779,
     "league_base": 1.208,
@@ -56773,8 +56834,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.335,
-  "pred_xg_away": 1.064,
-  "win_home_pct": 41.8,
+  "pred_xg_away": 1.065,
+  "win_home_pct": 41.7,
   "draw_pct": 29.6,
   "win_away_pct": 28.7,
   "xpts_home": 1.55,
@@ -56792,7 +56853,7 @@
    [
     1,
     0,
-    11.01
+    11.0
    ],
    [
     0,
@@ -56807,7 +56868,7 @@
    [
     0,
     1,
-    8.56
+    8.55
    ]
   ],
   "over_2_5_pct": 43.0,
@@ -56843,7 +56904,7 @@
      "side": "away",
      "label": "Newcastle attack",
      "detail": "modest (0.92x league average)",
-     "delta_goals": -0.095
+     "delta_goals": -0.094
     },
     {
      "side": "away",
@@ -56945,7 +57006,7 @@
    ]
   ],
   "over_2_5_pct": 52.4,
-  "btts_pct": 57.3,
+  "btts_pct": 57.2,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 27%. Ipswich are being outcreated by 0.99 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.33-1.44 on expected goals, with 1-1 the single most likely scoreline at 13.0%.",
    "confidence": {
@@ -57060,22 +57121,22 @@
    [
     2,
     1,
-    9.21
+    9.22
    ],
    [
     1,
     0,
-    8.81
+    8.8
    ],
    [
     2,
     0,
-    7.64
+    7.63
    ],
    [
     0,
     0,
-    7.35
+    7.34
    ]
   ],
   "over_2_5_pct": 52.1,
@@ -57117,7 +57178,7 @@
      "side": "away",
      "label": "Liverpool defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.184
+     "delta_goals": -0.183
     }
    ],
    "rating_snapshot": {
@@ -57257,7 +57318,7 @@
    "rating_snapshot": {
     "home_attack": 1.091,
     "home_defence": 1.288,
-    "away_attack": 0.871,
+    "away_attack": 0.872,
     "away_defence": 0.959,
     "league_base": 1.208,
     "home_advantage": 1.279
@@ -57312,7 +57373,7 @@
   "pred_xg_away": 1.56,
   "win_home_pct": 25.7,
   "draw_pct": 27.3,
-  "win_away_pct": 47.0,
+  "win_away_pct": 46.9,
   "xpts_home": 1.05,
   "xpts_away": 1.68,
   "most_likely_scoreline": [
@@ -57367,7 +57428,7 @@
      "side": "home",
      "label": "Man City defence",
      "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.128
+     "delta_goals": -0.127
     },
     {
      "side": "home",
