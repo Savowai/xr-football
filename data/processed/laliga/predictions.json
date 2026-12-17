@@ -31585,144 +31585,156 @@
   }
  },
  {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "date": "2027-01-08",
+  "kickoff_datetime": "2027-01-08T20:00:00Z",
   "round": 19,
-  "home": "Athletic Club",
-  "away": "Villarreal",
+  "home": "Elche",
+  "away": "Getafe",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 2.0,
-   "goals_against": 1.17,
-   "xg_for": 1.99,
-   "xg_against": 0.89,
-   "xg_diff_per_game": 1.1,
-   "finishing_delta": 0.01,
-   "points": 9,
-   "ppg": 1.5,
-   "form": "DLWDWD",
-   "possession_pct": 58.0
+   "goals": 0.5,
+   "goals_against": 1.5,
+   "xg_for": 0.96,
+   "xg_against": 1.36,
+   "xg_diff_per_game": -0.39,
+   "finishing_delta": -0.46,
+   "points": 2,
+   "ppg": 0.33,
+   "form": "LLDLLD",
+   "possession_pct": 58.3
   },
   "away_form": {
    "matches": 6,
-   "goals": 1.83,
-   "goals_against": 1.0,
-   "xg_for": 1.41,
-   "xg_against": 1.21,
-   "xg_diff_per_game": 0.2,
-   "finishing_delta": 0.43,
-   "points": 12,
-   "ppg": 2.0,
-   "form": "LWLWWW",
-   "possession_pct": 53.8
+   "goals": 0.5,
+   "goals_against": 1.83,
+   "xg_for": 0.93,
+   "xg_against": 2.1,
+   "xg_diff_per_game": -1.18,
+   "finishing_delta": -0.43,
+   "points": 4,
+   "ppg": 0.67,
+   "form": "WLLDLL",
+   "possession_pct": 37.3
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.562,
-  "pred_xg_away": 1.283,
-  "win_home_pct": 41.7,
-  "draw_pct": 29.1,
-  "win_away_pct": 29.2,
-  "xpts_home": 1.54,
-  "xpts_away": 1.17,
+  "pred_xg_home": 1.392,
+  "pred_xg_away": 0.716,
+  "win_home_pct": 50.9,
+  "draw_pct": 32.1,
+  "win_away_pct": 17.0,
+  "xpts_home": 1.85,
+  "xpts_away": 0.83,
   "most_likely_scoreline": [
    1,
-   1
+   0
   ],
   "top_5_scorelines": [
    [
     1,
-    1,
-    13.79
-   ],
-   [
-    2,
-    1,
-    9.1
+    0,
+    14.68
    ],
    [
     0,
     0,
-    7.96
+    14.37
    ],
    [
     1,
-    2,
-    7.47
+    1,
+    14.33
    ],
    [
     2,
     0,
-    7.09
+    11.77
+   ],
+   [
+    2,
+    1,
+    8.43
    ]
   ],
-  "over_2_5_pct": 54.1,
-  "btts_pct": 59.3,
+  "over_2_5_pct": 35.3,
+  "btts_pct": 40.6,
   "reasoning": {
-   "thesis": "Athletic Club are marginal favourites, worth about 0.28 goals of edge and a 42% win probability -- a lean, not a call. Athletic Club are creating +1.10 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.56-1.28 on expected goals, with 1-1 the single most likely scoreline at 13.8%.",
+   "thesis": "Elche are clear favourites, projected 0.68 goals better than Getafe on the day, which prices the win at 51%. Elche are converting 0.46 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Getafe are being outcreated by 1.18 xG per game over their last 6, which is why the model is cautious regardless of recent results. Getafe are missing Uche; weighting the absentees by value against the depth behind them, the model marks their attack down 8% for this fixture. Projected 1.39-0.72 on expected goals, with 1-0 the single most likely scoreline at 14.7%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.4,
+    "effective_matches_home": 12.1,
     "effective_matches_away": 12.1
    },
    "factors": [
     {
      "side": "home",
-     "label": "Athletic Club attack",
-     "detail": "strong (1.12x league average)",
-     "delta_goals": 0.163
+     "label": "Elche attack",
+     "detail": "poor (0.80x league average)",
+     "delta_goals": -0.277
     },
     {
      "side": "home",
-     "label": "Villarreal defence",
-     "detail": "strong (0.83x league average conceded)",
-     "delta_goals": -0.266
+     "label": "Getafe defence",
+     "detail": "solid (1.02x league average conceded)",
+     "delta_goals": 0.027
+    },
+    {
+     "side": "home",
+     "label": "Getafe defence weakened",
+     "detail": "Uche out (1.01x conceded)",
+     "delta_goals": 0.008
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.284
+     "delta_goals": 0.253
     },
     {
      "side": "away",
-     "label": "Villarreal attack",
-     "detail": "strong (1.13x league average)",
-     "delta_goals": 0.176
+     "label": "Getafe attack",
+     "detail": "poor (0.54x league average)",
+     "delta_goals": -0.637
     },
     {
      "side": "away",
-     "label": "Athletic Club defence",
-     "detail": "strong (0.82x league average conceded)",
-     "delta_goals": -0.274
+     "label": "Getafe unavailable",
+     "detail": "Uche out (0.92x attack)",
+     "delta_goals": -0.057
+    },
+    {
+     "side": "away",
+     "label": "Elche defence",
+     "detail": "solid (1.04x league average conceded)",
+     "delta_goals": 0.029
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.118,
-    "home_defence": 0.824,
-    "away_attack": 1.127,
-    "away_defence": 0.828,
+    "home_attack": 0.799,
+    "home_defence": 1.041,
+    "away_attack": 0.539,
+    "away_defence": 1.025,
     "league_base": 1.381,
     "home_advantage": 1.222
    },
    "availability": {
     "home_attack_mult": 1.0,
     "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [
-     "Unai Eguiluz"
-    ],
-    "away_missing": []
+    "away_attack_mult": 0.923,
+    "away_defence_mult": 1.007,
+    "home_missing": [],
+    "away_missing": [
+     "Christantus Uche"
+    ]
    }
   }
  },
  {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "date": "2027-01-09",
+  "kickoff_datetime": "2027-01-09T13:00:00Z",
   "round": 19,
   "home": "Atl\u00e9tico Madrid",
   "away": "Racing Santander",
@@ -31855,8 +31867,8 @@
   }
  },
  {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "date": "2027-01-09",
+  "kickoff_datetime": "2027-01-09T15:15:00Z",
   "round": 19,
   "home": "Deportivo A Coru\u00f1a",
   "away": "Rayo Vallecano",
@@ -31989,8 +32001,278 @@
   }
  },
  {
+  "date": "2027-01-09",
+  "kickoff_datetime": "2027-01-09T17:30:00Z",
+  "round": 19,
+  "home": "Valencia",
+  "away": "M\u00e1laga",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 1.33,
+   "goals_against": 1.0,
+   "xg_for": 0.93,
+   "xg_against": 1.15,
+   "xg_diff_per_game": -0.22,
+   "finishing_delta": 0.41,
+   "points": 11,
+   "ppg": 1.83,
+   "form": "WLWDWD",
+   "possession_pct": 38.5
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.0,
+   "goals_against": 3.5,
+   "xg_for": 1.21,
+   "xg_against": 2.53,
+   "xg_diff_per_game": -1.32,
+   "finishing_delta": -0.21,
+   "points": 0,
+   "ppg": 0.0,
+   "form": "LLLLLL",
+   "possession_pct": 43.3
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.805,
+  "pred_xg_away": 0.879,
+  "win_home_pct": 57.2,
+  "draw_pct": 26.8,
+  "win_away_pct": 16.0,
+  "xpts_home": 1.99,
+  "xpts_away": 0.75,
+  "most_likely_scoreline": [
+   1,
+   1
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    1,
+    12.83
+   ],
+   [
+    2,
+    0,
+    11.12
+   ],
+   [
+    1,
+    0,
+    10.34
+   ],
+   [
+    2,
+    1,
+    9.78
+   ],
+   [
+    0,
+    0,
+    8.82
+   ]
+  ],
+  "over_2_5_pct": 50.2,
+  "btts_pct": 50.9,
+  "reasoning": {
+   "thesis": "Valencia should win comfortably. The model has them 0.93 goals clear of M\u00e1laga, a 57% win probability. M\u00e1laga are being outcreated by 1.32 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.80-0.88 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 12.1,
+    "effective_matches_away": 12.1
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Valencia attack",
+     "detail": "poor (0.79x league average)",
+     "delta_goals": -0.284
+    },
+    {
+     "side": "home",
+     "label": "M\u00e1laga defence",
+     "detail": "poor (1.35x league average conceded)",
+     "delta_goals": 0.379
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.328
+    },
+    {
+     "side": "away",
+     "label": "M\u00e1laga attack",
+     "detail": "poor (0.70x league average)",
+     "delta_goals": -0.408
+    },
+    {
+     "side": "away",
+     "label": "Valencia defence",
+     "detail": "strong (0.90x league average conceded)",
+     "delta_goals": -0.094
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 0.795,
+    "home_defence": 0.903,
+    "away_attack": 0.704,
+    "away_defence": 1.345,
+    "league_base": 1.381,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [],
+    "away_missing": [
+     "Julen Lobete"
+    ]
+   }
+  }
+ },
+ {
+  "date": "2027-01-09",
+  "kickoff_datetime": "2027-01-09T20:00:00Z",
+  "round": 19,
+  "home": "Real Madrid",
+  "away": "Levante",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 2.67,
+   "goals_against": 0.67,
+   "xg_for": 2.38,
+   "xg_against": 0.92,
+   "xg_diff_per_game": 1.46,
+   "finishing_delta": 0.29,
+   "points": 13,
+   "ppg": 2.17,
+   "form": "WWLWDW",
+   "possession_pct": 61.2
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.0,
+   "goals_against": 1.83,
+   "xg_for": 1.12,
+   "xg_against": 1.81,
+   "xg_diff_per_game": -0.69,
+   "finishing_delta": -0.12,
+   "points": 3,
+   "ppg": 0.5,
+   "form": "LDDLLD",
+   "possession_pct": 48.7
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 3.159,
+  "pred_xg_away": 0.832,
+  "win_home_pct": 81.6,
+  "draw_pct": 12.8,
+  "win_away_pct": 5.6,
+  "xpts_home": 2.58,
+  "xpts_away": 0.3,
+  "most_likely_scoreline": [
+   3,
+   0
+  ],
+  "top_5_scorelines": [
+   [
+    3,
+    0,
+    9.72
+   ],
+   [
+    2,
+    0,
+    9.23
+   ],
+   [
+    3,
+    1,
+    8.08
+   ],
+   [
+    2,
+    1,
+    7.68
+   ],
+   [
+    4,
+    0,
+    7.67
+   ]
+  ],
+  "over_2_5_pct": 76.0,
+  "btts_pct": 55.0,
+  "reasoning": {
+   "thesis": "Real Madrid should win comfortably. The model has them 2.33 goals clear of Levante, a 82% win probability. Real Madrid are creating +1.46 xG per game more than they concede over their last 6, the profile of a side controlling matches. Levante are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.16-0.83 on expected goals, with 3-0 the single most likely scoreline at 9.7%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 13.0,
+    "effective_matches_away": 12.2
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Real Madrid attack",
+     "detail": "excellent (1.53x league average)",
+     "delta_goals": 0.728
+    },
+    {
+     "side": "home",
+     "label": "Levante defence",
+     "detail": "poor (1.23x league average conceded)",
+     "delta_goals": 0.475
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.574
+    },
+    {
+     "side": "away",
+     "label": "Levante attack",
+     "detail": "modest (0.90x league average)",
+     "delta_goals": -0.137
+    },
+    {
+     "side": "away",
+     "label": "Real Madrid defence",
+     "detail": "excellent (0.67x league average conceded)",
+     "delta_goals": -0.413
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 1.527,
+    "home_defence": 0.668,
+    "away_attack": 0.901,
+    "away_defence": 1.225,
+    "league_base": 1.381,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [],
+    "away_missing": []
+   }
+  }
+ },
+ {
   "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "kickoff_datetime": "2027-01-10T13:00:00Z",
   "round": 19,
   "home": "Deportivo Alav\u00e9s",
   "away": "Real Sociedad",
@@ -32141,155 +32423,7 @@
  },
  {
   "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
-  "round": 19,
-  "home": "Elche",
-  "away": "Getafe",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 0.5,
-   "goals_against": 1.5,
-   "xg_for": 0.96,
-   "xg_against": 1.36,
-   "xg_diff_per_game": -0.39,
-   "finishing_delta": -0.46,
-   "points": 2,
-   "ppg": 0.33,
-   "form": "LLDLLD",
-   "possession_pct": 58.3
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 0.5,
-   "goals_against": 1.83,
-   "xg_for": 0.93,
-   "xg_against": 2.1,
-   "xg_diff_per_game": -1.18,
-   "finishing_delta": -0.43,
-   "points": 4,
-   "ppg": 0.67,
-   "form": "WLLDLL",
-   "possession_pct": 37.3
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 1.392,
-  "pred_xg_away": 0.716,
-  "win_home_pct": 50.9,
-  "draw_pct": 32.1,
-  "win_away_pct": 17.0,
-  "xpts_home": 1.85,
-  "xpts_away": 0.83,
-  "most_likely_scoreline": [
-   1,
-   0
-  ],
-  "top_5_scorelines": [
-   [
-    1,
-    0,
-    14.68
-   ],
-   [
-    0,
-    0,
-    14.37
-   ],
-   [
-    1,
-    1,
-    14.33
-   ],
-   [
-    2,
-    0,
-    11.77
-   ],
-   [
-    2,
-    1,
-    8.43
-   ]
-  ],
-  "over_2_5_pct": 35.3,
-  "btts_pct": 40.6,
-  "reasoning": {
-   "thesis": "Elche are clear favourites, projected 0.68 goals better than Getafe on the day, which prices the win at 51%. Elche are converting 0.46 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Getafe are being outcreated by 1.18 xG per game over their last 6, which is why the model is cautious regardless of recent results. Getafe are missing Uche; weighting the absentees by value against the depth behind them, the model marks their attack down 8% for this fixture. Projected 1.39-0.72 on expected goals, with 1-0 the single most likely scoreline at 14.7%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.1,
-    "effective_matches_away": 12.1
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Elche attack",
-     "detail": "poor (0.80x league average)",
-     "delta_goals": -0.277
-    },
-    {
-     "side": "home",
-     "label": "Getafe defence",
-     "detail": "solid (1.02x league average conceded)",
-     "delta_goals": 0.027
-    },
-    {
-     "side": "home",
-     "label": "Getafe defence weakened",
-     "detail": "Uche out (1.01x conceded)",
-     "delta_goals": 0.008
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.253
-    },
-    {
-     "side": "away",
-     "label": "Getafe attack",
-     "detail": "poor (0.54x league average)",
-     "delta_goals": -0.637
-    },
-    {
-     "side": "away",
-     "label": "Getafe unavailable",
-     "detail": "Uche out (0.92x attack)",
-     "delta_goals": -0.057
-    },
-    {
-     "side": "away",
-     "label": "Elche defence",
-     "detail": "solid (1.04x league average conceded)",
-     "delta_goals": 0.029
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.799,
-    "home_defence": 1.041,
-    "away_attack": 0.539,
-    "away_defence": 1.025,
-    "league_base": 1.381,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 0.923,
-    "away_defence_mult": 1.007,
-    "home_missing": [],
-    "away_missing": [
-     "Christantus Uche"
-    ]
-   }
-  }
- },
- {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "kickoff_datetime": "2027-01-10T15:15:00Z",
   "round": 19,
   "home": "Espanyol",
   "away": "Real Betis",
@@ -32425,7 +32559,143 @@
  },
  {
   "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "kickoff_datetime": "2027-01-10T17:30:00Z",
+  "round": 19,
+  "home": "Athletic Club",
+  "away": "Villarreal",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 2.0,
+   "goals_against": 1.17,
+   "xg_for": 1.99,
+   "xg_against": 0.89,
+   "xg_diff_per_game": 1.1,
+   "finishing_delta": 0.01,
+   "points": 9,
+   "ppg": 1.5,
+   "form": "DLWDWD",
+   "possession_pct": 58.0
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.83,
+   "goals_against": 1.0,
+   "xg_for": 1.41,
+   "xg_against": 1.21,
+   "xg_diff_per_game": 0.2,
+   "finishing_delta": 0.43,
+   "points": 12,
+   "ppg": 2.0,
+   "form": "LWLWWW",
+   "possession_pct": 53.8
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.562,
+  "pred_xg_away": 1.283,
+  "win_home_pct": 41.7,
+  "draw_pct": 29.1,
+  "win_away_pct": 29.2,
+  "xpts_home": 1.54,
+  "xpts_away": 1.17,
+  "most_likely_scoreline": [
+   1,
+   1
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    1,
+    13.79
+   ],
+   [
+    2,
+    1,
+    9.1
+   ],
+   [
+    0,
+    0,
+    7.96
+   ],
+   [
+    1,
+    2,
+    7.47
+   ],
+   [
+    2,
+    0,
+    7.09
+   ]
+  ],
+  "over_2_5_pct": 54.1,
+  "btts_pct": 59.3,
+  "reasoning": {
+   "thesis": "Athletic Club are marginal favourites, worth about 0.28 goals of edge and a 42% win probability -- a lean, not a call. Athletic Club are creating +1.10 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.56-1.28 on expected goals, with 1-1 the single most likely scoreline at 13.8%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 12.4,
+    "effective_matches_away": 12.1
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Athletic Club attack",
+     "detail": "strong (1.12x league average)",
+     "delta_goals": 0.163
+    },
+    {
+     "side": "home",
+     "label": "Villarreal defence",
+     "detail": "strong (0.83x league average conceded)",
+     "delta_goals": -0.266
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.284
+    },
+    {
+     "side": "away",
+     "label": "Villarreal attack",
+     "detail": "strong (1.13x league average)",
+     "delta_goals": 0.176
+    },
+    {
+     "side": "away",
+     "label": "Athletic Club defence",
+     "detail": "strong (0.82x league average conceded)",
+     "delta_goals": -0.274
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 1.118,
+    "home_defence": 0.824,
+    "away_attack": 1.127,
+    "away_defence": 0.828,
+    "league_base": 1.381,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [
+     "Unai Eguiluz"
+    ],
+    "away_missing": []
+   }
+  }
+ },
+ {
+  "date": "2027-01-10",
+  "kickoff_datetime": "2027-01-10T20:00:00Z",
   "round": 19,
   "home": "Osasuna",
   "away": "Barcelona",
@@ -32560,142 +32830,8 @@
   }
  },
  {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
-  "round": 19,
-  "home": "Real Madrid",
-  "away": "Levante",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 2.67,
-   "goals_against": 0.67,
-   "xg_for": 2.38,
-   "xg_against": 0.92,
-   "xg_diff_per_game": 1.46,
-   "finishing_delta": 0.29,
-   "points": 13,
-   "ppg": 2.17,
-   "form": "WWLWDW",
-   "possession_pct": 61.2
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.0,
-   "goals_against": 1.83,
-   "xg_for": 1.12,
-   "xg_against": 1.81,
-   "xg_diff_per_game": -0.69,
-   "finishing_delta": -0.12,
-   "points": 3,
-   "ppg": 0.5,
-   "form": "LDDLLD",
-   "possession_pct": 48.7
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 3.159,
-  "pred_xg_away": 0.832,
-  "win_home_pct": 81.6,
-  "draw_pct": 12.8,
-  "win_away_pct": 5.6,
-  "xpts_home": 2.58,
-  "xpts_away": 0.3,
-  "most_likely_scoreline": [
-   3,
-   0
-  ],
-  "top_5_scorelines": [
-   [
-    3,
-    0,
-    9.72
-   ],
-   [
-    2,
-    0,
-    9.23
-   ],
-   [
-    3,
-    1,
-    8.08
-   ],
-   [
-    2,
-    1,
-    7.68
-   ],
-   [
-    4,
-    0,
-    7.67
-   ]
-  ],
-  "over_2_5_pct": 76.0,
-  "btts_pct": 55.0,
-  "reasoning": {
-   "thesis": "Real Madrid should win comfortably. The model has them 2.33 goals clear of Levante, a 82% win probability. Real Madrid are creating +1.46 xG per game more than they concede over their last 6, the profile of a side controlling matches. Levante are being outcreated by 0.69 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.16-0.83 on expected goals, with 3-0 the single most likely scoreline at 9.7%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 13.0,
-    "effective_matches_away": 12.2
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Real Madrid attack",
-     "detail": "excellent (1.53x league average)",
-     "delta_goals": 0.728
-    },
-    {
-     "side": "home",
-     "label": "Levante defence",
-     "detail": "poor (1.23x league average conceded)",
-     "delta_goals": 0.475
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.574
-    },
-    {
-     "side": "away",
-     "label": "Levante attack",
-     "detail": "modest (0.90x league average)",
-     "delta_goals": -0.137
-    },
-    {
-     "side": "away",
-     "label": "Real Madrid defence",
-     "detail": "excellent (0.67x league average conceded)",
-     "delta_goals": -0.413
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 1.527,
-    "home_defence": 0.668,
-    "away_attack": 0.901,
-    "away_defence": 1.225,
-    "league_base": 1.381,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
+  "date": "2027-01-11",
+  "kickoff_datetime": "2027-01-11T20:00:00Z",
   "round": 19,
   "home": "Sevilla",
   "away": "Celta Vigo",
@@ -32824,142 +32960,6 @@
     "away_defence_mult": 1.0,
     "home_missing": [],
     "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-01-10",
-  "kickoff_datetime": "2027-01-10T14:00:00Z",
-  "round": 19,
-  "home": "Valencia",
-  "away": "M\u00e1laga",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 1.33,
-   "goals_against": 1.0,
-   "xg_for": 0.93,
-   "xg_against": 1.15,
-   "xg_diff_per_game": -0.22,
-   "finishing_delta": 0.41,
-   "points": 11,
-   "ppg": 1.83,
-   "form": "WLWDWD",
-   "possession_pct": 38.5
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.0,
-   "goals_against": 3.5,
-   "xg_for": 1.21,
-   "xg_against": 2.53,
-   "xg_diff_per_game": -1.32,
-   "finishing_delta": -0.21,
-   "points": 0,
-   "ppg": 0.0,
-   "form": "LLLLLL",
-   "possession_pct": 43.3
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 1.805,
-  "pred_xg_away": 0.879,
-  "win_home_pct": 57.2,
-  "draw_pct": 26.8,
-  "win_away_pct": 16.0,
-  "xpts_home": 1.99,
-  "xpts_away": 0.75,
-  "most_likely_scoreline": [
-   1,
-   1
-  ],
-  "top_5_scorelines": [
-   [
-    1,
-    1,
-    12.83
-   ],
-   [
-    2,
-    0,
-    11.12
-   ],
-   [
-    1,
-    0,
-    10.34
-   ],
-   [
-    2,
-    1,
-    9.78
-   ],
-   [
-    0,
-    0,
-    8.82
-   ]
-  ],
-  "over_2_5_pct": 50.2,
-  "btts_pct": 50.9,
-  "reasoning": {
-   "thesis": "Valencia should win comfortably. The model has them 0.93 goals clear of M\u00e1laga, a 57% win probability. M\u00e1laga are being outcreated by 1.32 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.80-0.88 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.1,
-    "effective_matches_away": 12.1
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Valencia attack",
-     "detail": "poor (0.79x league average)",
-     "delta_goals": -0.284
-    },
-    {
-     "side": "home",
-     "label": "M\u00e1laga defence",
-     "detail": "poor (1.35x league average conceded)",
-     "delta_goals": 0.379
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.328
-    },
-    {
-     "side": "away",
-     "label": "M\u00e1laga attack",
-     "detail": "poor (0.70x league average)",
-     "delta_goals": -0.408
-    },
-    {
-     "side": "away",
-     "label": "Valencia defence",
-     "detail": "strong (0.90x league average conceded)",
-     "delta_goals": -0.094
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.795,
-    "home_defence": 0.903,
-    "away_attack": 0.704,
-    "away_defence": 1.345,
-    "league_base": 1.381,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": [
-     "Julen Lobete"
-    ]
    }
   }
  },
