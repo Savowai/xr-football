@@ -65,29 +65,47 @@
   "points": 26,
   "xg_for": 26.73,
   "xg_against": 18.94,
-  "xpts": 24.62,
+  "xpts": 24.63,
   "xg_diff": 7.79,
-  "luck": 1.38,
+  "luck": 1.37,
   "position": 4,
   "xposition": 4
  },
  {
   "team": "Brentford",
-  "played": 15,
+  "played": 16,
   "won": 6,
   "drawn": 7,
-  "lost": 2,
-  "gf": 28,
-  "ga": 13,
-  "gd": 15,
+  "lost": 3,
+  "gf": 29,
+  "ga": 17,
+  "gd": 12,
   "points": 25,
-  "xg_for": 25.36,
-  "xg_against": 24.89,
-  "xpts": 20.1,
-  "xg_diff": 0.47,
-  "luck": 4.9,
+  "xg_for": 26.87,
+  "xg_against": 26.23,
+  "xpts": 21.58,
+  "xg_diff": 0.64,
+  "luck": 3.42,
   "position": 5,
-  "xposition": 10
+  "xposition": 9
+ },
+ {
+  "team": "Newcastle United",
+  "played": 16,
+  "won": 7,
+  "drawn": 4,
+  "lost": 5,
+  "gf": 25,
+  "ga": 21,
+  "gd": 4,
+  "points": 25,
+  "xg_for": 19.96,
+  "xg_against": 24.12,
+  "xpts": 19.3,
+  "xg_diff": -4.16,
+  "luck": 5.7,
+  "position": 6,
+  "xposition": 13
  },
  {
   "team": "Hull City",
@@ -104,7 +122,7 @@
   "xpts": 16.64,
   "xg_diff": -5.13,
   "luck": 7.36,
-  "position": 6,
+  "position": 7,
   "xposition": 17
  },
  {
@@ -119,10 +137,10 @@
   "points": 24,
   "xg_for": 21.31,
   "xg_against": 17.51,
-  "xpts": 22.6,
+  "xpts": 22.61,
   "xg_diff": 3.8,
-  "luck": 1.4,
-  "position": 7,
+  "luck": 1.39,
+  "position": 8,
   "xposition": 7
  },
  {
@@ -137,11 +155,11 @@
   "points": 23,
   "xg_for": 21.43,
   "xg_against": 24.21,
-  "xpts": 19.09,
+  "xpts": 19.1,
   "xg_diff": -2.78,
-  "luck": 3.91,
-  "position": 8,
-  "xposition": 13
+  "luck": 3.9,
+  "position": 9,
+  "xposition": 14
  },
  {
   "team": "Aston Villa",
@@ -158,26 +176,8 @@
   "xpts": 21.39,
   "xg_diff": 0.03,
   "luck": 0.61,
-  "position": 9,
-  "xposition": 9
- },
- {
-  "team": "Newcastle United",
-  "played": 15,
-  "won": 6,
-  "drawn": 4,
-  "lost": 5,
-  "gf": 21,
-  "ga": 20,
-  "gd": 1,
-  "points": 22,
-  "xg_for": 18.62,
-  "xg_against": 22.61,
-  "xpts": 18.03,
-  "xg_diff": -3.99,
-  "luck": 3.97,
   "position": 10,
-  "xposition": 16
+  "xposition": 10
  },
  {
   "team": "Bournemouth",
@@ -231,7 +231,7 @@
   "xg_diff": -2.78,
   "luck": -0.95,
   "position": 13,
-  "xposition": 15
+  "xposition": 16
  },
  {
   "team": "Nottingham Forest",
@@ -299,11 +299,11 @@
   "points": 13,
   "xg_for": 20.98,
   "xg_against": 24.74,
-  "xpts": 18.99,
+  "xpts": 19.0,
   "xg_diff": -3.76,
-  "luck": -5.99,
+  "luck": -6.0,
   "position": 17,
-  "xposition": 14
+  "xposition": 15
  },
  {
   "team": "Ipswich Town",
@@ -353,9 +353,9 @@
   "points": 11,
   "xg_for": 19.6,
   "xg_against": 31.3,
-  "xpts": 14.19,
+  "xpts": 14.2,
   "xg_diff": -11.7,
-  "luck": -3.19,
+  "luck": -3.2,
   "position": 20,
   "xposition": 20
  }
