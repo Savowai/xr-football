@@ -18,6 +18,24 @@
   "xposition": 2
  },
  {
+  "team": "Freiburg",
+  "played": 14,
+  "won": 9,
+  "drawn": 3,
+  "lost": 2,
+  "gf": 30,
+  "ga": 15,
+  "gd": 15,
+  "points": 30,
+  "xg_for": 24.38,
+  "xg_against": 15.83,
+  "xpts": 24.87,
+  "xg_diff": 8.55,
+  "luck": 5.13,
+  "position": 2,
+  "xposition": 3
+ },
+ {
   "team": "Borussia Dortmund",
   "played": 14,
   "won": 9,
@@ -32,7 +50,7 @@
   "xpts": 20.35,
   "xg_diff": -2.03,
   "luck": 9.65,
-  "position": 2,
+  "position": 3,
   "xposition": 8
  },
  {
@@ -50,26 +68,8 @@
   "xpts": 29.13,
   "xg_diff": 20.06,
   "luck": -0.13,
-  "position": 3,
-  "xposition": 1
- },
- {
-  "team": "Freiburg",
-  "played": 13,
-  "won": 8,
-  "drawn": 3,
-  "lost": 2,
-  "gf": 28,
-  "ga": 14,
-  "gd": 14,
-  "points": 27,
-  "xg_for": 22.03,
-  "xg_against": 14.39,
-  "xpts": 22.95,
-  "xg_diff": 7.64,
-  "luck": 4.05,
   "position": 4,
-  "xposition": 4
+  "xposition": 1
  },
  {
   "team": "RB Leipzig",
@@ -87,7 +87,7 @@
   "xg_diff": 12.58,
   "luck": 0.16,
   "position": 5,
-  "xposition": 3
+  "xposition": 4
  },
  {
   "team": "Augsburg",
@@ -180,24 +180,6 @@
   "xposition": 5
  },
  {
-  "team": "VfB Stuttgart",
-  "played": 13,
-  "won": 5,
-  "drawn": 2,
-  "lost": 6,
-  "gf": 21,
-  "ga": 23,
-  "gd": -2,
-  "points": 17,
-  "xg_for": 25.85,
-  "xg_against": 26.97,
-  "xpts": 18.15,
-  "xg_diff": -1.12,
-  "luck": -1.15,
-  "position": 11,
-  "xposition": 11
- },
- {
   "team": "Mainz 05",
   "played": 14,
   "won": 5,
@@ -212,8 +194,26 @@
   "xpts": 20.78,
   "xg_diff": 0.97,
   "luck": -3.78,
-  "position": 12,
+  "position": 11,
   "xposition": 6
+ },
+ {
+  "team": "VfB Stuttgart",
+  "played": 14,
+  "won": 5,
+  "drawn": 2,
+  "lost": 7,
+  "gf": 22,
+  "ga": 25,
+  "gd": -3,
+  "points": 17,
+  "xg_for": 27.29,
+  "xg_against": 29.32,
+  "xpts": 19.02,
+  "xg_diff": -2.03,
+  "luck": -2.02,
+  "position": 12,
+  "xposition": 11
  },
  {
   "team": "Hamburger SV",
