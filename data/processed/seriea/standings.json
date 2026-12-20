@@ -216,24 +216,6 @@
   "xposition": 10
  },
  {
-  "team": "Genoa",
-  "played": 15,
-  "won": 5,
-  "drawn": 2,
-  "lost": 8,
-  "gf": 15,
-  "ga": 25,
-  "gd": -10,
-  "points": 17,
-  "xg_for": 14.94,
-  "xg_against": 21.91,
-  "xpts": 16.37,
-  "xg_diff": -6.97,
-  "luck": 0.63,
-  "position": 13,
-  "xposition": 17
- },
- {
   "team": "Cagliari",
   "played": 16,
   "won": 5,
@@ -248,8 +230,26 @@
   "xpts": 16.28,
   "xg_diff": -11.32,
   "luck": 0.72,
+  "position": 13,
+  "xposition": 19
+ },
+ {
+  "team": "Genoa",
+  "played": 16,
+  "won": 5,
+  "drawn": 2,
+  "lost": 9,
+  "gf": 15,
+  "ga": 27,
+  "gd": -12,
+  "points": 17,
+  "xg_for": 15.16,
+  "xg_against": 23.57,
+  "xpts": 16.72,
+  "xg_diff": -8.41,
+  "luck": 0.28,
   "position": 14,
-  "xposition": 18
+  "xposition": 17
  },
  {
   "team": "Sassuolo",
@@ -285,7 +285,7 @@
   "xg_diff": -8.7,
   "luck": -3.69,
   "position": 16,
-  "xposition": 16
+  "xposition": 18
  },
  {
   "team": "Fiorentina",
@@ -306,6 +306,24 @@
   "xposition": 8
  },
  {
+  "team": "Udinese",
+  "played": 16,
+  "won": 3,
+  "drawn": 3,
+  "lost": 10,
+  "gf": 18,
+  "ga": 33,
+  "gd": -15,
+  "points": 12,
+  "xg_for": 18.31,
+  "xg_against": 29.46,
+  "xpts": 16.92,
+  "xg_diff": -11.15,
+  "luck": -4.92,
+  "position": 18,
+  "xposition": 16
+ },
+ {
   "team": "Venezia",
   "played": 16,
   "won": 3,
@@ -320,7 +338,7 @@
   "xpts": 19.58,
   "xg_diff": -4.29,
   "luck": -8.58,
-  "position": 18,
+  "position": 19,
   "xposition": 13
  },
  {
@@ -338,25 +356,7 @@
   "xpts": 10.93,
   "xg_diff": -19.54,
   "luck": 0.07,
-  "position": 19,
-  "xposition": 20
- },
- {
-  "team": "Udinese",
-  "played": 15,
-  "won": 2,
-  "drawn": 3,
-  "lost": 10,
-  "gf": 16,
-  "ga": 33,
-  "gd": -17,
-  "points": 9,
-  "xg_for": 16.65,
-  "xg_against": 29.24,
-  "xpts": 14.48,
-  "xg_diff": -12.59,
-  "luck": -5.48,
   "position": 20,
-  "xposition": 19
+  "xposition": 20
  }
 ]
