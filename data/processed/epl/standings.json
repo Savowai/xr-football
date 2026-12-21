@@ -29,9 +29,9 @@
   "points": 31,
   "xg_for": 31.88,
   "xg_against": 19.89,
-  "xpts": 29.72,
+  "xpts": 29.71,
   "xg_diff": 11.99,
-  "luck": 1.28,
+  "luck": 1.29,
   "position": 2,
   "xposition": 1
  },
@@ -105,7 +105,25 @@
   "xg_diff": 0.64,
   "luck": 3.43,
   "position": 6,
-  "xposition": 10
+  "xposition": 11
+ },
+ {
+  "team": "Aston Villa",
+  "played": 16,
+  "won": 6,
+  "drawn": 7,
+  "lost": 3,
+  "gf": 29,
+  "ga": 23,
+  "gd": 6,
+  "points": 25,
+  "xg_for": 24.62,
+  "xg_against": 24.15,
+  "xpts": 23.04,
+  "xg_diff": 0.47,
+  "luck": 1.96,
+  "position": 7,
+  "xposition": 9
  },
  {
   "team": "Newcastle United",
@@ -122,8 +140,8 @@
   "xpts": 19.27,
   "xg_diff": -4.16,
   "luck": 5.73,
-  "position": 7,
-  "xposition": 15
+  "position": 8,
+  "xposition": 16
  },
  {
   "team": "Hull City",
@@ -140,26 +158,26 @@
   "xpts": 16.92,
   "xg_diff": -6.88,
   "luck": 7.08,
-  "position": 8,
+  "position": 9,
   "xposition": 17
  },
  {
   "team": "Chelsea",
-  "played": 15,
+  "played": 16,
   "won": 7,
   "drawn": 2,
-  "lost": 6,
+  "lost": 7,
   "gf": 30,
-  "ga": 27,
-  "gd": 3,
+  "ga": 29,
+  "gd": 1,
   "points": 23,
-  "xg_for": 21.43,
-  "xg_against": 24.21,
-  "xpts": 19.08,
-  "xg_diff": -2.78,
-  "luck": 3.92,
-  "position": 9,
-  "xposition": 16
+  "xg_for": 22.55,
+  "xg_against": 25.77,
+  "xpts": 20.14,
+  "xg_diff": -3.22,
+  "luck": 2.86,
+  "position": 10,
+  "xposition": 13
  },
  {
   "team": "Bournemouth",
@@ -176,26 +194,8 @@
   "xpts": 26.34,
   "xg_diff": 7.85,
   "luck": -3.34,
-  "position": 10,
-  "xposition": 4
- },
- {
-  "team": "Aston Villa",
-  "played": 15,
-  "won": 5,
-  "drawn": 7,
-  "lost": 3,
-  "gf": 27,
-  "ga": 23,
-  "gd": 4,
-  "points": 22,
-  "xg_for": 23.06,
-  "xg_against": 23.03,
-  "xpts": 21.39,
-  "xg_diff": 0.03,
-  "luck": 0.61,
   "position": 11,
-  "xposition": 11
+  "xposition": 4
  },
  {
   "team": "Tottenham Hotspur",
@@ -249,7 +249,7 @@
   "xg_diff": -4.0,
   "luck": -1.64,
   "position": 14,
-  "xposition": 14
+  "xposition": 15
  },
  {
   "team": "Coventry City",
@@ -263,9 +263,9 @@
   "points": 16,
   "xg_for": 17.72,
   "xg_against": 29.06,
-  "xpts": 15.5,
+  "xpts": 15.49,
   "xg_diff": -11.34,
-  "luck": 0.5,
+  "luck": 0.51,
   "position": 15,
   "xposition": 18
  },
@@ -299,11 +299,11 @@
   "points": 13,
   "xg_for": 21.39,
   "xg_against": 25.53,
-  "xpts": 20.05,
+  "xpts": 20.04,
   "xg_diff": -4.14,
-  "luck": -7.05,
+  "luck": -7.04,
   "position": 17,
-  "xposition": 13
+  "xposition": 14
  },
  {
   "team": "Crystal Palace",
@@ -357,6 +357,6 @@
   "xg_diff": -0.74,
   "luck": -10.7,
   "position": 20,
-  "xposition": 9
+  "xposition": 10
  }
 ]
