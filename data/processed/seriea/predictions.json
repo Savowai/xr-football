@@ -33873,80 +33873,80 @@
   "date": "2027-01-23",
   "kickoff_datetime": "2027-01-23T14:00:00Z",
   "round": 21,
-  "home": "Genoa",
-  "away": "Parma",
+  "home": "Fiorentina",
+  "away": "Sassuolo",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 0.83,
-   "goals_against": 2.17,
-   "xg_for": 1.03,
-   "xg_against": 1.75,
-   "xg_diff_per_game": -0.72,
-   "finishing_delta": -0.2,
+   "goals": 1.0,
+   "goals_against": 1.83,
+   "xg_for": 1.76,
+   "xg_against": 1.26,
+   "xg_diff_per_game": 0.51,
+   "finishing_delta": -0.76,
    "points": 4,
    "ppg": 0.67,
-   "form": "LWLDLL",
-   "possession_pct": 43.8
+   "form": "DLLWLL",
+   "possession_pct": 51.7
   },
   "away_form": {
    "matches": 6,
-   "goals": 0.67,
-   "goals_against": 2.5,
-   "xg_for": 1.03,
-   "xg_against": 2.51,
-   "xg_diff_per_game": -1.48,
-   "finishing_delta": -0.36,
-   "points": 3,
-   "ppg": 0.5,
-   "form": "LLLLWL",
-   "possession_pct": 38.2
+   "goals": 1.0,
+   "goals_against": 1.33,
+   "xg_for": 1.31,
+   "xg_against": 2.1,
+   "xg_diff_per_game": -0.79,
+   "finishing_delta": -0.31,
+   "points": 7,
+   "ppg": 1.17,
+   "form": "LLDLWW",
+   "possession_pct": 48.3
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.433,
-  "pred_xg_away": 0.891,
-  "win_home_pct": 50.9,
-  "draw_pct": 24.4,
-  "win_away_pct": 24.7,
-  "xpts_home": 1.77,
+  "pred_xg_home": 2.082,
+  "pred_xg_away": 1.391,
+  "win_home_pct": 54.3,
+  "draw_pct": 19.3,
+  "win_away_pct": 26.4,
+  "xpts_home": 1.82,
   "xpts_away": 0.98,
   "most_likely_scoreline": [
-   1,
-   0
+   2,
+   1
   ],
   "top_5_scorelines": [
    [
+    2,
     1,
-    0,
-    15.27
+    9.35
    ],
    [
     1,
     1,
-    11.26
+    8.09
+   ],
+   [
+    1,
+    0,
+    7.35
    ],
    [
     2,
     0,
-    10.05
-   ],
-   [
-    0,
-    1,
-    9.97
+    6.72
    ],
    [
     2,
-    1,
-    8.95
+    2,
+    6.5
    ]
   ],
-  "over_2_5_pct": 41.0,
-  "btts_pct": 43.7,
+  "over_2_5_pct": 67.4,
+  "btts_pct": 64.9,
   "reasoning": {
-   "thesis": "Genoa are clear favourites, projected 0.54 goals better than Parma on the day, which prices the win at 51%. Genoa are being outcreated by 0.72 xG per game over their last 6, which is why the model is cautious regardless of recent results. Parma are being outcreated by 1.48 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.43-0.89 on expected goals, with 1-0 the single most likely scoreline at 15.3%.",
+   "thesis": "Fiorentina are clear favourites, projected 0.69 goals better than Sassuolo on the day, which prices the win at 54%. Fiorentina are converting 0.76 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Sassuolo are being outcreated by 0.79 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.08-1.39 on expected goals, with 2-1 the single most likely scoreline at 9.3%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
@@ -33956,40 +33956,40 @@
    "factors": [
     {
      "side": "home",
-     "label": "Genoa attack",
-     "detail": "poor (0.71x league average)",
-     "delta_goals": -0.418
+     "label": "Fiorentina attack",
+     "detail": "solid (1.00x league average)",
+     "delta_goals": 0.001
     },
     {
      "side": "home",
-     "label": "Parma defence",
-     "detail": "poor (1.20x league average conceded)",
-     "delta_goals": 0.202
+     "label": "Sassuolo defence",
+     "detail": "poor (1.24x league average conceded)",
+     "delta_goals": 0.34
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.17x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.204
+     "delta_goals": 0.296
     },
     {
      "side": "away",
-     "label": "Parma attack",
-     "detail": "poor (0.62x league average)",
-     "delta_goals": -0.554
+     "label": "Sassuolo attack",
+     "detail": "modest (0.92x league average)",
+     "delta_goals": -0.12
     },
     {
      "side": "away",
-     "label": "Genoa defence",
-     "detail": "solid (1.00x league average conceded)",
-     "delta_goals": 0.0
+     "label": "Fiorentina defence",
+     "detail": "solid (1.05x league average conceded)",
+     "delta_goals": 0.066
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.71,
-    "home_defence": 1.0,
-    "away_attack": 0.617,
-    "away_defence": 1.197,
+    "home_attack": 1.0,
+    "home_defence": 1.05,
+    "away_attack": 0.917,
+    "away_defence": 1.235,
     "league_base": 1.445,
     "home_advantage": 1.166
    },
@@ -34409,80 +34409,80 @@
   "date": "2027-01-24",
   "kickoff_datetime": "2027-01-24T11:30:00Z",
   "round": 21,
-  "home": "Fiorentina",
-  "away": "Sassuolo",
+  "home": "Genoa",
+  "away": "Parma",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 1.0,
-   "goals_against": 1.83,
-   "xg_for": 1.76,
-   "xg_against": 1.26,
-   "xg_diff_per_game": 0.51,
-   "finishing_delta": -0.76,
+   "goals": 0.83,
+   "goals_against": 2.17,
+   "xg_for": 1.03,
+   "xg_against": 1.75,
+   "xg_diff_per_game": -0.72,
+   "finishing_delta": -0.2,
    "points": 4,
    "ppg": 0.67,
-   "form": "DLLWLL",
-   "possession_pct": 51.7
+   "form": "LWLDLL",
+   "possession_pct": 43.8
   },
   "away_form": {
    "matches": 6,
-   "goals": 1.0,
-   "goals_against": 1.33,
-   "xg_for": 1.31,
-   "xg_against": 2.1,
-   "xg_diff_per_game": -0.79,
-   "finishing_delta": -0.31,
-   "points": 7,
-   "ppg": 1.17,
-   "form": "LLDLWW",
-   "possession_pct": 48.3
+   "goals": 0.67,
+   "goals_against": 2.5,
+   "xg_for": 1.03,
+   "xg_against": 2.51,
+   "xg_diff_per_game": -1.48,
+   "finishing_delta": -0.36,
+   "points": 3,
+   "ppg": 0.5,
+   "form": "LLLLWL",
+   "possession_pct": 38.2
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.082,
-  "pred_xg_away": 1.391,
-  "win_home_pct": 54.3,
-  "draw_pct": 19.3,
-  "win_away_pct": 26.4,
-  "xpts_home": 1.82,
+  "pred_xg_home": 1.433,
+  "pred_xg_away": 0.891,
+  "win_home_pct": 50.9,
+  "draw_pct": 24.4,
+  "win_away_pct": 24.7,
+  "xpts_home": 1.77,
   "xpts_away": 0.98,
   "most_likely_scoreline": [
-   2,
-   1
+   1,
+   0
   ],
   "top_5_scorelines": [
    [
-    2,
-    1,
-    9.35
-   ],
-   [
-    1,
-    1,
-    8.09
-   ],
-   [
     1,
     0,
-    7.35
+    15.27
+   ],
+   [
+    1,
+    1,
+    11.26
    ],
    [
     2,
     0,
-    6.72
+    10.05
+   ],
+   [
+    0,
+    1,
+    9.97
    ],
    [
     2,
-    2,
-    6.5
+    1,
+    8.95
    ]
   ],
-  "over_2_5_pct": 67.4,
-  "btts_pct": 64.9,
+  "over_2_5_pct": 41.0,
+  "btts_pct": 43.7,
   "reasoning": {
-   "thesis": "Fiorentina are clear favourites, projected 0.69 goals better than Sassuolo on the day, which prices the win at 54%. Fiorentina are converting 0.76 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Sassuolo are being outcreated by 0.79 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.08-1.39 on expected goals, with 2-1 the single most likely scoreline at 9.3%.",
+   "thesis": "Genoa are clear favourites, projected 0.54 goals better than Parma on the day, which prices the win at 51%. Genoa are being outcreated by 0.72 xG per game over their last 6, which is why the model is cautious regardless of recent results. Parma are being outcreated by 1.48 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.43-0.89 on expected goals, with 1-0 the single most likely scoreline at 15.3%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
@@ -34492,40 +34492,40 @@
    "factors": [
     {
      "side": "home",
-     "label": "Fiorentina attack",
-     "detail": "solid (1.00x league average)",
-     "delta_goals": 0.001
+     "label": "Genoa attack",
+     "detail": "poor (0.71x league average)",
+     "delta_goals": -0.418
     },
     {
      "side": "home",
-     "label": "Sassuolo defence",
-     "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.34
+     "label": "Parma defence",
+     "detail": "poor (1.20x league average conceded)",
+     "delta_goals": 0.202
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.17x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.296
+     "delta_goals": 0.204
     },
     {
      "side": "away",
-     "label": "Sassuolo attack",
-     "detail": "modest (0.92x league average)",
-     "delta_goals": -0.12
+     "label": "Parma attack",
+     "detail": "poor (0.62x league average)",
+     "delta_goals": -0.554
     },
     {
      "side": "away",
-     "label": "Fiorentina defence",
-     "detail": "solid (1.05x league average conceded)",
-     "delta_goals": 0.066
+     "label": "Genoa defence",
+     "detail": "solid (1.00x league average conceded)",
+     "delta_goals": 0.0
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.0,
-    "home_defence": 1.05,
-    "away_attack": 0.917,
-    "away_defence": 1.235,
+    "home_attack": 0.71,
+    "home_defence": 1.0,
+    "away_attack": 0.617,
+    "away_defence": 1.197,
     "league_base": 1.445,
     "home_advantage": 1.166
    },
