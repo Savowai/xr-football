@@ -1,11 +1,11 @@
 [
  {
   "team": "Paris Saint-Germain",
-  "attack": 1.491,
+  "attack": 1.49,
   "defence": 0.708,
-  "expected_gf_per_game": 1.96,
+  "expected_gf_per_game": 1.95,
   "expected_ga_per_game": 0.93,
-  "net_rating": 1.027,
+  "net_rating": 1.026,
   "evidence_matches": 10.5,
   "rank": 1
  },
@@ -13,9 +13,9 @@
   "team": "Paris FC",
   "attack": 1.048,
   "defence": 0.776,
-  "expected_gf_per_game": 1.38,
+  "expected_gf_per_game": 1.37,
   "expected_ga_per_game": 1.02,
-  "net_rating": 0.358,
+  "net_rating": 0.357,
   "evidence_matches": 10.5,
   "rank": 2
  },
@@ -30,16 +30,6 @@
   "rank": 3
  },
  {
-  "team": "Brest",
-  "attack": 1.079,
-  "defence": 0.94,
-  "expected_gf_per_game": 1.42,
-  "expected_ga_per_game": 1.23,
-  "net_rating": 0.183,
-  "evidence_matches": 10.5,
-  "rank": 4
- },
- {
   "team": "Lorient",
   "attack": 0.911,
   "defence": 0.772,
@@ -47,11 +37,21 @@
   "expected_ga_per_game": 1.01,
   "net_rating": 0.183,
   "evidence_matches": 10.5,
+  "rank": 4
+ },
+ {
+  "team": "Brest",
+  "attack": 1.079,
+  "defence": 0.94,
+  "expected_gf_per_game": 1.42,
+  "expected_ga_per_game": 1.23,
+  "net_rating": 0.182,
+  "evidence_matches": 10.5,
   "rank": 5
  },
  {
   "team": "Lyon",
-  "attack": 0.932,
+  "attack": 0.933,
   "defence": 0.846,
   "expected_gf_per_game": 1.22,
   "expected_ga_per_game": 1.11,
@@ -81,8 +81,8 @@
  },
  {
   "team": "Monaco",
-  "attack": 0.976,
-  "defence": 0.924,
+  "attack": 0.977,
+  "defence": 0.925,
   "expected_gf_per_game": 1.28,
   "expected_ga_per_game": 1.21,
   "net_rating": 0.068,
@@ -96,17 +96,17 @@
   "expected_gf_per_game": 1.72,
   "expected_ga_per_game": 1.66,
   "net_rating": 0.059,
-  "evidence_matches": 10.6,
+  "evidence_matches": 10.5,
   "rank": 10
  },
  {
   "team": "Marseille",
   "attack": 1.143,
-  "defence": 1.102,
+  "defence": 1.101,
   "expected_gf_per_game": 1.5,
-  "expected_ga_per_game": 1.45,
+  "expected_ga_per_game": 1.44,
   "net_rating": 0.055,
-  "evidence_matches": 10.6,
+  "evidence_matches": 10.5,
   "rank": 11
  },
  {
@@ -152,27 +152,27 @@
  {
   "team": "Le Havre",
   "attack": 0.821,
-  "defence": 1.243,
+  "defence": 1.242,
   "expected_gf_per_game": 1.08,
   "expected_ga_per_game": 1.63,
-  "net_rating": -0.553,
+  "net_rating": -0.552,
   "evidence_matches": 10.5,
   "rank": 16
  },
  {
   "team": "Auxerre",
   "attack": 0.784,
-  "defence": 1.243,
+  "defence": 1.242,
   "expected_gf_per_game": 1.03,
   "expected_ga_per_game": 1.63,
-  "net_rating": -0.602,
+  "net_rating": -0.601,
   "evidence_matches": 10.5,
   "rank": 17
  },
  {
   "team": "Angers",
-  "attack": 0.707,
-  "defence": 1.214,
+  "attack": 0.708,
+  "defence": 1.213,
   "expected_gf_per_game": 0.93,
   "expected_ga_per_game": 1.59,
   "net_rating": -0.664,
