@@ -322,7 +322,7 @@
    [
     1,
     1,
-    8.52
+    8.53
    ],
    [
     2,
@@ -4393,12 +4393,12 @@
    [
     1,
     1,
-    12.66
+    12.67
    ],
    [
     1,
     0,
-    11.61
+    11.6
    ],
    [
     2,
@@ -9015,7 +9015,7 @@
    [
     1,
     1,
-    6.74
+    6.75
    ]
   ],
   "actual_xg_home": 2.79,
@@ -14492,7 +14492,7 @@
    [
     0,
     1,
-    9.97
+    9.96
    ],
    [
     1,
@@ -22382,15 +22382,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -22489,7 +22489,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.394,
-  "pred_xg_away": 1.295,
+  "pred_xg_away": 1.296,
   "win_home_pct": 38.5,
   "draw_pct": 27.6,
   "win_away_pct": 33.9,
@@ -22508,7 +22508,7 @@
    [
     1,
     0,
-    8.6
+    8.59
    ],
    [
     2,
@@ -22523,17 +22523,17 @@
    [
     0,
     1,
-    7.93
+    7.92
    ]
   ],
   "over_2_5_pct": 50.4,
   "btts_pct": 55.5,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 28%. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.39-1.29 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 28%. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.39-1.30 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -22547,7 +22547,7 @@
      "side": "home",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.394
+     "delta_goals": -0.393
     },
     {
      "side": "home",
@@ -22649,7 +22649,7 @@
    [
     2,
     0,
-    9.17
+    9.16
    ],
    [
     1,
@@ -22669,8 +22669,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -22689,7 +22689,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.552
+     "delta_goals": 0.551
     },
     {
      "side": "away",
@@ -22758,12 +22758,12 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.409,
-  "pred_xg_away": 1.404,
+  "pred_xg_home": 2.408,
+  "pred_xg_away": 1.403,
   "win_home_pct": 59.2,
   "draw_pct": 20.0,
   "win_away_pct": 20.8,
-  "xpts_home": 1.98,
+  "xpts_home": 1.97,
   "xpts_away": 0.82,
   "most_likely_scoreline": [
    2,
@@ -22804,7 +22804,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -22839,7 +22839,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.991,
     "away_defence": 1.089,
@@ -22894,7 +22894,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.725,
+  "pred_xg_home": 1.724,
   "pred_xg_away": 2.243,
   "win_home_pct": 29.4,
   "draw_pct": 21.2,
@@ -22935,12 +22935,12 @@
   "over_2_5_pct": 75.7,
   "btts_pct": 74.0,
   "reasoning": {
-   "thesis": "RB Leipzig are clear favourites, projected 0.52 goals better than Paderborn on the day, which prices the win at 49%. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.73-2.24 on expected goals, with 1-2 the single most likely scoreline at 8.2%.",
+   "thesis": "RB Leipzig are clear favourites, projected 0.52 goals better than Paderborn on the day, which prices the win at 49%. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.72-2.24 on expected goals, with 1-2 the single most likely scoreline at 8.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -22953,7 +22953,7 @@
      "side": "home",
      "label": "RB Leipzig defence",
      "detail": "solid (1.00x league average conceded)",
-     "delta_goals": -0.0
+     "delta_goals": -0.001
     },
     {
      "side": "home",
@@ -22964,13 +22964,13 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.137
     }
    ],
@@ -23033,7 +23033,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.309,
-  "pred_xg_away": 1.887,
+  "pred_xg_away": 1.886,
   "win_home_pct": 47.6,
   "draw_pct": 20.7,
   "win_away_pct": 31.7,
@@ -23047,12 +23047,12 @@
    [
     2,
     1,
-    7.57
+    7.58
    ],
    [
     2,
     2,
-    7.15
+    7.14
    ],
    [
     1,
@@ -23077,8 +23077,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23097,7 +23097,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.576
+     "delta_goals": 0.575
     },
     {
      "side": "away",
@@ -23109,7 +23109,7 @@
      "side": "away",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.157
+     "delta_goals": 0.156
     }
    ],
    "rating_snapshot": {
@@ -23166,7 +23166,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.373,
+  "pred_xg_home": 1.374,
   "pred_xg_away": 2.569,
   "win_home_pct": 18.4,
   "draw_pct": 18.8,
@@ -23207,12 +23207,12 @@
   "over_2_5_pct": 75.3,
   "btts_pct": 69.4,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.20 goals clear of Borussia M\u00f6nchengladbach, a 63% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.37-2.57 on expected goals, with 1-2 the single most likely scoreline at 8.8%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.19 goals clear of Borussia M\u00f6nchengladbach, a 63% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.37-2.57 on expected goals, with 1-2 the single most likely scoreline at 8.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23243,14 +23243,14 @@
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.406
+     "delta_goals": 0.405
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -23306,7 +23306,7 @@
   "pred_xg_home": 2.146,
   "pred_xg_away": 0.971,
   "win_home_pct": 63.6,
-  "draw_pct": 21.0,
+  "draw_pct": 21.1,
   "win_away_pct": 15.4,
   "xpts_home": 2.12,
   "xpts_away": 0.67,
@@ -23318,7 +23318,7 @@
    [
     2,
     0,
-    10.2
+    10.19
    ],
    [
     2,
@@ -23328,7 +23328,7 @@
    [
     1,
     1,
-    9.88
+    9.89
    ],
    [
     1,
@@ -23338,7 +23338,7 @@
    [
     3,
     0,
-    7.3
+    7.29
    ]
   ],
   "over_2_5_pct": 60.3,
@@ -23348,8 +23348,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23374,7 +23374,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -23443,7 +23443,7 @@
   "pred_xg_away": 2.066,
   "win_home_pct": 21.9,
   "draw_pct": 22.4,
-  "win_away_pct": 55.7,
+  "win_away_pct": 55.6,
   "xpts_home": 0.88,
   "xpts_away": 1.89,
   "most_likely_scoreline": [
@@ -23459,12 +23459,12 @@
    [
     1,
     2,
-    9.7
+    9.69
    ],
    [
     0,
     2,
-    7.8
+    7.79
    ],
    [
     0,
@@ -23484,8 +23484,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23587,7 +23587,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.059,
+  "pred_xg_home": 3.058,
   "pred_xg_away": 1.604,
   "win_home_pct": 66.5,
   "draw_pct": 16.2,
@@ -23622,37 +23622,37 @@
    [
     4,
     1,
-    5.53
+    5.52
    ]
   ],
   "over_2_5_pct": 84.4,
   "btts_pct": 76.5,
   "reasoning": {
-   "thesis": "RB Leipzig should win comfortably. The model has them 1.46 goals clear of VfB Stuttgart, a 66% win probability. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. VfB Stuttgart are converting 0.58 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 3.06-1.60 on expected goals, with 3-1 the single most likely scoreline at 7.2%.",
+   "thesis": "RB Leipzig should win comfortably. The model has them 1.45 goals clear of VfB Stuttgart, a 66% win probability. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. VfB Stuttgart are converting 0.58 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 3.06-1.60 on expected goals, with 3-1 the single most likely scoreline at 7.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.191
+     "delta_goals": 0.19
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.763
+     "delta_goals": 0.762
     },
     {
      "side": "away",
@@ -23724,10 +23724,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.528,
-  "pred_xg_away": 1.189,
-  "win_home_pct": 44.3,
+  "pred_xg_away": 1.19,
+  "win_home_pct": 44.2,
   "draw_pct": 27.0,
-  "win_away_pct": 28.7,
+  "win_away_pct": 28.8,
   "xpts_home": 1.6,
   "xpts_away": 1.13,
   "most_likely_scoreline": [
@@ -23738,12 +23738,12 @@
    [
     1,
     1,
-    12.86
+    12.85
    ],
    [
     1,
     0,
-    9.24
+    9.23
    ],
    [
     2,
@@ -23753,23 +23753,23 @@
    [
     2,
     0,
-    7.72
+    7.71
    ],
    [
     0,
     0,
-    7.46
+    7.45
    ]
   ],
   "over_2_5_pct": 51.1,
   "btts_pct": 55.3,
   "reasoning": {
-   "thesis": "1. FC K\u00f6ln are marginal favourites, worth about 0.34 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.53-1.19 on expected goals, with 1-1 the single most likely scoreline at 12.9%.",
+   "thesis": "1. FC K\u00f6ln are marginal favourites, worth about 0.34 goals of edge and a 44% win probability -- a lean, not a call. Projected 1.53-1.19 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23794,7 +23794,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -23859,7 +23859,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.737,
+  "pred_xg_home": 2.736,
   "pred_xg_away": 1.426,
   "win_home_pct": 64.7,
   "draw_pct": 17.7,
@@ -23874,7 +23874,7 @@
    [
     2,
     1,
-    8.31
+    8.32
    ],
    [
     3,
@@ -23904,8 +23904,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -23918,7 +23918,7 @@
      "side": "home",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.325
+     "delta_goals": 0.324
     },
     {
      "side": "home",
@@ -23943,7 +23943,7 @@
     "home_attack": 1.154,
     "home_defence": 1.081,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -24041,7 +24041,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -24091,7 +24091,7 @@
    "rating_snapshot": {
     "home_attack": 0.977,
     "home_defence": 1.023,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -24145,7 +24145,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.029,
+  "pred_xg_home": 2.028,
   "pred_xg_away": 1.58,
   "win_home_pct": 47.7,
   "draw_pct": 22.6,
@@ -24180,7 +24180,7 @@
    [
     3,
     1,
-    5.96
+    5.95
    ]
   ],
   "over_2_5_pct": 69.9,
@@ -24190,8 +24190,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -24210,7 +24210,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.506
+     "delta_goals": 0.505
     },
     {
      "side": "away",
@@ -24281,8 +24281,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.474,
-  "pred_xg_away": 1.533,
+  "pred_xg_home": 2.475,
+  "pred_xg_away": 1.534,
   "win_home_pct": 57.7,
   "draw_pct": 19.8,
   "win_away_pct": 22.5,
@@ -24301,7 +24301,7 @@
    [
     1,
     1,
-    7.39
+    7.38
    ],
    [
     3,
@@ -24322,12 +24322,12 @@
   "over_2_5_pct": 76.3,
   "btts_pct": 72.3,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.94 goals clear of Bayer Leverkusen, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Bayer Leverkusen are without Ben Seghir, which the model treats as a marginal cost given the cover behind them. Projected 2.47-1.53 on expected goals, with 2-1 the single most likely scoreline at 8.5%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.94 goals clear of Bayer Leverkusen, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Bayer Leverkusen are without Ben Seghir, which the model treats as a marginal cost given the cover behind them. Projected 2.48-1.53 on expected goals, with 2-1 the single most likely scoreline at 8.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -24340,7 +24340,7 @@
      "side": "home",
      "label": "Bayer Leverkusen defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.312
+     "delta_goals": -0.311
     },
     {
      "side": "home",
@@ -24375,7 +24375,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 1.316,
     "away_defence": 0.856,
     "league_base": 1.499,
@@ -24430,7 +24430,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.069,
-  "pred_xg_away": 0.79,
+  "pred_xg_away": 0.791,
   "win_home_pct": 66.4,
   "draw_pct": 21.0,
   "win_away_pct": 12.6,
@@ -24444,12 +24444,12 @@
    [
     2,
     0,
-    12.27
+    12.26
    ],
    [
     1,
     0,
-    11.19
+    11.18
    ],
    [
     1,
@@ -24459,12 +24459,12 @@
    [
     2,
     1,
-    9.69
+    9.7
    ],
    [
     3,
     0,
-    8.46
+    8.45
    ]
   ],
   "over_2_5_pct": 54.5,
@@ -24475,7 +24475,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -24494,7 +24494,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.516
+     "delta_goals": 0.515
     },
     {
      "side": "away",
@@ -24565,8 +24565,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.412,
-  "pred_xg_away": 1.614,
+  "pred_xg_home": 1.413,
+  "pred_xg_away": 1.613,
   "win_home_pct": 32.8,
   "draw_pct": 25.6,
   "win_away_pct": 41.6,
@@ -24590,40 +24590,40 @@
    [
     2,
     1,
-    7.8
+    7.81
    ],
    [
     0,
     1,
-    7.05
+    7.04
    ],
    [
     0,
     2,
-    6.32
+    6.31
    ]
   ],
-  "over_2_5_pct": 58.2,
+  "over_2_5_pct": 58.3,
   "btts_pct": 61.4,
   "reasoning": {
    "thesis": "Paderborn are marginal favourites, worth about 0.20 goals of edge and a 42% win probability -- a lean, not a call. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.41-1.61 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.065
     },
     {
@@ -24642,7 +24642,7 @@
      "side": "away",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.319
+     "delta_goals": 0.318
     }
    ],
    "rating_snapshot": {
@@ -24703,8 +24703,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.359,
-  "pred_xg_away": 1.481,
+  "pred_xg_home": 1.36,
+  "pred_xg_away": 1.482,
   "win_home_pct": 33.9,
   "draw_pct": 26.7,
   "win_away_pct": 39.4,
@@ -24748,8 +24748,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -24876,14 +24876,14 @@
    ]
   ],
   "over_2_5_pct": 72.8,
-  "btts_pct": 71.4,
+  "btts_pct": 71.3,
   "reasoning": {
    "thesis": "VfB Stuttgart are clear favourites, projected 0.59 goals better than Mainz 05 on the day, which prices the win at 51%. VfB Stuttgart are converting 0.58 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.19-1.60 on expected goals, with 2-1 the single most likely scoreline at 8.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -24902,7 +24902,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.545
+     "delta_goals": 0.544
     },
     {
      "side": "away",
@@ -24971,11 +24971,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.311,
+  "pred_xg_home": 1.312,
   "pred_xg_away": 1.176,
   "win_home_pct": 38.8,
   "draw_pct": 28.8,
-  "win_away_pct": 32.4,
+  "win_away_pct": 32.3,
   "xpts_home": 1.45,
   "xpts_away": 1.26,
   "most_likely_scoreline": [
@@ -24996,17 +24996,17 @@
    [
     0,
     0,
-    9.23
+    9.22
    ],
    [
     0,
     1,
-    8.87
+    8.86
    ],
    [
     2,
     1,
-    8.4
+    8.41
    ]
   ],
   "over_2_5_pct": 45.3,
@@ -25016,7 +25016,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -25024,7 +25024,7 @@
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -25107,7 +25107,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.19,
+  "pred_xg_home": 2.189,
   "pred_xg_away": 1.182,
   "win_home_pct": 59.6,
   "draw_pct": 21.3,
@@ -25152,8 +25152,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25166,19 +25166,19 @@
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.325
+     "delta_goals": 0.324
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.546
+     "delta_goals": 0.545
     },
     {
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -25189,7 +25189,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.664,
     "away_defence": 1.246,
     "league_base": 1.499,
@@ -25246,8 +25246,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.566,
-  "pred_xg_away": 1.822,
-  "win_home_pct": 32.7,
+  "pred_xg_away": 1.821,
+  "win_home_pct": 32.8,
   "draw_pct": 23.9,
   "win_away_pct": 43.4,
   "xpts_home": 1.22,
@@ -25260,7 +25260,7 @@
    [
     1,
     1,
-    10.32
+    10.33
    ],
    [
     1,
@@ -25286,12 +25286,12 @@
   "over_2_5_pct": 65.8,
   "btts_pct": 67.0,
   "reasoning": {
-   "thesis": "Augsburg are marginal favourites, worth about 0.26 goals of edge and a 43% win probability -- a lean, not a call. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.57-1.82 on expected goals, with 1-1 the single most likely scoreline at 10.3%.",
+   "thesis": "Augsburg are marginal favourites, worth about 0.25 goals of edge and a 43% win probability -- a lean, not a call. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.57-1.82 on expected goals, with 1-1 the single most likely scoreline at 10.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25379,8 +25379,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.211,
-  "pred_xg_away": 1.99,
+  "pred_xg_home": 2.21,
+  "pred_xg_away": 1.989,
   "win_home_pct": 43.7,
   "draw_pct": 21.0,
   "win_away_pct": 35.3,
@@ -25404,7 +25404,7 @@
    [
     1,
     1,
-    7.06
+    7.07
    ],
    [
     1,
@@ -25425,7 +25425,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25449,7 +25449,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -25460,7 +25460,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 1.405,
     "away_defence": 1.0,
@@ -25513,8 +25513,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.514,
-  "pred_xg_away": 1.533,
+  "pred_xg_home": 1.515,
+  "pred_xg_away": 1.534,
   "win_home_pct": 36.8,
   "draw_pct": 25.6,
   "win_away_pct": 37.6,
@@ -25528,7 +25528,7 @@
    [
     1,
     1,
-    11.81
+    11.8
    ],
    [
     1,
@@ -25551,15 +25551,15 @@
     6.4
    ]
   ],
-  "over_2_5_pct": 58.7,
+  "over_2_5_pct": 58.8,
   "btts_pct": 62.0,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.02 goals, and the most likely single outcome is a draw at 26%. Projected 1.51-1.53 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25589,7 +25589,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.094
     }
    ],
@@ -25692,8 +25692,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25731,7 +25731,7 @@
     "home_attack": 0.968,
     "home_defence": 1.025,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -25826,8 +25826,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -25846,7 +25846,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.468
+     "delta_goals": 0.467
     },
     {
      "side": "away",
@@ -25916,7 +25916,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 3.01,
-  "pred_xg_away": 0.895,
+  "pred_xg_away": 0.896,
   "win_home_pct": 79.2,
   "draw_pct": 13.2,
   "win_away_pct": 7.6,
@@ -25950,7 +25950,7 @@
    [
     4,
     0,
-    6.89
+    6.88
    ]
   ],
   "over_2_5_pct": 74.8,
@@ -25960,8 +25960,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26051,7 +26051,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.252,
   "pred_xg_away": 1.439,
-  "win_home_pct": 31.9,
+  "win_home_pct": 32.0,
   "draw_pct": 27.5,
   "win_away_pct": 40.6,
   "xpts_home": 1.23,
@@ -26064,7 +26064,7 @@
    [
     1,
     1,
-    13.09
+    13.08
    ],
    [
     0,
@@ -26077,24 +26077,24 @@
     8.79
    ],
    [
-    0,
-    0,
+    2,
+    1,
     7.65
    ],
    [
-    2,
-    1,
+    0,
+    0,
     7.65
    ]
   ],
   "over_2_5_pct": 50.4,
-  "btts_pct": 55.3,
+  "btts_pct": 55.4,
   "reasoning": {
    "thesis": "Freiburg are marginal favourites, worth about 0.19 goals of edge and a 41% win probability -- a lean, not a call. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.25-1.44 on expected goals, with 1-1 the single most likely scoreline at 13.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -26184,7 +26184,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.757,
-  "pred_xg_away": 2.502,
+  "pred_xg_away": 2.5,
   "win_home_pct": 26.4,
   "draw_pct": 19.8,
   "win_away_pct": 53.8,
@@ -26218,7 +26218,7 @@
    [
     2,
     3,
-    5.7
+    5.69
    ]
   ],
   "over_2_5_pct": 79.7,
@@ -26228,8 +26228,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26242,7 +26242,7 @@
      "side": "home",
      "label": "RB Leipzig defence",
      "detail": "solid (1.00x league average conceded)",
-     "delta_goals": -0.0
+     "delta_goals": -0.001
     },
     {
      "side": "home",
@@ -26253,19 +26253,19 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.395
+     "delta_goals": 0.394
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 1.405,
     "away_defence": 1.0,
     "league_base": 1.499,
@@ -26354,7 +26354,7 @@
    [
     1,
     0,
-    5.65
+    5.64
    ]
   ],
   "over_2_5_pct": 64.5,
@@ -26364,8 +26364,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26395,7 +26395,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.095
     }
    ],
@@ -26498,8 +26498,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26632,8 +26632,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26646,7 +26646,7 @@
      "side": "home",
      "label": "Bayern M\u00fcnchen defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.351
+     "delta_goals": -0.35
     },
     {
      "side": "home",
@@ -26664,14 +26664,14 @@
      "side": "away",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.196
+     "delta_goals": 0.195
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.07,
     "home_defence": 1.09,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -26721,7 +26721,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.154,
+  "pred_xg_home": 1.155,
   "pred_xg_away": 1.426,
   "win_home_pct": 29.6,
   "draw_pct": 28.0,
@@ -26736,12 +26736,12 @@
    [
     1,
     1,
-    13.36
+    13.35
    ],
    [
     0,
     1,
-    9.92
+    9.91
    ],
    [
     1,
@@ -26756,18 +26756,18 @@
    [
     1,
     0,
-    7.86
+    7.85
    ]
   ],
   "over_2_5_pct": 47.7,
   "btts_pct": 52.9,
   "reasoning": {
-   "thesis": "Borussia Dortmund are marginal favourites, worth about 0.27 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.15-1.43 on expected goals, with 1-1 the single most likely scoreline at 13.4%.",
+   "thesis": "Borussia Dortmund are marginal favourites, worth about 0.27 goals of edge and a 42% win probability -- a lean, not a call. Projected 1.16-1.43 on expected goals, with 1-1 the single most likely scoreline at 13.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26792,7 +26792,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -26858,7 +26858,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.407,
-  "pred_xg_away": 1.02,
+  "pred_xg_away": 1.021,
   "win_home_pct": 67.4,
   "draw_pct": 18.8,
   "win_away_pct": 13.8,
@@ -26882,7 +26882,7 @@
    [
     1,
     1,
-    8.54
+    8.55
    ],
    [
     3,
@@ -26892,7 +26892,7 @@
    [
     3,
     0,
-    7.55
+    7.54
    ]
   ],
   "over_2_5_pct": 66.5,
@@ -26902,8 +26902,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -26916,7 +26916,7 @@
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.357
+     "delta_goals": 0.356
     },
     {
      "side": "home",
@@ -26928,7 +26928,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -27038,8 +27038,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27173,7 +27173,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27186,7 +27186,7 @@
      "side": "home",
      "label": "1. FC K\u00f6ln defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.203
+     "delta_goals": -0.202
     },
     {
      "side": "home",
@@ -27208,7 +27208,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.961,
     "away_defence": 0.878,
@@ -27281,12 +27281,12 @@
    [
     1,
     1,
-    7.79
+    7.8
    ],
    [
     3,
     1,
-    6.77
+    6.76
    ],
    [
     2,
@@ -27296,7 +27296,7 @@
    [
     1,
     2,
-    5.7
+    5.71
    ]
   ],
   "over_2_5_pct": 75.1,
@@ -27306,8 +27306,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27326,7 +27326,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.589
+     "delta_goals": 0.588
     },
     {
      "side": "away",
@@ -27395,7 +27395,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.351,
+  "pred_xg_home": 2.35,
   "pred_xg_away": 1.437,
   "win_home_pct": 57.3,
   "draw_pct": 20.5,
@@ -27415,12 +27415,12 @@
    [
     1,
     1,
-    8.19
+    8.2
    ],
    [
     3,
     1,
-    7.05
+    7.04
    ],
    [
     2,
@@ -27440,8 +27440,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27454,13 +27454,13 @@
      "side": "home",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.279
+     "delta_goals": 0.278
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.586
+     "delta_goals": 0.585
     },
     {
      "side": "away",
@@ -27479,7 +27479,7 @@
     "home_attack": 0.991,
     "home_defence": 1.089,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -27532,7 +27532,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.093,
-  "pred_xg_away": 0.941,
+  "pred_xg_away": 0.942,
   "win_home_pct": 63.2,
   "draw_pct": 21.5,
   "win_away_pct": 15.3,
@@ -27546,7 +27546,7 @@
    [
     2,
     0,
-    10.54
+    10.53
    ],
    [
     1,
@@ -27561,7 +27561,7 @@
    [
     1,
     0,
-    9.4
+    9.39
    ],
    [
     3,
@@ -27569,15 +27569,15 @@
     7.35
    ]
   ],
-  "over_2_5_pct": 58.4,
-  "btts_pct": 54.1,
+  "over_2_5_pct": 58.5,
+  "btts_pct": 54.2,
   "reasoning": {
    "thesis": "Freiburg should win comfortably. The model has them 1.15 goals clear of Paderborn, a 63% win probability. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.09-0.94 on expected goals, with 2-0 the single most likely scoreline at 10.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27589,14 +27589,14 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.096
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.522
+     "delta_goals": 0.521
     },
     {
      "side": "away",
@@ -27666,11 +27666,11 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.054,
-  "pred_xg_away": 1.112,
+  "pred_xg_away": 1.113,
   "win_home_pct": 58.4,
   "draw_pct": 22.3,
   "win_away_pct": 19.3,
-  "xpts_home": 1.98,
+  "xpts_home": 1.97,
   "xpts_away": 0.8,
   "most_likely_scoreline": [
    1,
@@ -27710,8 +27710,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -27799,9 +27799,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.737,
+  "pred_xg_home": 2.736,
   "pred_xg_away": 1.293,
-  "win_home_pct": 67.4,
+  "win_home_pct": 67.3,
   "draw_pct": 17.3,
   "win_away_pct": 15.4,
   "xpts_home": 2.19,
@@ -27819,7 +27819,7 @@
    [
     3,
     1,
-    7.86
+    7.85
    ],
    [
     1,
@@ -27844,21 +27844,21 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "Werder Bremen defence",
      "detail": "solid (0.98x league average conceded)",
-     "delta_goals": -0.052
+     "delta_goals": -0.051
     },
     {
      "side": "home",
@@ -27876,7 +27876,7 @@
      "side": "away",
      "label": "RB Leipzig defence",
      "detail": "solid (1.00x league average conceded)",
-     "delta_goals": -0.0
+     "delta_goals": -0.001
     }
    ],
    "rating_snapshot": {
@@ -27934,7 +27934,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 3.301,
-  "pred_xg_away": 0.817,
+  "pred_xg_away": 0.818,
   "win_home_pct": 83.9,
   "draw_pct": 10.7,
   "win_away_pct": 5.4,
@@ -27958,7 +27958,7 @@
    [
     4,
     0,
-    8.06
+    8.05
    ],
    [
     3,
@@ -27978,8 +27978,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -28015,7 +28015,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.698,
     "away_defence": 1.146,
     "league_base": 1.499,
@@ -28068,7 +28068,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.135,
-  "pred_xg_away": 2.458,
+  "pred_xg_away": 2.457,
   "win_home_pct": 15.3,
   "draw_pct": 18.9,
   "win_away_pct": 65.8,
@@ -28082,7 +28082,7 @@
    [
     1,
     2,
-    9.43
+    9.44
    ],
    [
     0,
@@ -28092,7 +28092,7 @@
    [
     1,
     1,
-    8.22
+    8.23
    ],
    [
     1,
@@ -28112,15 +28112,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -28248,7 +28248,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -28256,7 +28256,7 @@
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -28286,7 +28286,7 @@
    "rating_snapshot": {
     "home_attack": 0.904,
     "home_defence": 0.797,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -28340,12 +28340,12 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.091,
-  "pred_xg_away": 1.408,
+  "pred_xg_away": 1.409,
   "win_home_pct": 52.6,
   "draw_pct": 22.3,
   "win_away_pct": 25.1,
   "xpts_home": 1.8,
-  "xpts_away": 0.97,
+  "xpts_away": 0.98,
   "most_likely_scoreline": [
    1,
    1
@@ -28364,7 +28364,7 @@
    [
     2,
     0,
-    6.61
+    6.6
    ],
    [
     2,
@@ -28374,18 +28374,18 @@
    [
     3,
     1,
-    6.49
+    6.48
    ]
   ],
   "over_2_5_pct": 67.9,
-  "btts_pct": 66.8,
+  "btts_pct": 66.9,
   "reasoning": {
    "thesis": "1. FC K\u00f6ln are clear favourites, projected 0.68 goals better than VfB Stuttgart on the day, which prices the win at 53%. VfB Stuttgart are converting 0.58 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.09-1.41 on expected goals, with 1-1 the single most likely scoreline at 9.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -28518,8 +28518,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -28607,7 +28607,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.84,
+  "pred_xg_home": 2.839,
   "pred_xg_away": 1.481,
   "win_home_pct": 65.3,
   "draw_pct": 17.2,
@@ -28652,8 +28652,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -28672,7 +28672,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.708
+     "delta_goals": 0.707
     },
     {
      "side": "away",
@@ -28741,7 +28741,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.277,
+  "pred_xg_home": 1.278,
   "pred_xg_away": 1.752,
   "win_home_pct": 27.2,
   "draw_pct": 25.0,
@@ -28782,11 +28782,11 @@
   "over_2_5_pct": 58.3,
   "btts_pct": 60.4,
   "reasoning": {
-   "thesis": "Freiburg are clear favourites, projected 0.48 goals better than Borussia M\u00f6nchengladbach on the day, which prices the win at 48%. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.28-1.75 on expected goals, with 1-1 the single most likely scoreline at 11.6%.",
+   "thesis": "Freiburg are clear favourites, projected 0.47 goals better than Borussia M\u00f6nchengladbach on the day, which prices the win at 48%. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.28-1.75 on expected goals, with 1-1 the single most likely scoreline at 11.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -28800,7 +28800,7 @@
      "side": "home",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.361
+     "delta_goals": -0.36
     },
     {
      "side": "home",
@@ -28818,12 +28818,12 @@
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.277
+     "delta_goals": 0.276
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.984,
     "away_defence": 0.727,
     "league_base": 1.499,
@@ -28879,7 +28879,7 @@
   "season": "2026-27",
   "pred_xg_home": 1.976,
   "pred_xg_away": 1.501,
-  "win_home_pct": 48.2,
+  "win_home_pct": 48.1,
   "draw_pct": 23.1,
   "win_away_pct": 28.8,
   "xpts_home": 1.68,
@@ -28922,8 +28922,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -28954,7 +28954,7 @@
      "side": "away",
      "label": "Eintracht Frankfurt defence",
      "detail": "solid (1.02x league average conceded)",
-     "delta_goals": 0.037
+     "delta_goals": 0.036
     }
    ],
    "rating_snapshot": {
@@ -29012,7 +29012,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.736,
-  "pred_xg_away": 1.14,
+  "pred_xg_away": 1.141,
   "win_home_pct": 50.5,
   "draw_pct": 25.3,
   "win_away_pct": 24.2,
@@ -29036,7 +29036,7 @@
    [
     1,
     0,
-    8.99
+    8.98
    ],
    [
     2,
@@ -29049,15 +29049,15 @@
     6.43
    ]
   ],
-  "over_2_5_pct": 54.8,
+  "over_2_5_pct": 54.9,
   "btts_pct": 56.8,
   "reasoning": {
-   "thesis": "Schalke 04 are clear favourites, projected 0.60 goals better than Union Berlin on the day, which prices the win at 50%. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.74-1.14 on expected goals, with 1-1 the single most likely scoreline at 11.9%.",
+   "thesis": "Schalke 04 are clear favourites, projected 0.59 goals better than Union Berlin on the day, which prices the win at 50%. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.74-1.14 on expected goals, with 1-1 the single most likely scoreline at 11.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -29082,7 +29082,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -29192,7 +29192,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -29230,7 +29230,7 @@
    "rating_snapshot": {
     "home_attack": 1.07,
     "home_defence": 1.09,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -29282,8 +29282,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.448,
-  "pred_xg_away": 2.218,
-  "win_home_pct": 24.1,
+  "pred_xg_away": 2.217,
+  "win_home_pct": 24.2,
   "draw_pct": 21.4,
   "win_away_pct": 54.4,
   "xpts_home": 0.94,
@@ -29326,8 +29326,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -29351,7 +29351,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -29440,7 +29440,7 @@
    [
     3,
     0,
-    7.0
+    6.99
    ],
    [
     2,
@@ -29460,8 +29460,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -29497,7 +29497,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.991,
     "away_defence": 1.089,
     "league_base": 1.499,
@@ -29550,7 +29550,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.375,
-  "pred_xg_away": 1.442,
+  "pred_xg_away": 1.443,
   "win_home_pct": 35.0,
   "draw_pct": 26.9,
   "win_away_pct": 38.1,
@@ -29564,7 +29564,7 @@
    [
     1,
     1,
-    12.7
+    12.69
    ],
    [
     1,
@@ -29584,7 +29584,7 @@
    [
     1,
     0,
-    7.38
+    7.37
    ]
   ],
   "over_2_5_pct": 53.5,
@@ -29594,8 +29594,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -29620,12 +29620,12 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.088
     }
    ],
@@ -29685,8 +29685,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.268,
-  "pred_xg_away": 1.139,
+  "pred_xg_home": 2.267,
+  "pred_xg_away": 1.14,
   "win_home_pct": 62.1,
   "draw_pct": 20.5,
   "win_away_pct": 17.4,
@@ -29730,8 +29730,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -29820,7 +29820,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.967,
-  "pred_xg_away": 1.278,
+  "pred_xg_away": 1.279,
   "win_home_pct": 52.7,
   "draw_pct": 23.3,
   "win_away_pct": 24.0,
@@ -29844,12 +29844,12 @@
    [
     2,
     0,
-    7.54
+    7.53
    ],
    [
     1,
     0,
-    6.97
+    6.96
    ],
    [
     3,
@@ -29864,15 +29864,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -30001,7 +30001,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -30013,7 +30013,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.108
     },
     {
@@ -30036,7 +30036,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.864,
     "away_defence": 1.065,
@@ -30089,7 +30089,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.317,
+  "pred_xg_home": 2.316,
   "pred_xg_away": 1.349,
   "win_home_pct": 58.5,
   "draw_pct": 20.6,
@@ -30109,7 +30109,7 @@
    [
     1,
     1,
-    8.56
+    8.57
    ],
    [
     3,
@@ -30134,8 +30134,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -30148,13 +30148,13 @@
      "side": "home",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.275
+     "delta_goals": 0.274
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.578
+     "delta_goals": 0.577
     },
     {
      "side": "away",
@@ -30173,7 +30173,7 @@
     "home_attack": 0.977,
     "home_defence": 1.023,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -30225,7 +30225,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.402,
+  "pred_xg_home": 2.401,
   "pred_xg_away": 1.972,
   "win_home_pct": 47.8,
   "draw_pct": 20.2,
@@ -30250,7 +30250,7 @@
    [
     1,
     1,
-    6.39
+    6.4
    ],
    [
     1,
@@ -30270,14 +30270,14 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -30290,7 +30290,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.599
+     "delta_goals": 0.598
     },
     {
      "side": "away",
@@ -30359,11 +30359,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.036,
-  "pred_xg_away": 2.696,
+  "pred_xg_home": 1.037,
+  "pred_xg_away": 2.695,
   "win_home_pct": 11.6,
   "draw_pct": 16.4,
-  "win_away_pct": 72.0,
+  "win_away_pct": 71.9,
   "xpts_home": 0.51,
   "xpts_away": 2.32,
   "most_likely_scoreline": [
@@ -30398,27 +30398,27 @@
    ]
   ],
   "over_2_5_pct": 72.0,
-  "btts_pct": 60.6,
+  "btts_pct": 60.7,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.66 goals clear of Union Berlin, a 72% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.04-2.70 on expected goals, with 1-2 the single most likely scoreline at 9.0%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.66 goals clear of Union Berlin, a 72% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.04-2.69 on expected goals, with 1-2 the single most likely scoreline at 9.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
      "label": "Bayern M\u00fcnchen defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.218
+     "delta_goals": -0.217
     },
     {
      "side": "home",
@@ -30443,7 +30443,7 @@
     "home_attack": 0.664,
     "home_defence": 1.246,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -30497,7 +30497,7 @@
   "season": "2026-27",
   "pred_xg_home": 2.019,
   "pred_xg_away": 0.955,
-  "win_home_pct": 61.4,
+  "win_home_pct": 61.3,
   "draw_pct": 22.3,
   "win_away_pct": 16.4,
   "xpts_home": 2.06,
@@ -30515,7 +30515,7 @@
    [
     2,
     0,
-    10.42
+    10.41
    ],
    [
     2,
@@ -30525,7 +30525,7 @@
    [
     1,
     0,
-    9.62
+    9.61
    ],
    [
     3,
@@ -30534,14 +30534,14 @@
    ]
   ],
   "over_2_5_pct": 57.1,
-  "btts_pct": 54.0,
+  "btts_pct": 54.1,
   "reasoning": {
    "thesis": "1. FC K\u00f6ln should win comfortably. The model has them 1.06 goals clear of Hamburger SV, a 61% win probability. Projected 2.02-0.95 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -30634,7 +30634,7 @@
   "win_home_pct": 56.1,
   "draw_pct": 21.2,
   "win_away_pct": 22.7,
-  "xpts_home": 1.9,
+  "xpts_home": 1.89,
   "xpts_away": 0.89,
   "most_likely_scoreline": [
    2,
@@ -30649,7 +30649,7 @@
    [
     1,
     1,
-    8.78
+    8.79
    ],
    [
     3,
@@ -30674,8 +30674,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -30764,7 +30764,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.014,
-  "pred_xg_away": 1.054,
+  "pred_xg_away": 1.055,
   "win_home_pct": 58.9,
   "draw_pct": 22.6,
   "win_away_pct": 18.5,
@@ -30778,7 +30778,7 @@
    [
     1,
     1,
-    10.57
+    10.58
    ],
    [
     2,
@@ -30809,7 +30809,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -30897,7 +30897,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.012,
+  "pred_xg_home": 1.013,
   "pred_xg_away": 1.69,
   "win_home_pct": 21.8,
   "draw_pct": 25.8,
@@ -30932,17 +30932,17 @@
    [
     0,
     0,
-    7.52
+    7.51
    ]
   ],
   "over_2_5_pct": 50.7,
-  "btts_pct": 52.7,
+  "btts_pct": 52.8,
   "reasoning": {
    "thesis": "Freiburg are clear favourites, projected 0.68 goals better than Schalke 04 on the day, which prices the win at 52%. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.01-1.69 on expected goals, with 1-1 the single most likely scoreline at 12.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -31076,8 +31076,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31113,7 +31113,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 1.154,
     "away_defence": 1.081,
     "league_base": 1.499,
@@ -31165,11 +31165,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.466,
-  "pred_xg_away": 1.084,
-  "win_home_pct": 67.1,
+  "pred_xg_home": 2.465,
+  "pred_xg_away": 1.085,
+  "win_home_pct": 67.0,
   "draw_pct": 18.6,
-  "win_away_pct": 14.3,
+  "win_away_pct": 14.4,
   "xpts_home": 2.2,
   "xpts_away": 0.62,
   "most_likely_scoreline": [
@@ -31190,7 +31190,7 @@
    [
     1,
     1,
-    8.22
+    8.23
    ],
    [
     3,
@@ -31200,18 +31200,18 @@
    [
     3,
     0,
-    7.18
+    7.17
    ]
   ],
   "over_2_5_pct": 68.8,
   "btts_pct": 61.1,
   "reasoning": {
-   "thesis": "Elversberg should win comfortably. The model has them 1.38 goals clear of Union Berlin, a 67% win probability. Elversberg are creating +0.68 xG per game more than they concede over their last 6, the profile of a side controlling matches. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.47-1.08 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
+   "thesis": "Elversberg should win comfortably. The model has them 1.38 goals clear of Union Berlin, a 67% win probability. Elversberg are creating +0.68 xG per game more than they concede over their last 6, the profile of a side controlling matches. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.46-1.08 on expected goals, with 2-1 the single most likely scoreline at 9.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31224,19 +31224,19 @@
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.366
+     "delta_goals": 0.365
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.615
+     "delta_goals": 0.614
     },
     {
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -31346,8 +31346,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31359,7 +31359,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.104
     },
     {
@@ -31436,7 +31436,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.373,
-  "pred_xg_away": 1.321,
+  "pred_xg_away": 1.322,
   "win_home_pct": 37.4,
   "draw_pct": 27.6,
   "win_away_pct": 35.0,
@@ -31450,7 +31450,7 @@
    [
     1,
     1,
-    13.14
+    13.13
    ],
    [
     2,
@@ -31460,7 +31460,7 @@
    [
     1,
     0,
-    8.41
+    8.4
    ],
    [
     1,
@@ -31480,8 +31480,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31506,7 +31506,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -31572,7 +31572,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.931,
-  "pred_xg_away": 2.159,
+  "pred_xg_away": 2.158,
   "win_home_pct": 35.0,
   "draw_pct": 21.3,
   "win_away_pct": 43.7,
@@ -31591,7 +31591,7 @@
    [
     1,
     1,
-    7.47
+    7.48
    ],
    [
     2,
@@ -31616,8 +31616,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31641,14 +31641,14 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "away",
      "label": "Eintracht Frankfurt defence",
      "detail": "solid (1.02x league average conceded)",
-     "delta_goals": 0.053
+     "delta_goals": 0.052
     }
    ],
    "rating_snapshot": {
@@ -31709,7 +31709,7 @@
   "pred_xg_away": 1.71,
   "win_home_pct": 34.2,
   "draw_pct": 24.6,
-  "win_away_pct": 41.3,
+  "win_away_pct": 41.2,
   "xpts_home": 1.27,
   "xpts_away": 1.48,
   "most_likely_scoreline": [
@@ -31750,8 +31750,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -31770,7 +31770,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.385
+     "delta_goals": 0.384
     },
     {
      "side": "away",
@@ -31787,7 +31787,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.961,
     "away_defence": 0.878,
     "league_base": 1.499,
@@ -31841,7 +31841,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.368,
+  "pred_xg_home": 1.369,
   "pred_xg_away": 1.748,
   "win_home_pct": 29.4,
   "draw_pct": 24.8,
@@ -31856,7 +31856,7 @@
    [
     1,
     1,
-    11.36
+    11.35
    ],
    [
     1,
@@ -31882,11 +31882,11 @@
   "over_2_5_pct": 60.2,
   "btts_pct": 62.3,
   "reasoning": {
-   "thesis": "Hoffenheim are marginal favourites, worth about 0.38 goals of edge and a 46% win probability -- a lean, not a call. Projected 1.37-1.75 on expected goals, with 1-1 the single most likely scoreline at 11.4%.",
+   "thesis": "Hoffenheim are marginal favourites, worth about 0.38 goals of edge and a 46% win probability -- a lean, not a call. Projected 1.37-1.75 on expected goals, with 1-1 the single most likely scoreline at 11.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -31924,7 +31924,7 @@
    "rating_snapshot": {
     "home_attack": 0.726,
     "home_defence": 1.053,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -32000,7 +32000,7 @@
    [
     2,
     0,
-    7.02
+    7.01
    ],
    [
     1,
@@ -32020,8 +32020,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32040,7 +32040,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.67
+     "delta_goals": 0.669
     },
     {
      "side": "away",
@@ -32110,7 +32110,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.966,
-  "pred_xg_away": 1.273,
+  "pred_xg_away": 1.274,
   "win_home_pct": 52.8,
   "draw_pct": 23.3,
   "win_away_pct": 23.9,
@@ -32154,8 +32154,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32248,7 +32248,7 @@
   "win_home_pct": 57.0,
   "draw_pct": 19.6,
   "win_away_pct": 23.4,
-  "xpts_home": 1.91,
+  "xpts_home": 1.9,
   "xpts_away": 0.9,
   "most_likely_scoreline": [
    2,
@@ -32288,8 +32288,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32308,7 +32308,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.626
+     "delta_goals": 0.625
     },
     {
      "side": "away",
@@ -32378,8 +32378,8 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.248,
-  "pred_xg_away": 0.793,
-  "win_home_pct": 69.8,
+  "pred_xg_away": 0.794,
+  "win_home_pct": 69.7,
   "draw_pct": 19.2,
   "win_away_pct": 11.1,
   "xpts_home": 2.28,
@@ -32397,7 +32397,7 @@
    [
     1,
     0,
-    10.14
+    10.13
    ],
    [
     2,
@@ -32412,25 +32412,25 @@
    [
     3,
     0,
-    9.05
+    9.04
    ]
   ],
   "over_2_5_pct": 58.6,
   "btts_pct": 49.6,
   "reasoning": {
-   "thesis": "Borussia Dortmund should win comfortably. The model has them 1.46 goals clear of Union Berlin, a 70% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.25-0.79 on expected goals, with 2-0 the single most likely scoreline at 12.1%.",
+   "thesis": "Borussia Dortmund should win comfortably. The model has them 1.45 goals clear of Union Berlin, a 70% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.25-0.79 on expected goals, with 2-0 the single most likely scoreline at 12.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -32448,7 +32448,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -32545,7 +32545,7 @@
    [
     1,
     0,
-    6.7
+    6.69
    ],
    [
     2,
@@ -32561,7 +32561,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32649,7 +32649,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.626,
+  "pred_xg_home": 2.625,
   "pred_xg_away": 1.246,
   "win_home_pct": 66.4,
   "draw_pct": 17.9,
@@ -32664,7 +32664,7 @@
    [
     2,
     1,
-    8.94
+    8.95
    ],
    [
     3,
@@ -32687,15 +32687,15 @@
     6.28
    ]
   ],
-  "over_2_5_pct": 74.3,
+  "over_2_5_pct": 74.2,
   "btts_pct": 66.6,
   "reasoning": {
-   "thesis": "Hoffenheim should win comfortably. The model has them 1.38 goals clear of Borussia M\u00f6nchengladbach, a 66% win probability. Projected 2.63-1.25 on expected goals, with 2-1 the single most likely scoreline at 8.9%.",
+   "thesis": "Hoffenheim should win comfortably. The model has them 1.38 goals clear of Borussia M\u00f6nchengladbach, a 66% win probability. Projected 2.62-1.25 on expected goals, with 2-1 the single most likely scoreline at 8.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32714,7 +32714,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.655
+     "delta_goals": 0.654
     },
     {
      "side": "away",
@@ -32730,10 +32730,10 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -32830,8 +32830,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32949,7 +32949,7 @@
    [
     1,
     0,
-    7.12
+    7.11
    ],
    [
     2,
@@ -32964,8 +32964,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -32995,7 +32995,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.084
     }
    ],
@@ -33098,14 +33098,14 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -33137,7 +33137,7 @@
     "home_attack": 1.405,
     "home_defence": 1.0,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -33202,7 +33202,7 @@
    [
     2,
     1,
-    9.67
+    9.66
    ],
    [
     1,
@@ -33232,8 +33232,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -33341,7 +33341,7 @@
    [
     1,
     1,
-    7.62
+    7.63
    ],
    [
     3,
@@ -33366,7 +33366,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -33386,7 +33386,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.619
+     "delta_goals": 0.618
     },
     {
      "side": "away",
@@ -33404,7 +33404,7 @@
    "rating_snapshot": {
     "home_attack": 1.316,
     "home_defence": 0.856,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -33455,10 +33455,10 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.094,
+  "pred_xg_home": 2.095,
   "pred_xg_away": 1.153,
   "win_home_pct": 58.3,
-  "draw_pct": 22.1,
+  "draw_pct": 22.0,
   "win_away_pct": 19.6,
   "xpts_home": 1.97,
   "xpts_away": 0.81,
@@ -33470,7 +33470,7 @@
    [
     1,
     1,
-    10.06
+    10.05
    ],
    [
     2,
@@ -33480,27 +33480,27 @@
    [
     2,
     0,
-    8.53
+    8.52
    ],
    [
     1,
     0,
-    7.48
+    7.47
    ],
    [
     3,
     1,
-    6.86
+    6.87
    ]
   ],
   "over_2_5_pct": 63.0,
   "btts_pct": 60.7,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.94 goals clear of Freiburg, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.09-1.15 on expected goals, with 1-1 the single most likely scoreline at 10.1%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.94 goals clear of Freiburg, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.10-1.15 on expected goals, with 1-1 the single most likely scoreline at 10.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -33537,7 +33537,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.984,
     "away_defence": 0.727,
     "league_base": 1.499,
@@ -33604,7 +33604,7 @@
    [
     1,
     1,
-    8.56
+    8.57
    ],
    [
     2,
@@ -33614,7 +33614,7 @@
    [
     1,
     2,
-    7.61
+    7.62
    ],
    [
     2,
@@ -33627,15 +33627,15 @@
     4.89
    ]
   ],
-  "over_2_5_pct": 73.5,
+  "over_2_5_pct": 73.4,
   "btts_pct": 73.2,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.01 goals, and the most likely single outcome is a draw at 22%. VfB Stuttgart are converting 0.58 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.92-1.91 on expected goals, with 1-1 the single most likely scoreline at 8.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -33654,7 +33654,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.478
+     "delta_goals": 0.477
     },
     {
      "side": "away",
@@ -33671,7 +33671,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 1.07,
     "away_defence": 1.09,
     "league_base": 1.499,
@@ -33726,10 +33726,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.54,
-  "pred_xg_away": 1.388,
+  "pred_xg_away": 1.389,
   "win_home_pct": 40.3,
   "draw_pct": 26.2,
-  "win_away_pct": 33.5,
+  "win_away_pct": 33.6,
   "xpts_home": 1.47,
   "xpts_away": 1.27,
   "most_likely_scoreline": [
@@ -33755,23 +33755,23 @@
    [
     1,
     0,
-    7.43
+    7.42
    ],
    [
     0,
     1,
-    6.62
+    6.61
    ]
   ],
-  "over_2_5_pct": 56.0,
+  "over_2_5_pct": 56.1,
   "btts_pct": 59.8,
   "reasoning": {
    "thesis": "Eintracht Frankfurt are marginal favourites, worth about 0.15 goals of edge and a 40% win probability -- a lean, not a call. Projected 1.54-1.39 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -33796,7 +33796,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -33861,11 +33861,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.979,
+  "pred_xg_home": 1.978,
   "pred_xg_away": 2.294,
   "win_home_pct": 33.8,
   "draw_pct": 20.7,
-  "win_away_pct": 45.5,
+  "win_away_pct": 45.6,
   "xpts_home": 1.22,
   "xpts_away": 1.57,
   "most_likely_scoreline": [
@@ -33902,12 +33902,12 @@
   "over_2_5_pct": 79.9,
   "btts_pct": 77.9,
   "reasoning": {
-   "thesis": "RB Leipzig are marginal favourites, worth about 0.31 goals of edge and a 46% win probability -- a lean, not a call. Elversberg are creating +0.68 xG per game more than they concede over their last 6, the profile of a side controlling matches. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.98-2.29 on expected goals, with 1-2 the single most likely scoreline at 7.3%.",
+   "thesis": "RB Leipzig are marginal favourites, worth about 0.32 goals of edge and a 46% win probability -- a lean, not a call. Elversberg are creating +0.68 xG per game more than they concede over their last 6, the profile of a side controlling matches. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.98-2.29 on expected goals, with 1-2 the single most likely scoreline at 7.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -33931,7 +33931,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -34025,23 +34025,23 @@
    [
     1,
     0,
-    7.62
+    7.61
    ],
    [
     0,
     1,
-    6.64
+    6.63
    ]
   ],
-  "over_2_5_pct": 55.5,
+  "over_2_5_pct": 55.6,
   "btts_pct": 59.3,
   "reasoning": {
    "thesis": "Hamburger SV are marginal favourites, worth about 0.18 goals of edge and a 41% win probability -- a lean, not a call. Projected 1.54-1.36 on expected goals, with 1-1 the single most likely scoreline at 12.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -34053,7 +34053,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.071
     },
     {
@@ -34129,13 +34129,13 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.223,
-  "pred_xg_away": 1.649,
+  "pred_xg_home": 1.224,
+  "pred_xg_away": 1.65,
   "win_home_pct": 27.6,
   "draw_pct": 25.9,
   "win_away_pct": 46.5,
   "xpts_home": 1.09,
-  "xpts_away": 1.66,
+  "xpts_away": 1.65,
   "most_likely_scoreline": [
    1,
    1
@@ -34154,7 +34154,7 @@
    [
     0,
     1,
-    8.52
+    8.51
    ],
    [
     0,
@@ -34174,8 +34174,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -34264,10 +34264,10 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.433,
-  "pred_xg_away": 2.156,
+  "pred_xg_away": 2.155,
   "win_home_pct": 24.7,
   "draw_pct": 21.9,
-  "win_away_pct": 53.5,
+  "win_away_pct": 53.4,
   "xpts_home": 0.96,
   "xpts_away": 1.82,
   "most_likely_scoreline": [
@@ -34283,7 +34283,7 @@
    [
     1,
     1,
-    9.14
+    9.15
    ],
    [
     1,
@@ -34304,19 +34304,19 @@
   "over_2_5_pct": 69.5,
   "btts_pct": 67.9,
   "reasoning": {
-   "thesis": "Augsburg are clear favourites, projected 0.72 goals better than Union Berlin on the day, which prices the win at 54%. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.43-2.16 on expected goals, with 1-2 the single most likely scoreline at 9.2%.",
+   "thesis": "Augsburg are clear favourites, projected 0.72 goals better than Union Berlin on the day, which prices the win at 53%. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.43-2.15 on expected goals, with 1-2 the single most likely scoreline at 9.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -34340,7 +34340,7 @@
      "side": "away",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.426
+     "delta_goals": 0.425
     }
    ],
    "rating_snapshot": {
@@ -34444,8 +34444,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -34533,7 +34533,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.39,
+  "pred_xg_home": 2.389,
   "pred_xg_away": 0.874,
   "win_home_pct": 70.4,
   "draw_pct": 18.2,
@@ -34548,12 +34548,12 @@
    [
     2,
     0,
-    10.93
+    10.92
    ],
    [
     2,
     1,
-    9.54
+    9.55
    ],
    [
     3,
@@ -34563,7 +34563,7 @@
    [
     1,
     0,
-    8.58
+    8.57
    ],
    [
     1,
@@ -34574,12 +34574,12 @@
   "over_2_5_pct": 63.3,
   "btts_pct": 53.5,
   "reasoning": {
-   "thesis": "1. FC K\u00f6ln should win comfortably. The model has them 1.52 goals clear of Union Berlin, a 70% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.39-0.87 on expected goals, with 2-0 the single most likely scoreline at 10.9%.",
+   "thesis": "1. FC K\u00f6ln should win comfortably. The model has them 1.51 goals clear of Union Berlin, a 70% win probability. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.39-0.87 on expected goals, with 2-0 the single most likely scoreline at 10.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -34598,19 +34598,19 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.596
+     "delta_goals": 0.595
     },
     {
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
      "label": "1. FC K\u00f6ln defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.122
+     "delta_goals": -0.121
     }
    ],
    "rating_snapshot": {
@@ -34684,12 +34684,12 @@
    [
     1,
     1,
-    11.34
+    11.33
    ],
    [
     1,
     2,
-    9.13
+    9.12
    ],
    [
     2,
@@ -34699,7 +34699,7 @@
    [
     0,
     1,
-    6.76
+    6.75
    ],
    [
     0,
@@ -34714,15 +34714,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -34753,7 +34753,7 @@
     "home_attack": 0.904,
     "home_defence": 0.797,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -34806,7 +34806,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.124,
-  "pred_xg_away": 1.257,
+  "pred_xg_away": 1.258,
   "win_home_pct": 56.6,
   "draw_pct": 22.0,
   "win_away_pct": 21.4,
@@ -34840,7 +34840,7 @@
    [
     1,
     0,
-    6.58
+    6.57
    ]
   ],
   "over_2_5_pct": 65.7,
@@ -34851,7 +34851,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -34882,7 +34882,7 @@
      "side": "away",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.473
+     "delta_goals": -0.472
     }
    ],
    "rating_snapshot": {
@@ -34977,15 +34977,15 @@
     6.51
    ]
   ],
-  "over_2_5_pct": 57.9,
+  "over_2_5_pct": 58.0,
   "btts_pct": 61.3,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.04 goals, and the most likely single outcome is a draw at 26%. Projected 1.49-1.53 on expected goals, with 1-1 the single most likely scoreline at 11.9%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35119,7 +35119,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35138,7 +35138,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.538
+     "delta_goals": 0.537
     },
     {
      "side": "away",
@@ -35154,7 +35154,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.863,
     "away_defence": 0.976,
@@ -35252,8 +35252,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35272,7 +35272,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.53
+     "delta_goals": 0.529
     },
     {
      "side": "away",
@@ -35341,7 +35341,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.049,
+  "pred_xg_home": 2.048,
   "pred_xg_away": 1.405,
   "win_home_pct": 51.8,
   "draw_pct": 22.6,
@@ -35361,7 +35361,7 @@
    [
     2,
     1,
-    9.33
+    9.32
    ],
    [
     2,
@@ -35379,15 +35379,15 @@
     6.4
    ]
   ],
-  "over_2_5_pct": 67.1,
+  "over_2_5_pct": 67.0,
   "btts_pct": 66.4,
   "reasoning": {
    "thesis": "Paderborn are clear favourites, projected 0.64 goals better than Borussia M\u00f6nchengladbach on the day, which prices the win at 52%. Projected 2.05-1.41 on expected goals, with 1-1 the single most likely scoreline at 9.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35406,7 +35406,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.511
+     "delta_goals": 0.51
     },
     {
      "side": "away",
@@ -35417,7 +35417,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.086
     }
    ],
@@ -35425,7 +35425,7 @@
     "home_attack": 0.864,
     "home_defence": 1.065,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -35477,7 +35477,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.214,
+  "pred_xg_home": 3.213,
   "pred_xg_away": 1.046,
   "win_home_pct": 79.0,
   "draw_pct": 12.7,
@@ -35502,7 +35502,7 @@
    [
     2,
     1,
-    7.63
+    7.64
    ],
    [
     2,
@@ -35522,21 +35522,21 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "Schalke 04 defence",
      "detail": "leaky (1.15x league average conceded)",
-     "delta_goals": 0.307
+     "delta_goals": 0.306
     },
     {
      "side": "home",
@@ -35656,8 +35656,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35745,8 +35745,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.304,
-  "pred_xg_away": 2.277,
+  "pred_xg_home": 2.303,
+  "pred_xg_away": 2.276,
   "win_home_pct": 40.5,
   "draw_pct": 20.0,
   "win_away_pct": 39.5,
@@ -35765,7 +35765,7 @@
    [
     2,
     1,
-    6.19
+    6.2
    ],
    [
     1,
@@ -35784,14 +35784,14 @@
    ]
   ],
   "over_2_5_pct": 83.5,
-  "btts_pct": 81.2,
+  "btts_pct": 81.1,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.03 goals, and the most likely single outcome is a draw at 20%. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.30-2.28 on expected goals, with 2-2 the single most likely scoreline at 7.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -35815,7 +35815,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -35880,7 +35880,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.307,
-  "pred_xg_away": 1.232,
+  "pred_xg_away": 1.233,
   "win_home_pct": 60.8,
   "draw_pct": 20.4,
   "win_away_pct": 18.7,
@@ -35904,7 +35904,7 @@
    [
     2,
     0,
-    7.73
+    7.72
    ],
    [
     3,
@@ -35924,8 +35924,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36058,8 +36058,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36078,7 +36078,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.735
+     "delta_goals": 0.734
     },
     {
      "side": "away",
@@ -36095,7 +36095,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.977,
     "away_defence": 1.023,
     "league_base": 1.499,
@@ -36172,7 +36172,7 @@
    [
     2,
     0,
-    7.4
+    7.39
    ],
    [
     1,
@@ -36192,8 +36192,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36229,7 +36229,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.726,
     "away_defence": 1.053,
     "league_base": 1.499,
@@ -36284,7 +36284,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.058,
-  "pred_xg_away": 1.327,
+  "pred_xg_away": 1.328,
   "win_home_pct": 53.6,
   "draw_pct": 22.6,
   "win_away_pct": 23.8,
@@ -36328,8 +36328,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36341,7 +36341,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.094
     },
     {
@@ -36418,7 +36418,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.577,
-  "pred_xg_away": 1.475,
+  "pred_xg_away": 1.476,
   "win_home_pct": 39.4,
   "draw_pct": 25.6,
   "win_away_pct": 35.0,
@@ -36452,18 +36452,18 @@
    [
     2,
     2,
-    6.39
+    6.4
    ]
   ],
-  "over_2_5_pct": 58.8,
+  "over_2_5_pct": 58.9,
   "btts_pct": 62.0,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.10 goals, and the most likely single outcome is a draw at 26%. Elversberg are creating +0.68 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.58-1.48 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36488,7 +36488,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -36588,7 +36588,7 @@
    [
     2,
     1,
-    6.59
+    6.6
    ]
   ],
   "over_2_5_pct": 62.4,
@@ -36598,7 +36598,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -36636,7 +36636,7 @@
    "rating_snapshot": {
     "home_attack": 0.698,
     "home_defence": 1.146,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -36687,11 +36687,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 0.963,
+  "pred_xg_home": 0.964,
   "pred_xg_away": 1.838,
   "win_home_pct": 18.7,
   "draw_pct": 24.2,
-  "win_away_pct": 57.2,
+  "win_away_pct": 57.1,
   "xpts_home": 0.8,
   "xpts_away": 1.96,
   "most_likely_scoreline": [
@@ -36707,12 +36707,12 @@
    [
     0,
     1,
-    10.4
+    10.39
    ],
    [
     0,
     2,
-    10.26
+    10.25
    ],
    [
     1,
@@ -36722,17 +36722,17 @@
    [
     0,
     0,
-    6.84
+    6.83
    ]
   ],
   "over_2_5_pct": 53.1,
   "btts_pct": 52.8,
   "reasoning": {
-   "thesis": "Freiburg are clear favourites, projected 0.88 goals better than Union Berlin on the day, which prices the win at 57%. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.96-1.84 on expected goals, with 1-1 the single most likely scoreline at 11.5%.",
+   "thesis": "Freiburg are clear favourites, projected 0.87 goals better than Union Berlin on the day, which prices the win at 57%. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.96-1.84 on expected goals, with 1-1 the single most likely scoreline at 11.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -36740,7 +36740,7 @@
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -36764,7 +36764,7 @@
      "side": "away",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.363
+     "delta_goals": 0.362
     }
    ],
    "rating_snapshot": {
@@ -36866,8 +36866,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -36956,7 +36956,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.499,
-  "pred_xg_away": 1.899,
+  "pred_xg_away": 1.9,
   "win_home_pct": 29.9,
   "draw_pct": 23.6,
   "win_away_pct": 46.5,
@@ -36970,7 +36970,7 @@
    [
     1,
     1,
-    10.2
+    10.19
    ],
    [
     1,
@@ -37000,8 +37000,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37014,13 +37014,13 @@
      "side": "home",
      "label": "Bayern M\u00fcnchen defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.315
+     "delta_goals": -0.314
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.374
+     "delta_goals": 0.373
     },
     {
      "side": "away",
@@ -37039,7 +37039,7 @@
     "home_attack": 0.961,
     "home_defence": 0.878,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -37090,7 +37090,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.142,
-  "pred_xg_away": 1.051,
+  "pred_xg_away": 1.052,
   "win_home_pct": 61.6,
   "draw_pct": 21.4,
   "win_away_pct": 17.0,
@@ -37134,15 +37134,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -37173,7 +37173,7 @@
     "home_attack": 0.904,
     "home_defence": 0.797,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -37273,7 +37273,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37292,7 +37292,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.534
+     "delta_goals": 0.533
     },
     {
      "side": "away",
@@ -37361,7 +37361,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.413,
+  "pred_xg_home": 1.414,
   "pred_xg_away": 1.362,
   "win_home_pct": 37.6,
   "draw_pct": 27.1,
@@ -37396,18 +37396,18 @@
    [
     0,
     1,
-    7.64
+    7.63
    ]
   ],
-  "over_2_5_pct": 52.4,
+  "over_2_5_pct": 52.5,
   "btts_pct": 57.1,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.05 goals, and the most likely single outcome is a draw at 27%. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.41-1.36 on expected goals, with 1-1 the single most likely scoreline at 12.8%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37541,7 +37541,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37576,7 +37576,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.968,
     "away_defence": 1.025,
@@ -37630,7 +37630,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.109,
-  "pred_xg_away": 1.77,
+  "pred_xg_away": 1.769,
   "win_home_pct": 45.7,
   "draw_pct": 21.9,
   "win_away_pct": 32.4,
@@ -37667,15 +37667,15 @@
     5.72
    ]
   ],
-  "over_2_5_pct": 74.4,
+  "over_2_5_pct": 74.3,
   "btts_pct": 73.4,
   "reasoning": {
    "thesis": "Mainz 05 are marginal favourites, worth about 0.34 goals of edge and a 46% win probability -- a lean, not a call. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 2.11-1.77 on expected goals, with 1-1 the single most likely scoreline at 8.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37694,7 +37694,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.526
+     "delta_goals": 0.525
     },
     {
      "side": "away",
@@ -37808,8 +37808,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -37822,7 +37822,7 @@
      "side": "home",
      "label": "Bayer Leverkusen defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.187
+     "delta_goals": -0.186
     },
     {
      "side": "home",
@@ -37839,7 +37839,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.128
     }
    ],
@@ -37897,7 +37897,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.496,
+  "pred_xg_home": 3.494,
   "pred_xg_away": 0.995,
   "win_home_pct": 83.0,
   "draw_pct": 10.6,
@@ -37938,25 +37938,25 @@
   "over_2_5_pct": 82.5,
   "btts_pct": 61.4,
   "reasoning": {
-   "thesis": "RB Leipzig should win comfortably. The model has them 2.50 goals clear of Union Berlin, a 83% win probability. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.50-0.99 on expected goals, with 3-0 the single most likely scoreline at 8.0%.",
+   "thesis": "RB Leipzig should win comfortably. The model has them 2.50 goals clear of Union Berlin, a 83% win probability. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Union Berlin are being outcreated by 2.02 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.49-0.99 on expected goals, with 3-0 the single most likely scoreline at 8.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.518
+     "delta_goals": 0.517
     },
     {
      "side": "home",
@@ -37968,7 +37968,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -38076,8 +38076,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38108,7 +38108,7 @@
      "side": "away",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.095
+     "delta_goals": 0.094
     }
    ],
    "rating_snapshot": {
@@ -38165,7 +38165,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.177,
+  "pred_xg_home": 2.176,
   "pred_xg_away": 1.794,
   "win_home_pct": 46.6,
   "draw_pct": 21.5,
@@ -38180,7 +38180,7 @@
    [
     2,
     1,
-    8.01
+    8.02
    ],
    [
     1,
@@ -38200,7 +38200,7 @@
    [
     3,
     1,
-    5.82
+    5.81
    ]
   ],
   "over_2_5_pct": 75.8,
@@ -38210,7 +38210,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -38230,7 +38230,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.543
+     "delta_goals": 0.542
     },
     {
      "side": "away",
@@ -38248,7 +38248,7 @@
    "rating_snapshot": {
     "home_attack": 1.154,
     "home_defence": 1.081,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -38300,11 +38300,11 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.094,
-  "pred_xg_away": 1.159,
-  "win_home_pct": 58.2,
+  "pred_xg_away": 1.16,
+  "win_home_pct": 58.1,
   "draw_pct": 22.1,
   "win_away_pct": 19.8,
-  "xpts_home": 1.97,
+  "xpts_home": 1.96,
   "xpts_away": 0.81,
   "most_likely_scoreline": [
    1,
@@ -38329,7 +38329,7 @@
    [
     1,
     0,
-    7.43
+    7.42
    ],
    [
     3,
@@ -38338,14 +38338,14 @@
    ]
   ],
   "over_2_5_pct": 63.1,
-  "btts_pct": 60.8,
+  "btts_pct": 60.9,
   "reasoning": {
    "thesis": "Bayer Leverkusen should win comfortably. The model has them 0.93 goals clear of Borussia Dortmund, a 58% win probability. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.09-1.16 on expected goals, with 1-1 the single most likely scoreline at 10.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38370,7 +38370,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -38441,7 +38441,7 @@
   "draw_pct": 12.7,
   "win_away_pct": 6.9,
   "xpts_home": 2.54,
-  "xpts_away": 0.33,
+  "xpts_away": 0.34,
   "most_likely_scoreline": [
    3,
    0
@@ -38450,7 +38450,7 @@
    [
     3,
     0,
-    9.58
+    9.57
    ],
    [
     2,
@@ -38470,7 +38470,7 @@
    [
     4,
     0,
-    7.27
+    7.26
    ]
   ],
   "over_2_5_pct": 74.4,
@@ -38480,8 +38480,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38517,7 +38517,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.726,
     "away_defence": 1.053,
     "league_base": 1.499,
@@ -38614,8 +38614,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38646,12 +38646,12 @@
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.243
+     "delta_goals": 0.242
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.863,
     "away_defence": 0.976,
     "league_base": 1.499,
@@ -38705,7 +38705,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.107,
+  "pred_xg_home": 2.106,
   "pred_xg_away": 1.644,
   "win_home_pct": 48.1,
   "draw_pct": 22.1,
@@ -38750,8 +38750,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38844,7 +38844,7 @@
   "win_home_pct": 41.4,
   "draw_pct": 24.3,
   "win_away_pct": 34.3,
-  "xpts_home": 1.49,
+  "xpts_home": 1.48,
   "xpts_away": 1.27,
   "most_likely_scoreline": [
    1,
@@ -38884,8 +38884,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -38898,7 +38898,7 @@
      "side": "home",
      "label": "1. FC K\u00f6ln defence",
      "detail": "strong (0.88x league average conceded)",
-     "delta_goals": -0.182
+     "delta_goals": -0.181
     },
     {
      "side": "home",
@@ -39003,7 +39003,7 @@
    [
     1,
     2,
-    6.61
+    6.6
    ],
    [
     3,
@@ -39018,21 +39018,21 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.576
+     "delta_goals": -0.575
     },
     {
      "side": "home",
@@ -39137,23 +39137,23 @@
    [
     1,
     0,
-    6.83
+    6.82
    ],
    [
     0,
     1,
-    6.83
+    6.82
    ]
   ],
-  "over_2_5_pct": 56.9,
+  "over_2_5_pct": 57.0,
   "btts_pct": 60.6,
   "reasoning": {
    "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.00 goals, and the most likely single outcome is a draw at 26%. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.48-1.48 on expected goals, with 1-1 the single most likely scoreline at 12.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -39165,7 +39165,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.068
     },
     {
@@ -39286,15 +39286,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -39420,8 +39420,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -39440,7 +39440,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.517
+     "delta_goals": 0.516
     },
     {
      "side": "away",
@@ -39510,7 +39510,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.067,
-  "pred_xg_away": 0.833,
+  "pred_xg_away": 0.834,
   "win_home_pct": 65.3,
   "draw_pct": 21.3,
   "win_away_pct": 13.4,
@@ -39524,12 +39524,12 @@
    [
     2,
     0,
-    11.75
+    11.74
    ],
    [
     1,
     0,
-    10.7
+    10.69
    ],
    [
     1,
@@ -39550,19 +39550,19 @@
   "over_2_5_pct": 55.4,
   "btts_pct": 50.1,
   "reasoning": {
-   "thesis": "Borussia Dortmund should win comfortably. The model has them 1.23 goals clear of Schalke 04, a 65% win probability. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.07-0.83 on expected goals, with 2-0 the single most likely scoreline at 11.8%.",
+   "thesis": "Borussia Dortmund should win comfortably. The model has them 1.23 goals clear of Schalke 04, a 65% win probability. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.07-0.83 on expected goals, with 2-0 the single most likely scoreline at 11.7%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -39646,7 +39646,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.504,
-  "pred_xg_away": 2.343,
+  "pred_xg_away": 2.342,
   "win_home_pct": 23.6,
   "draw_pct": 20.6,
   "win_away_pct": 55.8,
@@ -39690,8 +39690,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -39722,12 +39722,12 @@
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.37
+     "delta_goals": 0.369
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 1.316,
     "away_defence": 0.856,
     "league_base": 1.499,
@@ -39806,12 +39806,12 @@
    [
     1,
     0,
-    9.64
+    9.63
    ],
    [
     2,
     0,
-    9.4
+    9.39
    ],
    [
     0,
@@ -39826,8 +39826,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -39840,7 +39840,7 @@
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.268
+     "delta_goals": 0.267
     },
     {
      "side": "home",
@@ -39852,7 +39852,7 @@
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -39919,7 +39919,7 @@
   "pred_xg_away": 1.394,
   "win_home_pct": 41.8,
   "draw_pct": 25.7,
-  "win_away_pct": 32.5,
+  "win_away_pct": 32.4,
   "xpts_home": 1.51,
   "xpts_away": 1.23,
   "most_likely_scoreline": [
@@ -39930,7 +39930,7 @@
    [
     1,
     1,
-    11.94
+    11.93
    ],
    [
     2,
@@ -39950,7 +39950,7 @@
    [
     2,
     0,
-    6.42
+    6.43
    ]
   ],
   "over_2_5_pct": 57.7,
@@ -39974,13 +39974,13 @@
      "side": "home",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.454
+     "delta_goals": -0.453
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.401
+     "delta_goals": 0.4
     },
     {
      "side": "away",
@@ -39996,7 +39996,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.984,
     "away_defence": 0.727,
@@ -40069,7 +40069,7 @@
    [
     1,
     1,
-    7.42
+    7.43
    ],
    [
     2,
@@ -40094,8 +40094,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40119,7 +40119,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -40184,7 +40184,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.348,
-  "pred_xg_away": 2.304,
+  "pred_xg_away": 2.305,
   "win_home_pct": 21.0,
   "draw_pct": 20.7,
   "win_away_pct": 58.3,
@@ -40221,15 +40221,15 @@
     6.26
    ]
   ],
-  "over_2_5_pct": 70.6,
+  "over_2_5_pct": 70.7,
   "btts_pct": 67.2,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.96 goals clear of Paderborn, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.35-2.30 on expected goals, with 1-2 the single most likely scoreline at 9.3%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 0.96 goals clear of Paderborn, a 58% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.35-2.31 on expected goals, with 1-2 the single most likely scoreline at 9.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40259,7 +40259,7 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.141
     }
    ],
@@ -40267,7 +40267,7 @@
     "home_attack": 0.864,
     "home_defence": 1.065,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -40362,8 +40362,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40451,7 +40451,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.766,
+  "pred_xg_home": 1.765,
   "pred_xg_away": 1.415,
   "win_home_pct": 45.2,
   "draw_pct": 24.6,
@@ -40492,12 +40492,12 @@
   "over_2_5_pct": 61.6,
   "btts_pct": 63.5,
   "reasoning": {
-   "thesis": "Werder Bremen are marginal favourites, worth about 0.35 goals of edge and a 45% win probability -- a lean, not a call. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.77-1.42 on expected goals, with 1-1 the single most likely scoreline at 11.1%.",
+   "thesis": "Werder Bremen are marginal favourites, worth about 0.35 goals of edge and a 45% win probability -- a lean, not a call. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.76-1.42 on expected goals, with 1-1 the single most likely scoreline at 11.1%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40585,7 +40585,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.837,
+  "pred_xg_home": 1.836,
   "pred_xg_away": 1.464,
   "win_home_pct": 45.8,
   "draw_pct": 24.0,
@@ -40610,7 +40610,7 @@
    [
     1,
     2,
-    7.25
+    7.26
    ],
    [
     2,
@@ -40620,7 +40620,7 @@
    [
     2,
     0,
-    6.22
+    6.21
    ]
   ],
   "over_2_5_pct": 64.1,
@@ -40630,8 +40630,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40656,7 +40656,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -40725,7 +40725,7 @@
   "pred_xg_away": 1.107,
   "win_home_pct": 68.3,
   "draw_pct": 17.9,
-  "win_away_pct": 13.8,
+  "win_away_pct": 13.9,
   "xpts_home": 2.23,
   "xpts_away": 0.59,
   "most_likely_scoreline": [
@@ -40759,15 +40759,15 @@
     7.15
    ]
   ],
-  "over_2_5_pct": 71.0,
+  "over_2_5_pct": 70.9,
   "btts_pct": 62.3,
   "reasoning": {
    "thesis": "Bayer Leverkusen should win comfortably. The model has them 1.46 goals clear of Werder Bremen, a 68% win probability. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 2.56-1.11 on expected goals, with 2-1 the single most likely scoreline at 9.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -40856,7 +40856,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.722,
-  "pred_xg_away": 1.297,
+  "pred_xg_away": 1.298,
   "win_home_pct": 67.0,
   "draw_pct": 17.4,
   "win_away_pct": 15.6,
@@ -40870,12 +40870,12 @@
    [
     2,
     1,
-    8.64
+    8.63
    ],
    [
     3,
     1,
-    7.84
+    7.83
    ],
    [
     1,
@@ -40885,7 +40885,7 @@
    [
     2,
     0,
-    6.66
+    6.65
    ],
    [
     3,
@@ -40894,13 +40894,13 @@
    ]
   ],
   "over_2_5_pct": 76.5,
-  "btts_pct": 68.3,
+  "btts_pct": 68.4,
   "reasoning": {
-   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.43 goals clear of Hoffenheim, a 67% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.72-1.30 on expected goals, with 2-1 the single most likely scoreline at 8.6%.",
+   "thesis": "Bayern M\u00fcnchen should win comfortably. The model has them 1.42 goals clear of Hoffenheim, a 67% win probability. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 2.72-1.30 on expected goals, with 2-1 the single most likely scoreline at 8.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -40937,8 +40937,8 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
-    "away_attack": 1.108,
+    "home_defence": 0.782,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -40989,7 +40989,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.295,
+  "pred_xg_home": 2.294,
   "pred_xg_away": 1.352,
   "win_home_pct": 58.0,
   "draw_pct": 20.8,
@@ -41034,8 +41034,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -41073,7 +41073,7 @@
     "home_attack": 0.968,
     "home_defence": 1.025,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -41150,7 +41150,7 @@
    [
     2,
     0,
-    6.59
+    6.58
    ],
    [
     2,
@@ -41170,8 +41170,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -41183,7 +41183,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.097
     },
     {
@@ -41260,9 +41260,9 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.01,
-  "pred_xg_away": 1.064,
+  "pred_xg_away": 1.065,
   "win_home_pct": 58.5,
-  "draw_pct": 22.6,
+  "draw_pct": 22.7,
   "win_away_pct": 18.8,
   "xpts_home": 1.98,
   "xpts_away": 0.79,
@@ -41284,12 +41284,12 @@
    [
     2,
     0,
-    9.34
+    9.33
    ],
    [
     1,
     0,
-    8.59
+    8.58
    ],
    [
     3,
@@ -41300,12 +41300,12 @@
   "over_2_5_pct": 59.3,
   "btts_pct": 57.4,
   "reasoning": {
-   "thesis": "Freiburg should win comfortably. The model has them 0.95 goals clear of Mainz 05, a 58% win probability. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.01-1.06 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
+   "thesis": "Freiburg should win comfortably. The model has them 0.94 goals clear of Mainz 05, a 58% win probability. Freiburg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.01-1.06 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -41438,14 +41438,14 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -41557,23 +41557,23 @@
    [
     1,
     2,
-    7.55
+    7.56
    ],
    [
     0,
     0,
-    7.5
+    7.49
    ]
   ],
-  "over_2_5_pct": 50.9,
+  "over_2_5_pct": 51.0,
   "btts_pct": 55.7,
   "reasoning": {
    "thesis": "Schalke 04 are marginal favourites, worth about 0.22 goals of edge and a 41% win probability -- a lean, not a call. Schalke 04 are converting 0.53 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.47-1.25 on expected goals, with 1-1 the single most likely scoreline at 13.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -41706,15 +41706,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -41738,7 +41738,7 @@
      "side": "away",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.395
+     "delta_goals": 0.394
     }
    ],
    "rating_snapshot": {
@@ -41830,7 +41830,7 @@
    [
     1,
     2,
-    6.3
+    6.31
    ]
   ],
   "over_2_5_pct": 63.0,
@@ -41840,8 +41840,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -41929,7 +41929,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.803,
+  "pred_xg_home": 1.804,
   "pred_xg_away": 1.678,
   "win_home_pct": 40.8,
   "draw_pct": 23.6,
@@ -41964,31 +41964,31 @@
    [
     3,
     1,
-    5.04
+    5.05
    ]
   ],
   "over_2_5_pct": 67.6,
   "btts_pct": 68.6,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.12 goals, and the most likely single outcome is a draw at 24%. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.80-1.68 on expected goals, with 1-1 the single most likely scoreline at 10.0%.",
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.13 goals, and the most likely single outcome is a draw at 24%. RB Leipzig are creating +0.87 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.80-1.68 on expected goals, with 1-1 the single most likely scoreline at 10.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
      "label": "RB Leipzig defence",
      "detail": "solid (1.00x league average conceded)",
-     "delta_goals": -0.0
+     "delta_goals": -0.001
     },
     {
      "side": "home",
@@ -41999,7 +41999,7 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -42090,7 +42090,7 @@
    [
     2,
     0,
-    7.82
+    7.81
    ],
    [
     1,
@@ -42100,7 +42100,7 @@
    [
     3,
     1,
-    6.52
+    6.51
    ]
   ],
   "over_2_5_pct": 63.2,
@@ -42110,8 +42110,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42147,7 +42147,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 0.698,
     "away_defence": 1.146,
     "league_base": 1.499,
@@ -42246,8 +42246,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42336,7 +42336,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.578,
-  "pred_xg_away": 1.565,
+  "pred_xg_away": 1.564,
   "win_home_pct": 37.7,
   "draw_pct": 25.2,
   "win_away_pct": 37.1,
@@ -42380,8 +42380,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42469,9 +42469,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.755,
-  "pred_xg_away": 0.94,
-  "win_home_pct": 74.9,
+  "pred_xg_home": 2.754,
+  "pred_xg_away": 0.941,
+  "win_home_pct": 74.8,
   "draw_pct": 15.4,
   "win_away_pct": 9.7,
   "xpts_home": 2.4,
@@ -42489,7 +42489,7 @@
    [
     2,
     1,
-    8.86
+    8.87
    ],
    [
     3,
@@ -42504,7 +42504,7 @@
    [
     1,
     1,
-    6.89
+    6.9
    ]
   ],
   "over_2_5_pct": 71.4,
@@ -42515,7 +42515,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42534,13 +42534,13 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.687
+     "delta_goals": 0.686
     },
     {
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
@@ -42550,7 +42550,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.664,
     "away_defence": 1.246,
@@ -42603,7 +42603,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.865,
+  "pred_xg_home": 1.864,
   "pred_xg_away": 1.843,
   "win_home_pct": 39.0,
   "draw_pct": 22.8,
@@ -42648,8 +42648,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42679,8 +42679,8 @@
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
-     "delta_goals": 0.112
+     "detail": "leaky (1.07x league average conceded)",
+     "delta_goals": 0.113
     }
    ],
    "rating_snapshot": {
@@ -42741,7 +42741,7 @@
   "pred_xg_away": 1.609,
   "win_home_pct": 36.3,
   "draw_pct": 25.1,
-  "win_away_pct": 38.7,
+  "win_away_pct": 38.6,
   "xpts_home": 1.34,
   "xpts_away": 1.41,
   "most_likely_scoreline": [
@@ -42782,7 +42782,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -42886,7 +42886,7 @@
    [
     1,
     1,
-    9.6
+    9.59
    ],
    [
     1,
@@ -42910,14 +42910,14 @@
    ]
   ],
   "over_2_5_pct": 67.1,
-  "btts_pct": 65.6,
+  "btts_pct": 65.7,
   "reasoning": {
    "thesis": "Bayern M\u00fcnchen are clear favourites, projected 0.77 goals better than Werder Bremen on the day, which prices the win at 54%. Werder Bremen are being outcreated by 0.80 xG per game over their last 6, which is why the model is cautious regardless of recent results. Bayern M\u00fcnchen are converting 0.50 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.35-2.11 on expected goals, with 1-1 the single most likely scoreline at 9.6%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -42930,13 +42930,13 @@
      "side": "home",
      "label": "Bayern M\u00fcnchen defence",
      "detail": "excellent (0.78x league average conceded)",
-     "delta_goals": -0.283
+     "delta_goals": -0.282
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.336
+     "delta_goals": 0.335
     },
     {
      "side": "away",
@@ -42955,7 +42955,7 @@
     "home_attack": 0.863,
     "home_defence": 0.976,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -43005,7 +43005,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.513,
+  "pred_xg_home": 2.512,
   "pred_xg_away": 1.734,
   "win_home_pct": 54.5,
   "draw_pct": 19.7,
@@ -43020,7 +43020,7 @@
    [
     2,
     1,
-    7.83
+    7.84
    ],
    [
     2,
@@ -43050,8 +43050,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -43064,7 +43064,7 @@
      "side": "home",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.157
+     "delta_goals": 0.156
     },
     {
      "side": "home",
@@ -43139,7 +43139,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.767,
+  "pred_xg_home": 2.766,
   "pred_xg_away": 0.931,
   "win_home_pct": 75.2,
   "draw_pct": 15.3,
@@ -43154,7 +43154,7 @@
    [
     2,
     0,
-    9.49
+    9.48
    ],
    [
     2,
@@ -43164,7 +43164,7 @@
    [
     3,
     0,
-    8.75
+    8.74
    ],
    [
     3,
@@ -43180,12 +43180,12 @@
   "over_2_5_pct": 71.4,
   "btts_pct": 57.2,
   "reasoning": {
-   "thesis": "Bayer Leverkusen should win comfortably. The model has them 1.84 goals clear of Hamburger SV, a 75% win probability. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.77-0.93 on expected goals, with 2-0 the single most likely scoreline at 9.5%.",
+   "thesis": "Bayer Leverkusen should win comfortably. The model has them 1.83 goals clear of Hamburger SV, a 75% win probability. Bayer Leverkusen are creating +1.86 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 2.77-0.93 on expected goals, with 2-0 the single most likely scoreline at 9.5%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -43204,7 +43204,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.69
+     "delta_goals": 0.689
     },
     {
      "side": "away",
@@ -43273,7 +43273,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 3.423,
+  "pred_xg_home": 3.422,
   "pred_xg_away": 1.031,
   "win_home_pct": 81.6,
   "draw_pct": 11.3,
@@ -43298,12 +43298,12 @@
    [
     2,
     1,
-    7.03
+    7.04
    ],
    [
     4,
     1,
-    6.87
+    6.86
    ],
    [
     2,
@@ -43318,8 +43318,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -43332,7 +43332,7 @@
      "side": "home",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.406
+     "delta_goals": 0.405
     },
     {
      "side": "home",
@@ -43355,9 +43355,9 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -43409,7 +43409,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.87,
+  "pred_xg_home": 1.869,
   "pred_xg_away": 1.808,
   "win_home_pct": 39.8,
   "draw_pct": 22.9,
@@ -43424,7 +43424,7 @@
    [
     1,
     1,
-    9.15
+    9.16
    ],
    [
     2,
@@ -43454,7 +43454,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -43492,7 +43492,7 @@
    "rating_snapshot": {
     "home_attack": 0.991,
     "home_defence": 1.089,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -43544,7 +43544,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.725,
-  "pred_xg_away": 1.046,
+  "pred_xg_away": 1.047,
   "win_home_pct": 52.5,
   "draw_pct": 25.4,
   "win_away_pct": 22.1,
@@ -43563,7 +43563,7 @@
    [
     1,
     0,
-    9.99
+    9.98
    ],
    [
     2,
@@ -43589,7 +43589,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -43620,7 +43620,7 @@
      "side": "away",
      "label": "Freiburg defence",
      "detail": "excellent (0.73x league average conceded)",
-     "delta_goals": -0.394
+     "delta_goals": -0.393
     }
    ],
    "rating_snapshot": {
@@ -43678,7 +43678,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.555,
-  "pred_xg_away": 1.385,
+  "pred_xg_away": 1.386,
   "win_home_pct": 40.7,
   "draw_pct": 26.1,
   "win_away_pct": 33.2,
@@ -43692,7 +43692,7 @@
    [
     1,
     1,
-    12.2
+    12.19
    ],
    [
     2,
@@ -43716,14 +43716,14 @@
    ]
   ],
   "over_2_5_pct": 56.3,
-  "btts_pct": 59.9,
+  "btts_pct": 60.0,
   "reasoning": {
    "thesis": "Mainz 05 are marginal favourites, worth about 0.17 goals of edge and a 41% win probability -- a lean, not a call. Projected 1.55-1.39 on expected goals, with 1-1 the single most likely scoreline at 12.2%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -43736,19 +43736,19 @@
      "side": "home",
      "label": "Borussia Dortmund defence",
      "detail": "excellent (0.80x league average conceded)",
-     "delta_goals": -0.298
+     "delta_goals": -0.297
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.388
+     "delta_goals": 0.387
     },
     {
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -43813,7 +43813,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.988,
+  "pred_xg_home": 2.987,
   "pred_xg_away": 1.295,
   "win_home_pct": 71.3,
   "draw_pct": 15.5,
@@ -43838,7 +43838,7 @@
    [
     2,
     0,
-    6.16
+    6.17
    ],
    [
     3,
@@ -43858,27 +43858,27 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.137
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.745
+     "delta_goals": 0.744
     },
     {
      "side": "away",
@@ -43890,7 +43890,7 @@
      "side": "away",
      "label": "RB Leipzig defence",
      "detail": "solid (1.00x league average conceded)",
-     "delta_goals": -0.0
+     "delta_goals": -0.001
     }
    ],
    "rating_snapshot": {
@@ -43977,7 +43977,7 @@
    [
     0,
     1,
-    6.8
+    6.79
    ],
    [
     2,
@@ -43992,8 +43992,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -44081,11 +44081,11 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.293,
+  "pred_xg_home": 1.294,
   "pred_xg_away": 1.611,
   "win_home_pct": 29.9,
   "draw_pct": 26.0,
-  "win_away_pct": 44.1,
+  "win_away_pct": 44.0,
   "xpts_home": 1.16,
   "xpts_away": 1.58,
   "most_likely_scoreline": [
@@ -44101,7 +44101,7 @@
    [
     1,
     2,
-    9.2
+    9.19
    ],
    [
     0,
@@ -44126,15 +44126,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -44260,8 +44260,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -44292,14 +44292,14 @@
      "side": "away",
      "label": "Bayer Leverkusen defence",
      "detail": "strong (0.86x league average conceded)",
-     "delta_goals": -0.312
+     "delta_goals": -0.311
     }
    ],
    "rating_snapshot": {
     "home_attack": 1.316,
     "home_defence": 0.856,
     "away_attack": 1.443,
-    "away_defence": 0.781,
+    "away_defence": 0.782,
     "league_base": 1.499,
     "home_advantage": 1.332
    },
@@ -44350,7 +44350,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.584,
-  "pred_xg_away": 1.147,
+  "pred_xg_away": 1.148,
   "win_home_pct": 46.6,
   "draw_pct": 26.6,
   "win_away_pct": 26.8,
@@ -44369,12 +44369,12 @@
    [
     1,
     0,
-    9.48
+    9.47
    ],
    [
     2,
     1,
-    9.37
+    9.38
    ],
    [
     2,
@@ -44384,7 +44384,7 @@
    [
     0,
     0,
-    7.36
+    7.35
    ]
   ],
   "over_2_5_pct": 51.4,
@@ -44394,15 +44394,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "home",
@@ -44486,7 +44486,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.899,
-  "pred_xg_away": 2.055,
+  "pred_xg_away": 2.054,
   "win_home_pct": 36.1,
   "draw_pct": 21.8,
   "win_away_pct": 42.1,
@@ -44500,7 +44500,7 @@
    [
     1,
     1,
-    8.01
+    8.02
    ],
    [
     1,
@@ -44520,18 +44520,18 @@
    [
     1,
     3,
-    5.27
+    5.26
    ]
   ],
   "over_2_5_pct": 75.5,
   "btts_pct": 74.7,
   "reasoning": {
-   "thesis": "Augsburg are marginal favourites, worth about 0.16 goals of edge and a 42% win probability -- a lean, not a call. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.90-2.06 on expected goals, with 1-1 the single most likely scoreline at 8.0%.",
+   "thesis": "Augsburg are marginal favourites, worth about 0.15 goals of edge and a 42% win probability -- a lean, not a call. Augsburg are scoring 0.63 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Projected 1.90-2.05 on expected goals, with 1-1 the single most likely scoreline at 8.0%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -44562,12 +44562,12 @@
      "side": "away",
      "label": "Borussia M\u00f6nchengladbach defence",
      "detail": "poor (1.19x league average conceded)",
-     "delta_goals": 0.325
+     "delta_goals": 0.324
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.88,
-    "home_defence": 1.188,
+    "home_defence": 1.187,
     "away_attack": 1.154,
     "away_defence": 1.081,
     "league_base": 1.499,
@@ -44666,8 +44666,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -44686,7 +44686,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.525
+     "delta_goals": 0.524
     },
     {
      "side": "away",
@@ -44775,7 +44775,7 @@
    [
     0,
     1,
-    10.61
+    10.6
    ],
    [
     1,
@@ -44785,7 +44785,7 @@
    [
     0,
     2,
-    8.91
+    8.9
    ],
    [
     0,
@@ -44800,7 +44800,7 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
@@ -44909,7 +44909,7 @@
    [
     1,
     1,
-    8.75
+    8.76
    ],
    [
     3,
@@ -44935,7 +44935,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -44954,7 +44954,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.564
+     "delta_goals": 0.563
     },
     {
      "side": "away",
@@ -44970,7 +44970,7 @@
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.108,
+    "home_attack": 1.107,
     "home_defence": 0.945,
     "away_attack": 0.977,
     "away_defence": 1.023,
@@ -45023,8 +45023,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.15,
-  "pred_xg_away": 1.06,
+  "pred_xg_home": 2.149,
+  "pred_xg_away": 1.061,
   "win_home_pct": 61.6,
   "draw_pct": 21.3,
   "win_away_pct": 17.1,
@@ -45043,17 +45043,17 @@
    [
     1,
     1,
-    9.85
+    9.86
    ],
    [
     2,
     0,
-    9.33
+    9.32
    ],
    [
     1,
     0,
-    8.03
+    8.02
    ],
    [
     3,
@@ -45068,8 +45068,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45082,24 +45082,24 @@
      "side": "home",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.319
+     "delta_goals": 0.318
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.536
+     "delta_goals": 0.535
     },
     {
      "side": "away",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "away",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.065
     }
    ],
@@ -45158,7 +45158,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.136,
-  "pred_xg_away": 2.297,
+  "pred_xg_away": 2.296,
   "win_home_pct": 36.9,
   "draw_pct": 20.4,
   "win_away_pct": 42.8,
@@ -45177,12 +45177,12 @@
    [
     1,
     2,
-    6.69
+    6.7
    ],
    [
     1,
     1,
-    6.24
+    6.25
    ],
    [
     2,
@@ -45202,8 +45202,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45227,14 +45227,14 @@
     {
      "side": "away",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
      "side": "away",
      "label": "VfB Stuttgart defence",
      "detail": "leaky (1.09x league average conceded)",
-     "delta_goals": 0.191
+     "delta_goals": 0.19
     }
    ],
    "rating_snapshot": {
@@ -45292,7 +45292,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.973,
-  "pred_xg_away": 1.02,
+  "pred_xg_away": 1.021,
   "win_home_pct": 58.8,
   "draw_pct": 22.9,
   "win_away_pct": 18.3,
@@ -45316,7 +45316,7 @@
    [
     2,
     0,
-    9.76
+    9.75
    ],
    [
     1,
@@ -45336,8 +45336,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45425,7 +45425,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.042,
+  "pred_xg_home": 2.043,
   "pred_xg_away": 1.137,
   "win_home_pct": 57.6,
   "draw_pct": 22.5,
@@ -45466,12 +45466,12 @@
   "over_2_5_pct": 61.6,
   "btts_pct": 59.8,
   "reasoning": {
-   "thesis": "1. FC K\u00f6ln should win comfortably. The model has them 0.90 goals clear of Paderborn, a 58% win probability. Projected 2.04-1.14 on expected goals, with 1-1 the single most likely scoreline at 10.3%.",
+   "thesis": "1. FC K\u00f6ln should win comfortably. The model has them 0.91 goals clear of Paderborn, a 58% win probability. Projected 2.04-1.14 on expected goals, with 1-1 the single most likely scoreline at 10.3%.",
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45483,7 +45483,7 @@
     {
      "side": "home",
      "label": "Paderborn defence",
-     "detail": "leaky (1.06x league average conceded)",
+     "detail": "leaky (1.07x league average conceded)",
      "delta_goals": 0.094
     },
     {
@@ -45559,9 +45559,9 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.427,
-  "pred_xg_away": 1.175,
-  "win_home_pct": 64.4,
+  "pred_xg_home": 2.426,
+  "pred_xg_away": 1.176,
+  "win_home_pct": 64.3,
   "draw_pct": 19.3,
   "win_away_pct": 16.4,
   "xpts_home": 2.12,
@@ -45579,7 +45579,7 @@
    [
     1,
     1,
-    8.33
+    8.34
    ],
    [
     2,
@@ -45604,8 +45604,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45624,7 +45624,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.605
+     "delta_goals": 0.604
     },
     {
      "side": "away",
@@ -45694,7 +45694,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 2.954,
-  "pred_xg_away": 1.133,
+  "pred_xg_away": 1.134,
   "win_home_pct": 73.9,
   "draw_pct": 15.0,
   "win_away_pct": 11.1,
@@ -45738,8 +45738,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45775,7 +45775,7 @@
    ],
    "rating_snapshot": {
     "home_attack": 1.443,
-    "home_defence": 0.781,
+    "home_defence": 0.782,
     "away_attack": 0.968,
     "away_defence": 1.025,
     "league_base": 1.499,
@@ -45872,8 +45872,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -45962,7 +45962,7 @@
   "away_goals": null,
   "season": "2026-27",
   "pred_xg_home": 1.566,
-  "pred_xg_away": 0.984,
+  "pred_xg_away": 0.985,
   "win_home_pct": 50.0,
   "draw_pct": 27.1,
   "win_away_pct": 22.9,
@@ -45981,12 +45981,12 @@
    [
     1,
     0,
-    11.37
+    11.36
    ],
    [
     2,
     0,
-    9.57
+    9.56
    ],
    [
     2,
@@ -46007,7 +46007,7 @@
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
     "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -46032,7 +46032,7 @@
      "side": "away",
      "label": "Borussia Dortmund attack",
      "detail": "modest (0.90x league average)",
-     "delta_goals": -0.145
+     "delta_goals": -0.144
     },
     {
      "side": "away",
@@ -46097,7 +46097,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.128,
+  "pred_xg_home": 2.127,
   "pred_xg_away": 1.641,
   "win_home_pct": 48.6,
   "draw_pct": 22.0,
@@ -46112,12 +46112,12 @@
    [
     1,
     1,
-    8.63
+    8.64
    ],
    [
     2,
     1,
-    8.58
+    8.57
    ],
    [
     2,
@@ -46142,8 +46142,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -46231,8 +46231,8 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 2.65,
-  "pred_xg_away": 1.66,
+  "pred_xg_home": 2.649,
+  "pred_xg_away": 1.659,
   "win_home_pct": 58.5,
   "draw_pct": 18.8,
   "win_away_pct": 22.7,
@@ -46261,7 +46261,7 @@
    [
     1,
     1,
-    6.33
+    6.34
    ],
    [
     3,
@@ -46276,14 +46276,14 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
+    "effective_matches_home": 10.8,
     "effective_matches_away": 10.9
    },
    "factors": [
     {
      "side": "home",
      "label": "RB Leipzig attack",
-     "detail": "excellent (1.41x league average)",
+     "detail": "excellent (1.40x league average)",
      "delta_goals": 0.607
     },
     {
@@ -46296,7 +46296,7 @@
      "side": "home",
      "label": "Home advantage",
      "detail": "1.33x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.661
+     "delta_goals": 0.66
     },
     {
      "side": "away",
@@ -46314,7 +46314,7 @@
    "rating_snapshot": {
     "home_attack": 1.405,
     "home_defence": 1.0,
-    "away_attack": 1.108,
+    "away_attack": 1.107,
     "away_defence": 0.945,
     "league_base": 1.499,
     "home_advantage": 1.332
@@ -46390,12 +46390,12 @@
    [
     0,
     2,
-    8.09
+    8.08
    ],
    [
     1,
     3,
-    7.27
+    7.26
    ],
    [
     0,
@@ -46410,8 +46410,8 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
@@ -46499,7 +46499,7 @@
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.574,
+  "pred_xg_home": 1.575,
   "pred_xg_away": 1.644,
   "win_home_pct": 36.1,
   "draw_pct": 24.8,
@@ -46524,7 +46524,7 @@
    [
     2,
     1,
-    8.15
+    8.16
    ],
    [
     2,
@@ -46544,15 +46544,15 @@
    "confidence": {
     "level": "medium",
     "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.9,
-    "effective_matches_away": 10.9
+    "effective_matches_home": 10.8,
+    "effective_matches_away": 10.8
    },
    "factors": [
     {
      "side": "home",
      "label": "Union Berlin attack",
      "detail": "poor (0.66x league average)",
-     "delta_goals": -0.504
+     "delta_goals": -0.503
     },
     {
      "side": "home",
@@ -46576,14 +46576,14 @@
      "side": "away",
      "label": "Union Berlin defence",
      "detail": "poor (1.25x league average conceded)",
-     "delta_goals": 0.325
+     "delta_goals": 0.324
     }
    ],
    "rating_snapshot": {
     "home_attack": 0.664,
     "home_defence": 1.246,
     "away_attack": 0.88,
-    "away_defence": 1.188,
+    "away_defence": 1.187,
     "league_base": 1.499,
     "home_advantage": 1.332
    },

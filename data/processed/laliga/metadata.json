@@ -3,7 +3,7 @@
  "league": "LaLiga",
  "country": "Spain",
  "season": "2026-27",
- "built_at": "2026-12-24T22:15:14.396950+00:00",
+ "built_at": "2026-12-25T02:48:33.609261+00:00",
  "match_count": 380,
  "played_count": 172,
  "prediction_count": 380,
@@ -38,7 +38,7 @@
  "model": {
   "name": "Dixon-Coles bivariate Poisson",
   "base_goals": 1.375,
-  "home_advantage": 1.22,
+  "home_advantage": 1.221,
   "rho": -0.1654,
   "time_decay_xi": 0.0045,
   "prior_strength": 8.0,
