@@ -33262,8 +33262,280 @@
   }
  },
  {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "date": "2027-01-15",
+  "kickoff_datetime": "2027-01-15T20:00:00Z",
+  "round": 20,
+  "home": "Levante",
+  "away": "Espanyol",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 1.0,
+   "goals_against": 1.67,
+   "xg_for": 0.94,
+   "xg_against": 1.95,
+   "xg_diff_per_game": -1.01,
+   "finishing_delta": 0.06,
+   "points": 3,
+   "ppg": 0.5,
+   "form": "DDLLDL",
+   "possession_pct": 49.7
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.0,
+   "goals_against": 0.5,
+   "xg_for": 1.23,
+   "xg_against": 1.16,
+   "xg_diff_per_game": 0.07,
+   "finishing_delta": -0.23,
+   "points": 10,
+   "ppg": 1.67,
+   "form": "DWDDDW",
+   "possession_pct": 55.7
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.264,
+  "pred_xg_away": 1.33,
+  "win_home_pct": 33.2,
+  "draw_pct": 30.6,
+  "win_away_pct": 36.3,
+  "xpts_home": 1.3,
+  "xpts_away": 1.39,
+  "most_likely_scoreline": [
+   1,
+   1
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    1,
+    14.64
+   ],
+   [
+    0,
+    0,
+    9.55
+   ],
+   [
+    1,
+    2,
+    8.35
+   ],
+   [
+    2,
+    1,
+    7.94
+   ],
+   [
+    0,
+    1,
+    7.86
+   ]
+  ],
+  "over_2_5_pct": 48.0,
+  "btts_pct": 54.8,
+  "reasoning": {
+   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.07 goals, and the most likely single outcome is a draw at 31%. Levante are being outcreated by 1.01 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.26-1.33 on expected goals, with 1-1 the single most likely scoreline at 14.6%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 12.5,
+    "effective_matches_away": 12.4
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Levante attack",
+     "detail": "modest (0.86x league average)",
+     "delta_goals": -0.188
+    },
+    {
+     "side": "home",
+     "label": "Espanyol defence",
+     "detail": "strong (0.87x league average conceded)",
+     "delta_goals": -0.152
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.229
+    },
+    {
+     "side": "away",
+     "label": "Espanyol attack",
+     "detail": "poor (0.79x league average)",
+     "delta_goals": -0.29
+    },
+    {
+     "side": "away",
+     "label": "Levante defence",
+     "detail": "poor (1.23x league average conceded)",
+     "delta_goals": 0.245
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 0.863,
+    "home_defence": 1.226,
+    "away_attack": 0.789,
+    "away_defence": 0.872,
+    "league_base": 1.375,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [],
+    "away_missing": [
+     "Kike Garc\u00eda"
+    ]
+   }
+  }
+ },
+ {
+  "date": "2027-01-16",
+  "kickoff_datetime": "2027-01-16T13:00:00Z",
+  "round": 20,
+  "home": "Villarreal",
+  "away": "Deportivo Alav\u00e9s",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 2.33,
+   "goals_against": 1.0,
+   "xg_for": 1.64,
+   "xg_against": 1.52,
+   "xg_diff_per_game": 0.12,
+   "finishing_delta": 0.69,
+   "points": 15,
+   "ppg": 2.5,
+   "form": "WLWWWW",
+   "possession_pct": 54.2
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 2.0,
+   "goals_against": 1.17,
+   "xg_for": 2.18,
+   "xg_against": 1.26,
+   "xg_diff_per_game": 0.92,
+   "finishing_delta": -0.18,
+   "points": 12,
+   "ppg": 2.0,
+   "form": "DWWDDW",
+   "possession_pct": 42.8
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.805,
+  "pred_xg_away": 1.252,
+  "win_home_pct": 48.6,
+  "draw_pct": 26.6,
+  "win_away_pct": 24.8,
+  "xpts_home": 1.72,
+  "xpts_away": 1.01,
+  "most_likely_scoreline": [
+   1,
+   1
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    1,
+    12.39
+   ],
+   [
+    2,
+    1,
+    9.59
+   ],
+   [
+    2,
+    0,
+    7.66
+   ],
+   [
+    1,
+    0,
+    6.73
+   ],
+   [
+    1,
+    2,
+    6.65
+   ]
+  ],
+  "over_2_5_pct": 59.0,
+  "btts_pct": 61.4,
+  "reasoning": {
+   "thesis": "Villarreal are clear favourites, projected 0.55 goals better than Deportivo Alav\u00e9s on the day, which prices the win at 49%. Villarreal are scoring 0.69 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Deportivo Alav\u00e9s are creating +0.92 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.80-1.25 on expected goals, with 1-1 the single most likely scoreline at 12.4%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 12.4,
+    "effective_matches_away": 12.4
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Villarreal attack",
+     "detail": "strong (1.16x league average)",
+     "delta_goals": 0.216
+    },
+    {
+     "side": "home",
+     "label": "Deportivo Alav\u00e9s defence",
+     "detail": "solid (0.93x league average conceded)",
+     "delta_goals": -0.114
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.328
+    },
+    {
+     "side": "away",
+     "label": "Deportivo Alav\u00e9s attack",
+     "detail": "solid (1.07x league average)",
+     "delta_goals": 0.098
+    },
+    {
+     "side": "away",
+     "label": "Villarreal defence",
+     "detail": "strong (0.85x league average conceded)",
+     "delta_goals": -0.22
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 1.157,
+    "home_defence": 0.851,
+    "away_attack": 1.071,
+    "away_defence": 0.929,
+    "league_base": 1.375,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [],
+    "away_missing": [
+     "Mikel Rodr\u00edguez"
+    ]
+   }
+  }
+ },
+ {
+  "date": "2027-01-16",
+  "kickoff_datetime": "2027-01-16T15:15:00Z",
   "round": 20,
   "home": "Atl\u00e9tico Madrid",
   "away": "Real Sociedad",
@@ -33411,184 +33683,48 @@
   }
  },
  {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "date": "2027-01-16",
+  "kickoff_datetime": "2027-01-16T17:30:00Z",
   "round": 20,
-  "home": "Barcelona",
-  "away": "Elche",
+  "home": "Real Betis",
+  "away": "Deportivo A Coru\u00f1a",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 3.83,
-   "goals_against": 0.83,
-   "xg_for": 3.18,
-   "xg_against": 0.85,
-   "xg_diff_per_game": 2.33,
-   "finishing_delta": 0.65,
-   "points": 18,
-   "ppg": 3.0,
-   "form": "WWWWWW",
-   "possession_pct": 67.7
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 0.5,
+   "goals": 1.83,
    "goals_against": 1.67,
-   "xg_for": 0.81,
-   "xg_against": 1.72,
-   "xg_diff_per_game": -0.91,
-   "finishing_delta": -0.31,
-   "points": 2,
-   "ppg": 0.33,
-   "form": "LDLLDL",
-   "possession_pct": 56.5
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 3.584,
-  "pred_xg_away": 0.794,
-  "win_home_pct": 86.6,
-  "draw_pct": 9.5,
-  "win_away_pct": 3.9,
-  "xpts_home": 2.69,
-  "xpts_away": 0.21,
-  "most_likely_scoreline": [
-   3,
-   0
-  ],
-  "top_5_scorelines": [
-   [
-    3,
-    0,
-    9.64
-   ],
-   [
-    4,
-    0,
-    8.64
-   ],
-   [
-    2,
-    0,
-    8.07
-   ],
-   [
-    3,
-    1,
-    7.65
-   ],
-   [
-    4,
-    1,
-    6.86
-   ]
-  ],
-  "over_2_5_pct": 81.2,
-  "btts_pct": 53.9,
-  "reasoning": {
-   "thesis": "Barcelona should win comfortably. The model has them 2.79 goals clear of Elche, a 87% win probability. Barcelona are scoring 0.65 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Elche are being outcreated by 0.91 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.58-0.79 on expected goals, with 3-0 the single most likely scoreline at 9.6%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 13.3,
-    "effective_matches_away": 12.4
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Barcelona attack",
-     "detail": "excellent (1.99x league average)",
-     "delta_goals": 1.365
-    },
-    {
-     "side": "home",
-     "label": "Elche defence",
-     "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.194
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.651
-    },
-    {
-     "side": "away",
-     "label": "Elche attack",
-     "detail": "poor (0.77x league average)",
-     "delta_goals": -0.315
-    },
-    {
-     "side": "away",
-     "label": "Barcelona defence",
-     "detail": "excellent (0.75x league average conceded)",
-     "delta_goals": -0.266
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 1.993,
-    "home_defence": 0.749,
-    "away_attack": 0.771,
-    "away_defence": 1.071,
-    "league_base": 1.375,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [
-     "Roony Bardghji"
-    ],
-    "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
-  "round": 20,
-  "home": "Celta Vigo",
-  "away": "Valencia",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 0.67,
-   "goals_against": 1.83,
-   "xg_for": 1.4,
-   "xg_against": 1.99,
-   "xg_diff_per_game": -0.59,
-   "finishing_delta": -0.74,
-   "points": 2,
-   "ppg": 0.33,
-   "form": "DLLLDL",
-   "possession_pct": 46.3
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.17,
-   "goals_against": 1.33,
-   "xg_for": 0.92,
-   "xg_against": 1.08,
-   "xg_diff_per_game": -0.16,
-   "finishing_delta": 0.25,
+   "xg_for": 1.65,
+   "xg_against": 1.85,
+   "xg_diff_per_game": -0.2,
+   "finishing_delta": 0.18,
    "points": 8,
    "ppg": 1.33,
-   "form": "LWDWDL",
-   "possession_pct": 41.8
+   "form": "WDLWDL",
+   "possession_pct": 51.3
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 0.83,
+   "goals_against": 2.17,
+   "xg_for": 0.77,
+   "xg_against": 2.21,
+   "xg_diff_per_game": -1.45,
+   "finishing_delta": 0.07,
+   "points": 5,
+   "ppg": 0.83,
+   "form": "DLLWDL",
+   "possession_pct": 38.5
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.175,
-  "pred_xg_away": 0.991,
-  "win_home_pct": 37.8,
-  "draw_pct": 33.7,
-  "win_away_pct": 28.5,
-  "xpts_home": 1.47,
-  "xpts_away": 1.19,
+  "pred_xg_home": 1.945,
+  "pred_xg_away": 1.168,
+  "win_home_pct": 53.8,
+  "draw_pct": 25.3,
+  "win_away_pct": 20.9,
+  "xpts_home": 1.87,
+  "xpts_away": 0.88,
   "most_likely_scoreline": [
    1,
    1
@@ -33597,33 +33733,33 @@
    [
     1,
     1,
-    15.56
+    11.77
    ],
    [
-    0,
-    0,
-    13.68
-   ],
-   [
+    2,
     1,
-    0,
-    11.26
-   ],
-   [
-    0,
-    1,
-    9.16
+    9.82
    ],
    [
     2,
     0,
-    7.91
+    8.41
+   ],
+   [
+    1,
+    0,
+    6.97
+   ],
+   [
+    3,
+    1,
+    6.37
    ]
   ],
-  "over_2_5_pct": 36.8,
-  "btts_pct": 45.7,
+  "over_2_5_pct": 60.2,
+  "btts_pct": 60.7,
   "reasoning": {
-   "thesis": "Celta Vigo are marginal favourites, worth about 0.18 goals of edge and a 38% win probability -- a lean, not a call. Celta Vigo are converting 0.74 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.18-0.99 on expected goals, with 1-1 the single most likely scoreline at 15.6%.",
+   "thesis": "Real Betis are clear favourites, projected 0.78 goals better than Deportivo A Coru\u00f1a on the day, which prices the win at 54%. Deportivo A Coru\u00f1a are being outcreated by 1.45 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.95-1.17 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
@@ -33633,40 +33769,40 @@
    "factors": [
     {
      "side": "home",
-     "label": "Celta Vigo attack",
-     "detail": "poor (0.77x league average)",
-     "delta_goals": -0.322
+     "label": "Real Betis attack",
+     "detail": "solid (1.08x league average)",
+     "delta_goals": 0.111
     },
     {
      "side": "home",
-     "label": "Valencia defence",
-     "detail": "strong (0.91x league average conceded)",
-     "delta_goals": -0.091
+     "label": "Deportivo A Coru\u00f1a defence",
+     "detail": "leaky (1.07x league average conceded)",
+     "delta_goals": 0.107
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.213
+     "delta_goals": 0.353
     },
     {
      "side": "away",
-     "label": "Valencia attack",
-     "detail": "poor (0.77x league average)",
-     "delta_goals": -0.311
+     "label": "Deportivo A Coru\u00f1a attack",
+     "detail": "poor (0.79x league average)",
+     "delta_goals": -0.292
     },
     {
      "side": "away",
-     "label": "Celta Vigo defence",
-     "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.073
+     "label": "Real Betis defence",
+     "detail": "leaky (1.08x league average conceded)",
+     "delta_goals": 0.086
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.766,
-    "home_defence": 0.932,
-    "away_attack": 0.774,
-    "away_defence": 0.913,
+    "home_attack": 1.081,
+    "home_defence": 1.08,
+    "away_attack": 0.787,
+    "away_defence": 1.072,
     "league_base": 1.375,
     "home_advantage": 1.222
    },
@@ -33681,8 +33817,144 @@
   }
  },
  {
+  "date": "2027-01-16",
+  "kickoff_datetime": "2027-01-16T20:00:00Z",
+  "round": 20,
+  "home": "M\u00e1laga",
+  "away": "Real Madrid",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 1.17,
+   "goals_against": 3.67,
+   "xg_for": 1.37,
+   "xg_against": 2.53,
+   "xg_diff_per_game": -1.16,
+   "finishing_delta": -0.21,
+   "points": 0,
+   "ppg": 0.0,
+   "form": "LLLLLL",
+   "possession_pct": 45.2
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 2.67,
+   "goals_against": 0.67,
+   "xg_for": 2.52,
+   "xg_against": 1.09,
+   "xg_diff_per_game": 1.43,
+   "finishing_delta": 0.15,
+   "points": 13,
+   "ppg": 2.17,
+   "form": "WLWDWW",
+   "possession_pct": 59.2
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 0.838,
+  "pred_xg_away": 2.852,
+  "win_home_pct": 7.2,
+  "draw_pct": 15.1,
+  "win_away_pct": 77.7,
+  "xpts_home": 0.37,
+  "xpts_away": 2.48,
+  "most_likely_scoreline": [
+   0,
+   2
+  ],
+  "top_5_scorelines": [
+   [
+    0,
+    2,
+    10.16
+   ],
+   [
+    0,
+    3,
+    9.66
+   ],
+   [
+    1,
+    2,
+    8.51
+   ],
+   [
+    1,
+    3,
+    8.09
+   ],
+   [
+    1,
+    1,
+    6.96
+   ]
+  ],
+  "over_2_5_pct": 71.3,
+  "btts_pct": 54.4,
+  "reasoning": {
+   "thesis": "Real Madrid should win comfortably. The model has them 2.01 goals clear of M\u00e1laga, a 78% win probability. M\u00e1laga are being outcreated by 1.16 xG per game over their last 6, which is why the model is cautious regardless of recent results. Real Madrid are creating +1.43 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.84-2.85 on expected goals, with 0-2 the single most likely scoreline at 10.2%.",
+   "confidence": {
+    "level": "high",
+    "note": "both sides have a full season of evidence behind their ratings",
+    "effective_matches_home": 12.4,
+    "effective_matches_away": 13.3
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "M\u00e1laga attack",
+     "detail": "poor (0.75x league average)",
+     "delta_goals": -0.346
+    },
+    {
+     "side": "home",
+     "label": "Real Madrid defence",
+     "detail": "excellent (0.67x league average conceded)",
+     "delta_goals": -0.343
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.22x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.152
+    },
+    {
+     "side": "away",
+     "label": "Real Madrid attack",
+     "detail": "excellent (1.55x league average)",
+     "delta_goals": 0.761
+    },
+    {
+     "side": "away",
+     "label": "M\u00e1laga defence",
+     "detail": "poor (1.34x league average conceded)",
+     "delta_goals": 0.716
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 0.748,
+    "home_defence": 1.335,
+    "away_attack": 1.554,
+    "away_defence": 0.667,
+    "league_base": 1.375,
+    "home_advantage": 1.222
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [
+     "Julen Lobete"
+    ],
+    "away_missing": []
+   }
+  }
+ },
+ {
   "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "kickoff_datetime": "2027-01-17T13:00:00Z",
   "round": 20,
   "home": "Getafe",
   "away": "Athletic Club",
@@ -33830,261 +34102,125 @@
  },
  {
   "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "kickoff_datetime": "2027-01-17T15:15:00Z",
   "round": 20,
-  "home": "Levante",
-  "away": "Espanyol",
+  "home": "Barcelona",
+  "away": "Elche",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 1.0,
-   "goals_against": 1.67,
-   "xg_for": 0.94,
-   "xg_against": 1.95,
-   "xg_diff_per_game": -1.01,
-   "finishing_delta": 0.06,
-   "points": 3,
-   "ppg": 0.5,
-   "form": "DDLLDL",
-   "possession_pct": 49.7
+   "goals": 3.83,
+   "goals_against": 0.83,
+   "xg_for": 3.18,
+   "xg_against": 0.85,
+   "xg_diff_per_game": 2.33,
+   "finishing_delta": 0.65,
+   "points": 18,
+   "ppg": 3.0,
+   "form": "WWWWWW",
+   "possession_pct": 67.7
   },
   "away_form": {
    "matches": 6,
-   "goals": 1.0,
-   "goals_against": 0.5,
-   "xg_for": 1.23,
-   "xg_against": 1.16,
-   "xg_diff_per_game": 0.07,
-   "finishing_delta": -0.23,
-   "points": 10,
-   "ppg": 1.67,
-   "form": "DWDDDW",
-   "possession_pct": 55.7
+   "goals": 0.5,
+   "goals_against": 1.67,
+   "xg_for": 0.81,
+   "xg_against": 1.72,
+   "xg_diff_per_game": -0.91,
+   "finishing_delta": -0.31,
+   "points": 2,
+   "ppg": 0.33,
+   "form": "LDLLDL",
+   "possession_pct": 56.5
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.264,
-  "pred_xg_away": 1.33,
-  "win_home_pct": 33.2,
-  "draw_pct": 30.6,
-  "win_away_pct": 36.3,
-  "xpts_home": 1.3,
-  "xpts_away": 1.39,
+  "pred_xg_home": 3.584,
+  "pred_xg_away": 0.794,
+  "win_home_pct": 86.6,
+  "draw_pct": 9.5,
+  "win_away_pct": 3.9,
+  "xpts_home": 2.69,
+  "xpts_away": 0.21,
   "most_likely_scoreline": [
-   1,
-   1
+   3,
+   0
   ],
   "top_5_scorelines": [
    [
-    1,
-    1,
-    14.64
+    3,
+    0,
+    9.64
    ],
    [
+    4,
     0,
-    0,
-    9.55
-   ],
-   [
-    1,
-    2,
-    8.35
+    8.64
    ],
    [
     2,
-    1,
-    7.94
+    0,
+    8.07
    ],
    [
-    0,
+    3,
     1,
-    7.86
+    7.65
+   ],
+   [
+    4,
+    1,
+    6.86
    ]
   ],
-  "over_2_5_pct": 48.0,
-  "btts_pct": 54.8,
+  "over_2_5_pct": 81.2,
+  "btts_pct": 53.9,
   "reasoning": {
-   "thesis": "There is almost nothing between these teams on current form: the model splits them by 0.07 goals, and the most likely single outcome is a draw at 31%. Levante are being outcreated by 1.01 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.26-1.33 on expected goals, with 1-1 the single most likely scoreline at 14.6%.",
+   "thesis": "Barcelona should win comfortably. The model has them 2.79 goals clear of Elche, a 87% win probability. Barcelona are scoring 0.65 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Elche are being outcreated by 0.91 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 3.58-0.79 on expected goals, with 3-0 the single most likely scoreline at 9.6%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.5,
+    "effective_matches_home": 13.3,
     "effective_matches_away": 12.4
    },
    "factors": [
     {
      "side": "home",
-     "label": "Levante attack",
-     "detail": "modest (0.86x league average)",
-     "delta_goals": -0.188
+     "label": "Barcelona attack",
+     "detail": "excellent (1.99x league average)",
+     "delta_goals": 1.365
     },
     {
      "side": "home",
-     "label": "Espanyol defence",
-     "detail": "strong (0.87x league average conceded)",
-     "delta_goals": -0.152
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.229
-    },
-    {
-     "side": "away",
-     "label": "Espanyol attack",
-     "detail": "poor (0.79x league average)",
-     "delta_goals": -0.29
-    },
-    {
-     "side": "away",
-     "label": "Levante defence",
-     "detail": "poor (1.23x league average conceded)",
-     "delta_goals": 0.245
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.863,
-    "home_defence": 1.226,
-    "away_attack": 0.789,
-    "away_defence": 0.872,
-    "league_base": 1.375,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": [
-     "Kike Garc\u00eda"
-    ]
-   }
-  }
- },
- {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
-  "round": 20,
-  "home": "M\u00e1laga",
-  "away": "Real Madrid",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 1.17,
-   "goals_against": 3.67,
-   "xg_for": 1.37,
-   "xg_against": 2.53,
-   "xg_diff_per_game": -1.16,
-   "finishing_delta": -0.21,
-   "points": 0,
-   "ppg": 0.0,
-   "form": "LLLLLL",
-   "possession_pct": 45.2
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 2.67,
-   "goals_against": 0.67,
-   "xg_for": 2.52,
-   "xg_against": 1.09,
-   "xg_diff_per_game": 1.43,
-   "finishing_delta": 0.15,
-   "points": 13,
-   "ppg": 2.17,
-   "form": "WLWDWW",
-   "possession_pct": 59.2
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 0.838,
-  "pred_xg_away": 2.852,
-  "win_home_pct": 7.2,
-  "draw_pct": 15.1,
-  "win_away_pct": 77.7,
-  "xpts_home": 0.37,
-  "xpts_away": 2.48,
-  "most_likely_scoreline": [
-   0,
-   2
-  ],
-  "top_5_scorelines": [
-   [
-    0,
-    2,
-    10.16
-   ],
-   [
-    0,
-    3,
-    9.66
-   ],
-   [
-    1,
-    2,
-    8.51
-   ],
-   [
-    1,
-    3,
-    8.09
-   ],
-   [
-    1,
-    1,
-    6.96
-   ]
-  ],
-  "over_2_5_pct": 71.3,
-  "btts_pct": 54.4,
-  "reasoning": {
-   "thesis": "Real Madrid should win comfortably. The model has them 2.01 goals clear of M\u00e1laga, a 78% win probability. M\u00e1laga are being outcreated by 1.16 xG per game over their last 6, which is why the model is cautious regardless of recent results. Real Madrid are creating +1.43 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 0.84-2.85 on expected goals, with 0-2 the single most likely scoreline at 10.2%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.4,
-    "effective_matches_away": 13.3
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "M\u00e1laga attack",
-     "detail": "poor (0.75x league average)",
-     "delta_goals": -0.346
-    },
-    {
-     "side": "home",
-     "label": "Real Madrid defence",
-     "detail": "excellent (0.67x league average conceded)",
-     "delta_goals": -0.343
+     "label": "Elche defence",
+     "detail": "leaky (1.07x league average conceded)",
+     "delta_goals": 0.194
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.152
+     "delta_goals": 0.651
     },
     {
      "side": "away",
-     "label": "Real Madrid attack",
-     "detail": "excellent (1.55x league average)",
-     "delta_goals": 0.761
+     "label": "Elche attack",
+     "detail": "poor (0.77x league average)",
+     "delta_goals": -0.315
     },
     {
      "side": "away",
-     "label": "M\u00e1laga defence",
-     "detail": "poor (1.34x league average conceded)",
-     "delta_goals": 0.716
+     "label": "Barcelona defence",
+     "detail": "excellent (0.75x league average conceded)",
+     "delta_goals": -0.266
     }
    ],
    "rating_snapshot": {
-    "home_attack": 0.748,
-    "home_defence": 1.335,
-    "away_attack": 1.554,
-    "away_defence": 0.667,
+    "home_attack": 1.993,
+    "home_defence": 0.749,
+    "away_attack": 0.771,
+    "away_defence": 1.071,
     "league_base": 1.375,
     "home_advantage": 1.222
    },
@@ -34094,7 +34230,7 @@
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
     "home_missing": [
-     "Julen Lobete"
+     "Roony Bardghji"
     ],
     "away_missing": []
    }
@@ -34102,141 +34238,7 @@
  },
  {
   "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
-  "round": 20,
-  "home": "Racing Santander",
-  "away": "Osasuna",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 1.67,
-   "goals_against": 1.83,
-   "xg_for": 1.87,
-   "xg_against": 2.28,
-   "xg_diff_per_game": -0.41,
-   "finishing_delta": -0.2,
-   "points": 10,
-   "ppg": 1.67,
-   "form": "WWWLDL",
-   "possession_pct": 48.5
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.0,
-   "goals_against": 1.67,
-   "xg_for": 1.25,
-   "xg_against": 1.82,
-   "xg_diff_per_game": -0.57,
-   "finishing_delta": -0.25,
-   "points": 8,
-   "ppg": 1.33,
-   "form": "DWDWLL",
-   "possession_pct": 38.5
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 1.834,
-  "pred_xg_away": 1.644,
-  "win_home_pct": 41.2,
-  "draw_pct": 25.3,
-  "win_away_pct": 33.4,
-  "xpts_home": 1.49,
-  "xpts_away": 1.26,
-  "most_likely_scoreline": [
-   1,
-   1
-  ],
-  "top_5_scorelines": [
-   [
-    1,
-    1,
-    10.84
-   ],
-   [
-    2,
-    1,
-    8.53
-   ],
-   [
-    1,
-    2,
-    7.65
-   ],
-   [
-    2,
-    2,
-    7.02
-   ],
-   [
-    3,
-    1,
-    5.22
-   ]
-  ],
-  "over_2_5_pct": 67.5,
-  "btts_pct": 69.3,
-  "reasoning": {
-   "thesis": "Racing Santander are marginal favourites, worth about 0.19 goals of edge and a 41% win probability -- a lean, not a call. Projected 1.83-1.64 on expected goals, with 1-1 the single most likely scoreline at 10.8%.",
-   "confidence": {
-    "level": "high",
-    "note": "both sides have a full season of evidence behind their ratings",
-    "effective_matches_home": 12.4,
-    "effective_matches_away": 12.4
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Racing Santander attack",
-     "detail": "solid (0.97x league average)",
-     "delta_goals": -0.044
-    },
-    {
-     "side": "home",
-     "label": "Osasuna defence",
-     "detail": "leaky (1.13x league average conceded)",
-     "delta_goals": 0.171
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.333
-    },
-    {
-     "side": "away",
-     "label": "Osasuna attack",
-     "detail": "modest (0.84x league average)",
-     "delta_goals": -0.213
-    },
-    {
-     "side": "away",
-     "label": "Racing Santander defence",
-     "detail": "poor (1.42x league average conceded)",
-     "delta_goals": 0.483
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.968,
-    "home_defence": 1.416,
-    "away_attack": 0.845,
-    "away_defence": 1.128,
-    "league_base": 1.375,
-    "home_advantage": 1.222
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "kickoff_datetime": "2027-01-17T17:30:00Z",
   "round": 20,
   "home": "Rayo Vallecano",
   "away": "Sevilla",
@@ -34370,47 +34372,47 @@
  },
  {
   "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "kickoff_datetime": "2027-01-17T20:00:00Z",
   "round": 20,
-  "home": "Real Betis",
-  "away": "Deportivo A Coru\u00f1a",
+  "home": "Celta Vigo",
+  "away": "Valencia",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 1.83,
-   "goals_against": 1.67,
-   "xg_for": 1.65,
-   "xg_against": 1.85,
-   "xg_diff_per_game": -0.2,
-   "finishing_delta": 0.18,
-   "points": 8,
-   "ppg": 1.33,
-   "form": "WDLWDL",
-   "possession_pct": 51.3
+   "goals": 0.67,
+   "goals_against": 1.83,
+   "xg_for": 1.4,
+   "xg_against": 1.99,
+   "xg_diff_per_game": -0.59,
+   "finishing_delta": -0.74,
+   "points": 2,
+   "ppg": 0.33,
+   "form": "DLLLDL",
+   "possession_pct": 46.3
   },
   "away_form": {
    "matches": 6,
-   "goals": 0.83,
-   "goals_against": 2.17,
-   "xg_for": 0.77,
-   "xg_against": 2.21,
-   "xg_diff_per_game": -1.45,
-   "finishing_delta": 0.07,
-   "points": 5,
-   "ppg": 0.83,
-   "form": "DLLWDL",
-   "possession_pct": 38.5
+   "goals": 1.17,
+   "goals_against": 1.33,
+   "xg_for": 0.92,
+   "xg_against": 1.08,
+   "xg_diff_per_game": -0.16,
+   "finishing_delta": 0.25,
+   "points": 8,
+   "ppg": 1.33,
+   "form": "LWDWDL",
+   "possession_pct": 41.8
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.945,
-  "pred_xg_away": 1.168,
-  "win_home_pct": 53.8,
-  "draw_pct": 25.3,
-  "win_away_pct": 20.9,
-  "xpts_home": 1.87,
-  "xpts_away": 0.88,
+  "pred_xg_home": 1.175,
+  "pred_xg_away": 0.991,
+  "win_home_pct": 37.8,
+  "draw_pct": 33.7,
+  "win_away_pct": 28.5,
+  "xpts_home": 1.47,
+  "xpts_away": 1.19,
   "most_likely_scoreline": [
    1,
    1
@@ -34419,33 +34421,33 @@
    [
     1,
     1,
-    11.77
+    15.56
    ],
    [
-    2,
-    1,
-    9.82
-   ],
-   [
-    2,
     0,
-    8.41
+    0,
+    13.68
    ],
    [
     1,
     0,
-    6.97
+    11.26
    ],
    [
-    3,
+    0,
     1,
-    6.37
+    9.16
+   ],
+   [
+    2,
+    0,
+    7.91
    ]
   ],
-  "over_2_5_pct": 60.2,
-  "btts_pct": 60.7,
+  "over_2_5_pct": 36.8,
+  "btts_pct": 45.7,
   "reasoning": {
-   "thesis": "Real Betis are clear favourites, projected 0.78 goals better than Deportivo A Coru\u00f1a on the day, which prices the win at 54%. Deportivo A Coru\u00f1a are being outcreated by 1.45 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.95-1.17 on expected goals, with 1-1 the single most likely scoreline at 11.8%.",
+   "thesis": "Celta Vigo are marginal favourites, worth about 0.18 goals of edge and a 38% win probability -- a lean, not a call. Celta Vigo are converting 0.74 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Projected 1.18-0.99 on expected goals, with 1-1 the single most likely scoreline at 15.6%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
@@ -34455,40 +34457,40 @@
    "factors": [
     {
      "side": "home",
-     "label": "Real Betis attack",
-     "detail": "solid (1.08x league average)",
-     "delta_goals": 0.111
+     "label": "Celta Vigo attack",
+     "detail": "poor (0.77x league average)",
+     "delta_goals": -0.322
     },
     {
      "side": "home",
-     "label": "Deportivo A Coru\u00f1a defence",
-     "detail": "leaky (1.07x league average conceded)",
-     "delta_goals": 0.107
+     "label": "Valencia defence",
+     "detail": "strong (0.91x league average conceded)",
+     "delta_goals": -0.091
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.353
+     "delta_goals": 0.213
     },
     {
      "side": "away",
-     "label": "Deportivo A Coru\u00f1a attack",
-     "detail": "poor (0.79x league average)",
-     "delta_goals": -0.292
+     "label": "Valencia attack",
+     "detail": "poor (0.77x league average)",
+     "delta_goals": -0.311
     },
     {
      "side": "away",
-     "label": "Real Betis defence",
-     "detail": "leaky (1.08x league average conceded)",
-     "delta_goals": 0.086
+     "label": "Celta Vigo defence",
+     "detail": "solid (0.93x league average conceded)",
+     "delta_goals": -0.073
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.081,
-    "home_defence": 1.08,
-    "away_attack": 0.787,
-    "away_defence": 1.072,
+    "home_attack": 0.766,
+    "home_defence": 0.932,
+    "away_attack": 0.774,
+    "away_defence": 0.913,
     "league_base": 1.375,
     "home_advantage": 1.222
    },
@@ -34503,48 +34505,48 @@
   }
  },
  {
-  "date": "2027-01-17",
-  "kickoff_datetime": "2027-01-17T14:00:00Z",
+  "date": "2027-01-18",
+  "kickoff_datetime": "2027-01-18T20:00:00Z",
   "round": 20,
-  "home": "Villarreal",
-  "away": "Deportivo Alav\u00e9s",
+  "home": "Racing Santander",
+  "away": "Osasuna",
   "status": "scheduled",
   "home_form": {
    "matches": 6,
-   "goals": 2.33,
-   "goals_against": 1.0,
-   "xg_for": 1.64,
-   "xg_against": 1.52,
-   "xg_diff_per_game": 0.12,
-   "finishing_delta": 0.69,
-   "points": 15,
-   "ppg": 2.5,
-   "form": "WLWWWW",
-   "possession_pct": 54.2
+   "goals": 1.67,
+   "goals_against": 1.83,
+   "xg_for": 1.87,
+   "xg_against": 2.28,
+   "xg_diff_per_game": -0.41,
+   "finishing_delta": -0.2,
+   "points": 10,
+   "ppg": 1.67,
+   "form": "WWWLDL",
+   "possession_pct": 48.5
   },
   "away_form": {
    "matches": 6,
-   "goals": 2.0,
-   "goals_against": 1.17,
-   "xg_for": 2.18,
-   "xg_against": 1.26,
-   "xg_diff_per_game": 0.92,
-   "finishing_delta": -0.18,
-   "points": 12,
-   "ppg": 2.0,
-   "form": "DWWDDW",
-   "possession_pct": 42.8
+   "goals": 1.0,
+   "goals_against": 1.67,
+   "xg_for": 1.25,
+   "xg_against": 1.82,
+   "xg_diff_per_game": -0.57,
+   "finishing_delta": -0.25,
+   "points": 8,
+   "ppg": 1.33,
+   "form": "DWDWLL",
+   "possession_pct": 38.5
   },
   "home_goals": null,
   "away_goals": null,
   "season": "2026-27",
-  "pred_xg_home": 1.805,
-  "pred_xg_away": 1.252,
-  "win_home_pct": 48.6,
-  "draw_pct": 26.6,
-  "win_away_pct": 24.8,
-  "xpts_home": 1.72,
-  "xpts_away": 1.01,
+  "pred_xg_home": 1.834,
+  "pred_xg_away": 1.644,
+  "win_home_pct": 41.2,
+  "draw_pct": 25.3,
+  "win_away_pct": 33.4,
+  "xpts_home": 1.49,
+  "xpts_away": 1.26,
   "most_likely_scoreline": [
    1,
    1
@@ -34553,33 +34555,33 @@
    [
     1,
     1,
-    12.39
+    10.84
    ],
    [
     2,
     1,
-    9.59
-   ],
-   [
-    2,
-    0,
-    7.66
-   ],
-   [
-    1,
-    0,
-    6.73
+    8.53
    ],
    [
     1,
     2,
-    6.65
+    7.65
+   ],
+   [
+    2,
+    2,
+    7.02
+   ],
+   [
+    3,
+    1,
+    5.22
    ]
   ],
-  "over_2_5_pct": 59.0,
-  "btts_pct": 61.4,
+  "over_2_5_pct": 67.5,
+  "btts_pct": 69.3,
   "reasoning": {
-   "thesis": "Villarreal are clear favourites, projected 0.55 goals better than Deportivo Alav\u00e9s on the day, which prices the win at 49%. Villarreal are scoring 0.69 goals a game more than their chances warrant, which historically does not hold; the model discounts that finishing rather than projecting it. Deportivo Alav\u00e9s are creating +0.92 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.80-1.25 on expected goals, with 1-1 the single most likely scoreline at 12.4%.",
+   "thesis": "Racing Santander are marginal favourites, worth about 0.19 goals of edge and a 41% win probability -- a lean, not a call. Projected 1.83-1.64 on expected goals, with 1-1 the single most likely scoreline at 10.8%.",
    "confidence": {
     "level": "high",
     "note": "both sides have a full season of evidence behind their ratings",
@@ -34589,40 +34591,40 @@
    "factors": [
     {
      "side": "home",
-     "label": "Villarreal attack",
-     "detail": "strong (1.16x league average)",
-     "delta_goals": 0.216
+     "label": "Racing Santander attack",
+     "detail": "solid (0.97x league average)",
+     "delta_goals": -0.044
     },
     {
      "side": "home",
-     "label": "Deportivo Alav\u00e9s defence",
-     "detail": "solid (0.93x league average conceded)",
-     "delta_goals": -0.114
+     "label": "Osasuna defence",
+     "detail": "leaky (1.13x league average conceded)",
+     "delta_goals": 0.171
     },
     {
      "side": "home",
      "label": "Home advantage",
      "detail": "1.22x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.328
+     "delta_goals": 0.333
     },
     {
      "side": "away",
-     "label": "Deportivo Alav\u00e9s attack",
-     "detail": "solid (1.07x league average)",
-     "delta_goals": 0.098
+     "label": "Osasuna attack",
+     "detail": "modest (0.84x league average)",
+     "delta_goals": -0.213
     },
     {
      "side": "away",
-     "label": "Villarreal defence",
-     "detail": "strong (0.85x league average conceded)",
-     "delta_goals": -0.22
+     "label": "Racing Santander defence",
+     "detail": "poor (1.42x league average conceded)",
+     "delta_goals": 0.483
     }
    ],
    "rating_snapshot": {
-    "home_attack": 1.157,
-    "home_defence": 0.851,
-    "away_attack": 1.071,
-    "away_defence": 0.929,
+    "home_attack": 0.968,
+    "home_defence": 1.416,
+    "away_attack": 0.845,
+    "away_defence": 1.128,
     "league_base": 1.375,
     "home_advantage": 1.222
    },
@@ -34632,9 +34634,7 @@
     "away_attack_mult": 1.0,
     "away_defence_mult": 1.0,
     "home_missing": [],
-    "away_missing": [
-     "Mikel Rodr\u00edguez"
-    ]
+    "away_missing": []
    }
   }
  },
