@@ -28593,142 +28593,6 @@
   "date": "2027-02-13",
   "kickoff_datetime": "2027-02-13T00:00:00Z",
   "round": 20,
-  "home": "Auxerre",
-  "away": "Strasbourg",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 0.67,
-   "goals_against": 1.83,
-   "xg_for": 0.8,
-   "xg_against": 2.44,
-   "xg_diff_per_game": -1.63,
-   "finishing_delta": -0.14,
-   "points": 3,
-   "ppg": 0.5,
-   "form": "LLDLDD",
-   "possession_pct": 35.2
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.5,
-   "goals_against": 1.5,
-   "xg_for": 1.8,
-   "xg_against": 1.05,
-   "xg_diff_per_game": 0.74,
-   "finishing_delta": -0.3,
-   "points": 6,
-   "ppg": 1.0,
-   "form": "WLLWLL",
-   "possession_pct": 64.8
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 1.308,
-  "pred_xg_away": 1.616,
-  "win_home_pct": 31.8,
-  "draw_pct": 22.8,
-  "win_away_pct": 45.4,
-  "xpts_home": 1.18,
-  "xpts_away": 1.59,
-  "most_likely_scoreline": [
-   1,
-   1
-  ],
-  "top_5_scorelines": [
-   [
-    1,
-    1,
-    10.6
-   ],
-   [
-    0,
-    1,
-    9.43
-   ],
-   [
-    1,
-    2,
-    9.17
-   ],
-   [
-    1,
-    0,
-    7.78
-   ],
-   [
-    2,
-    1,
-    7.43
-   ]
-  ],
-  "over_2_5_pct": 56.0,
-  "btts_pct": 57.7,
-  "reasoning": {
-   "thesis": "Strasbourg are marginal favourites, worth about 0.31 goals of edge and a 45% win probability -- a lean, not a call. Auxerre are being outcreated by 1.63 xG per game over their last 6, which is why the model is cautious regardless of recent results. Strasbourg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.31-1.62 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
-   "confidence": {
-    "level": "medium",
-    "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.2,
-    "effective_matches_away": 10.2
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Auxerre attack",
-     "detail": "poor (0.78x league average)",
-     "delta_goals": -0.282
-    },
-    {
-     "side": "home",
-     "label": "Strasbourg defence",
-     "detail": "solid (1.03x league average conceded)",
-     "delta_goals": 0.035
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.23x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.244
-    },
-    {
-     "side": "away",
-     "label": "Strasbourg attack",
-     "detail": "solid (0.99x league average)",
-     "delta_goals": -0.008
-    },
-    {
-     "side": "away",
-     "label": "Auxerre defence",
-     "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.312
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.785,
-    "home_defence": 1.239,
-    "away_attack": 0.994,
-    "away_defence": 1.034,
-    "league_base": 1.312,
-    "home_advantage": 1.229
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [
-     "Assane Diouss\u00e9"
-    ],
-    "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-02-13",
-  "kickoff_datetime": "2027-02-13T00:00:00Z",
-  "round": 20,
   "home": "Brest",
   "away": "Rennes",
   "status": "scheduled",
@@ -29133,140 +28997,6 @@
   "date": "2027-02-13",
   "kickoff_datetime": "2027-02-13T00:00:00Z",
   "round": 20,
-  "home": "Lorient",
-  "away": "Le Havre",
-  "status": "scheduled",
-  "home_form": {
-   "matches": 6,
-   "goals": 1.17,
-   "goals_against": 0.83,
-   "xg_for": 1.91,
-   "xg_against": 1.41,
-   "xg_diff_per_game": 0.5,
-   "finishing_delta": -0.74,
-   "points": 10,
-   "ppg": 1.67,
-   "form": "LWDLWW",
-   "possession_pct": 45.0
-  },
-  "away_form": {
-   "matches": 6,
-   "goals": 1.0,
-   "goals_against": 2.17,
-   "xg_for": 0.95,
-   "xg_against": 2.34,
-   "xg_diff_per_game": -1.4,
-   "finishing_delta": 0.05,
-   "points": 6,
-   "ppg": 1.0,
-   "form": "LLLLWW",
-   "possession_pct": 40.8
-  },
-  "home_goals": null,
-  "away_goals": null,
-  "season": "2026-27",
-  "pred_xg_home": 1.823,
-  "pred_xg_away": 0.835,
-  "win_home_pct": 61.5,
-  "draw_pct": 21.1,
-  "win_away_pct": 17.5,
-  "xpts_home": 2.05,
-  "xpts_away": 0.73,
-  "most_likely_scoreline": [
-   1,
-   0
-  ],
-  "top_5_scorelines": [
-   [
-    1,
-    0,
-    13.49
-   ],
-   [
-    2,
-    0,
-    11.65
-   ],
-   [
-    1,
-    1,
-    9.96
-   ],
-   [
-    2,
-    1,
-    9.72
-   ],
-   [
-    3,
-    0,
-    7.08
-   ]
-  ],
-  "over_2_5_pct": 49.6,
-  "btts_pct": 46.8,
-  "reasoning": {
-   "thesis": "Lorient should win comfortably. The model has them 0.99 goals clear of Le Havre, a 62% win probability. Lorient are converting 0.74 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Le Havre are being outcreated by 1.40 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.82-0.83 on expected goals, with 1-0 the single most likely scoreline at 13.5%.",
-   "confidence": {
-    "level": "medium",
-    "note": "ratings are mostly driven by this season, with last season still contributing",
-    "effective_matches_home": 10.2,
-    "effective_matches_away": 10.2
-   },
-   "factors": [
-    {
-     "side": "home",
-     "label": "Lorient attack",
-     "detail": "modest (0.91x league average)",
-     "delta_goals": -0.115
-    },
-    {
-     "side": "home",
-     "label": "Le Havre defence",
-     "detail": "poor (1.24x league average conceded)",
-     "delta_goals": 0.287
-    },
-    {
-     "side": "home",
-     "label": "Home advantage",
-     "detail": "1.23x, fitted league-wide and carried across seasons",
-     "delta_goals": 0.339
-    },
-    {
-     "side": "away",
-     "label": "Le Havre attack",
-     "detail": "modest (0.82x league average)",
-     "delta_goals": -0.234
-    },
-    {
-     "side": "away",
-     "label": "Lorient defence",
-     "detail": "excellent (0.77x league average conceded)",
-     "delta_goals": -0.243
-    }
-   ],
-   "rating_snapshot": {
-    "home_attack": 0.912,
-    "home_defence": 0.774,
-    "away_attack": 0.822,
-    "away_defence": 1.24,
-    "league_base": 1.312,
-    "home_advantage": 1.229
-   },
-   "availability": {
-    "home_attack_mult": 1.0,
-    "home_defence_mult": 1.0,
-    "away_attack_mult": 1.0,
-    "away_defence_mult": 1.0,
-    "home_missing": [],
-    "away_missing": []
-   }
-  }
- },
- {
-  "date": "2027-02-13",
-  "kickoff_datetime": "2027-02-13T00:00:00Z",
-  "round": 20,
   "home": "Lyon",
   "away": "Lens",
   "status": "scheduled",
@@ -29535,7 +29265,277 @@
  },
  {
   "date": "2027-02-13",
-  "kickoff_datetime": "2027-02-13T00:00:00Z",
+  "kickoff_datetime": "2027-02-13T19:45:00Z",
+  "round": 20,
+  "home": "Auxerre",
+  "away": "Strasbourg",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 0.67,
+   "goals_against": 1.83,
+   "xg_for": 0.8,
+   "xg_against": 2.44,
+   "xg_diff_per_game": -1.63,
+   "finishing_delta": -0.14,
+   "points": 3,
+   "ppg": 0.5,
+   "form": "LLDLDD",
+   "possession_pct": 35.2
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.5,
+   "goals_against": 1.5,
+   "xg_for": 1.8,
+   "xg_against": 1.05,
+   "xg_diff_per_game": 0.74,
+   "finishing_delta": -0.3,
+   "points": 6,
+   "ppg": 1.0,
+   "form": "WLLWLL",
+   "possession_pct": 64.8
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.308,
+  "pred_xg_away": 1.616,
+  "win_home_pct": 31.8,
+  "draw_pct": 22.8,
+  "win_away_pct": 45.4,
+  "xpts_home": 1.18,
+  "xpts_away": 1.59,
+  "most_likely_scoreline": [
+   1,
+   1
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    1,
+    10.6
+   ],
+   [
+    0,
+    1,
+    9.43
+   ],
+   [
+    1,
+    2,
+    9.17
+   ],
+   [
+    1,
+    0,
+    7.78
+   ],
+   [
+    2,
+    1,
+    7.43
+   ]
+  ],
+  "over_2_5_pct": 56.0,
+  "btts_pct": 57.7,
+  "reasoning": {
+   "thesis": "Strasbourg are marginal favourites, worth about 0.31 goals of edge and a 45% win probability -- a lean, not a call. Auxerre are being outcreated by 1.63 xG per game over their last 6, which is why the model is cautious regardless of recent results. Strasbourg are creating +0.74 xG per game more than they concede over their last 6, the profile of a side controlling matches. Projected 1.31-1.62 on expected goals, with 1-1 the single most likely scoreline at 10.6%.",
+   "confidence": {
+    "level": "medium",
+    "note": "ratings are mostly driven by this season, with last season still contributing",
+    "effective_matches_home": 10.2,
+    "effective_matches_away": 10.2
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Auxerre attack",
+     "detail": "poor (0.78x league average)",
+     "delta_goals": -0.282
+    },
+    {
+     "side": "home",
+     "label": "Strasbourg defence",
+     "detail": "solid (1.03x league average conceded)",
+     "delta_goals": 0.035
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.23x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.244
+    },
+    {
+     "side": "away",
+     "label": "Strasbourg attack",
+     "detail": "solid (0.99x league average)",
+     "delta_goals": -0.008
+    },
+    {
+     "side": "away",
+     "label": "Auxerre defence",
+     "detail": "poor (1.24x league average conceded)",
+     "delta_goals": 0.312
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 0.785,
+    "home_defence": 1.239,
+    "away_attack": 0.994,
+    "away_defence": 1.034,
+    "league_base": 1.312,
+    "home_advantage": 1.229
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [
+     "Assane Diouss\u00e9"
+    ],
+    "away_missing": []
+   }
+  }
+ },
+ {
+  "date": "2027-02-13",
+  "kickoff_datetime": "2027-02-13T19:45:00Z",
+  "round": 20,
+  "home": "Lorient",
+  "away": "Le Havre",
+  "status": "scheduled",
+  "home_form": {
+   "matches": 6,
+   "goals": 1.17,
+   "goals_against": 0.83,
+   "xg_for": 1.91,
+   "xg_against": 1.41,
+   "xg_diff_per_game": 0.5,
+   "finishing_delta": -0.74,
+   "points": 10,
+   "ppg": 1.67,
+   "form": "LWDLWW",
+   "possession_pct": 45.0
+  },
+  "away_form": {
+   "matches": 6,
+   "goals": 1.0,
+   "goals_against": 2.17,
+   "xg_for": 0.95,
+   "xg_against": 2.34,
+   "xg_diff_per_game": -1.4,
+   "finishing_delta": 0.05,
+   "points": 6,
+   "ppg": 1.0,
+   "form": "LLLLWW",
+   "possession_pct": 40.8
+  },
+  "home_goals": null,
+  "away_goals": null,
+  "season": "2026-27",
+  "pred_xg_home": 1.823,
+  "pred_xg_away": 0.835,
+  "win_home_pct": 61.5,
+  "draw_pct": 21.1,
+  "win_away_pct": 17.5,
+  "xpts_home": 2.05,
+  "xpts_away": 0.73,
+  "most_likely_scoreline": [
+   1,
+   0
+  ],
+  "top_5_scorelines": [
+   [
+    1,
+    0,
+    13.49
+   ],
+   [
+    2,
+    0,
+    11.65
+   ],
+   [
+    1,
+    1,
+    9.96
+   ],
+   [
+    2,
+    1,
+    9.72
+   ],
+   [
+    3,
+    0,
+    7.08
+   ]
+  ],
+  "over_2_5_pct": 49.6,
+  "btts_pct": 46.8,
+  "reasoning": {
+   "thesis": "Lorient should win comfortably. The model has them 0.99 goals clear of Le Havre, a 62% win probability. Lorient are converting 0.74 goals a game fewer than their chances deserve, so their table position understates them and the model rates them above their results. Le Havre are being outcreated by 1.40 xG per game over their last 6, which is why the model is cautious regardless of recent results. Projected 1.82-0.83 on expected goals, with 1-0 the single most likely scoreline at 13.5%.",
+   "confidence": {
+    "level": "medium",
+    "note": "ratings are mostly driven by this season, with last season still contributing",
+    "effective_matches_home": 10.2,
+    "effective_matches_away": 10.2
+   },
+   "factors": [
+    {
+     "side": "home",
+     "label": "Lorient attack",
+     "detail": "modest (0.91x league average)",
+     "delta_goals": -0.115
+    },
+    {
+     "side": "home",
+     "label": "Le Havre defence",
+     "detail": "poor (1.24x league average conceded)",
+     "delta_goals": 0.287
+    },
+    {
+     "side": "home",
+     "label": "Home advantage",
+     "detail": "1.23x, fitted league-wide and carried across seasons",
+     "delta_goals": 0.339
+    },
+    {
+     "side": "away",
+     "label": "Le Havre attack",
+     "detail": "modest (0.82x league average)",
+     "delta_goals": -0.234
+    },
+    {
+     "side": "away",
+     "label": "Lorient defence",
+     "detail": "excellent (0.77x league average conceded)",
+     "delta_goals": -0.243
+    }
+   ],
+   "rating_snapshot": {
+    "home_attack": 0.912,
+    "home_defence": 0.774,
+    "away_attack": 0.822,
+    "away_defence": 1.24,
+    "league_base": 1.312,
+    "home_advantage": 1.229
+   },
+   "availability": {
+    "home_attack_mult": 1.0,
+    "home_defence_mult": 1.0,
+    "away_attack_mult": 1.0,
+    "away_defence_mult": 1.0,
+    "home_missing": [],
+    "away_missing": []
+   }
+  }
+ },
+ {
+  "date": "2027-02-13",
+  "kickoff_datetime": "2027-02-13T19:45:00Z",
   "round": 20,
   "home": "Paris FC",
   "away": "Troyes",
@@ -29668,8 +29668,8 @@
   }
  },
  {
-  "date": "2027-02-13",
-  "kickoff_datetime": "2027-02-13T00:00:00Z",
+  "date": "2027-02-14",
+  "kickoff_datetime": "2027-02-14T14:00:00Z",
   "round": 20,
   "home": "Toulouse",
   "away": "Monaco",
